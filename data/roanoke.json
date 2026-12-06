@@ -1,0 +1,120 @@
+{
+  "brand": "Desi World",
+  "tagline": "Roanoke’s curated one-stop for Indian life — faith, food, services, marketplace, associations, events.",
+  "city": "Roanoke, Virginia",
+  "tabs": [
+    "Faith",
+    "Food",
+    "Services",
+    "Marketplace",
+    "Associations",
+    "Events"
+  ],
+  "faith": [
+    {
+      "name": "BAPS Shri Swaminarayan Mandir — Roanoke (Salem)",
+      "address": "115 Sheraton Dr, Salem, VA 24153",
+      "phone": "(540) 384-2491",
+      "url": "https://www.baps.org/roanoke/home",
+      "notes": "Local BAPS mandir for the Roanoke Valley, in Salem off I-81. Open to visitors daily, with morning and evening arti and longer darshan hours on weekends. Saturday is the main day: weekly satsang sabha plus children's, youth and women's assemblies and Gujarati classes for kids."
+    },
+    {
+      "name": "Roanoke Gurudwara",
+      "address": "2222 Wildwood Rd, Salem, VA 24153",
+      "phone": "(540) 227-0034",
+      "email": "RoanokeVAGurudwara@gmail.com",
+      "url": "https://www.roanokegurudwara.com/",
+      "notes": "Sikh gurdwara serving the Roanoke Valley and Southwest Virginia. The Sunday diwan (kirtan and ardas) is followed by Guru ka langar, a free vegetarian meal open to everyone. Visitors are welcome; the site keeps a calendar of upcoming programs."
+    },
+    {
+      "name": "Shantiniketan Temple (India Heritage Society)",
+      "address": "7221 Branico Dr, Roanoke, VA 24018",
+      "phone": "(540) 989-7760",
+      "email": "seva@roanoketemple.org",
+      "url": "https://www.roanoketemple.org/",
+      "notes": "The Roanoke Valley's long-standing Hindu mandir, run by the India Heritage Society and in regular worship since 1999, with a community hall added in 2006 and a shikhara in 2012. Open for darshan every day (morning and late afternoon/evening; call ahead on festival days), with a Sunday satsang followed by arti and prasad. A resident priest performs home and life-event pujas (griha pravesh, naming, thread ceremony, weddings, havan, last rites). The temple calendar carries Navratri garba, Diwali, Annakut and other festivals through the year."
+    }
+  ],
+  "food": {
+    "grocery": [
+      {
+        "name": "G Market Indian-Asian Foods",
+        "address": "4520 Brambleton Ave, Roanoke (Cave Spring), VA 24018",
+        "phone": "(540) 970-3535",
+        "email": "gmarket4520@gmail.com",
+        "url": "https://www.facebook.com/gmarketgroceries",
+        "notes": "Family-run Indian and Asian grocery in Cave Spring, on the same Brambleton Ave site that older directories still list as Ambika Indian Grocery. Besides pantry staples (spices, rice, lentils, naan) it sells ready-to-eat dishes such as samosas and butter chicken. The owner also runs small hands-on cooking classes (spice blending, butter chicken, saag paneer, vegan curries) on some Saturday mornings; ask in the store to sign up."
+      },
+      {
+        "name": "The Grocer",
+        "address": "621 Townside Rd SW, Ste A, Roanoke, VA 24014",
+        "phone": "(540) 981-0888",
+        "url": "https://www.the-grocer.com/",
+        "notes": "The main dedicated Indian grocery in the Roanoke Valley, at Tanglewood off Franklin Rd / Rte 419. Stocks Indian and Nepali staples: rice, atta and dals, a wide spice wall, ghee, snacks and sweets, frozen samosas and rotis, and fresh Indian vegetables such as methi and green chillies. Shoppers say the owner will order in items he doesn't carry. Hours differ between listings, so call before a special trip."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Nawab Indian Cuisine",
+        "address": "118 Campbell Ave SE, Ste A, Roanoke, VA 24011",
+        "phone": "(540) 345-5150",
+        "email": "asprestaurants@gmail.com",
+        "url": "https://nawabrestaurant.com/",
+        "notes": "Downtown Roanoke's long-running Indian restaurant (since 1997), steps from the City Market. Cooks from scratch across regions: biryanis, kormas and tikka masala, tandoori grills, achari lamb, even a Parsi patia, with plenty of vegetarian, vegan and gluten-free options. Lunch buffet, dinner service, bar, takeout and delivery to Salem and the suburbs."
+      },
+      {
+        "name": "Rasa Nirvana Spice & Spirit",
+        "address": "19 Salem Ave SE, Roanoke, VA 24011",
+        "phone": "(540) 453-8329",
+        "email": "admin@rasanirvana.com",
+        "url": "https://rasanirvana.com/",
+        "notes": "Newer downtown restaurant (opened 2026) with a regional menu: Goan cafreal and coastal dishes, South Indian masala dosa and Malabar parotta, Punjabi curries and tandoor, chaat and Indo-Chinese, plus paratha 'tacos' and a cocktail bar. Lunch and dinner most days; closed Tuesdays. Pickup and delivery from its own site."
+      },
+      {
+        "name": "Sudha's Kitchen (South Indian food truck)",
+        "address": "5840 Starkey Rd, Roanoke, VA 24018 (usual spot; truck moves)",
+        "phone": "(540) 467-3999",
+        "url": "https://www.facebook.com/108579385113465",
+        "notes": "Family-run vegetarian South Indian food truck: dosas (masala, Mysore, paneer), idli and medu vada with sambar and chutney, samosa chaat, dahi puri, biryani and mango lassi; most of the menu is naturally gluten-free."
+      },
+      {
+        "name": "Taaza Indian Cuisine",
+        "address": "1910 Memorial Ave SW, Roanoke, VA 24015",
+        "phone": "(540) 342-4773",
+        "email": "taaza@taazaroanoke.com",
+        "url": "https://taazaroanoke.com/",
+        "notes": "The busiest Indian restaurant in the valley (about 1,600 map reviews), in Grandin Village. North Indian classics, tandoori and breads plus some Mediterranean plates, with vegan and gluten-free choices, a weekly specials menu, a lunch buffet and weekend brunch, and a full bar in the evening. Closed Mondays. Has a private room and does off-site catering (see Catering)."
+      }
+    ],
+    "catering": [
+      {
+        "name": "Nawab Indian Cuisine — Catering",
+        "address": "118 Campbell Ave SE, Ste A, Roanoke, VA 24011",
+        "phone": "(540) 345-5150",
+        "url": "https://nawabrestaurant.com/page/contact-us",
+        "notes": "Catering from the downtown kitchen for office lunches and private parties, plus pickup and delivery orders across the valley. Call or use the contact page to plan a menu."
+      },
+      {
+        "name": "Taaza — Catering & Banquets",
+        "address": "1910 Memorial Ave SW, Roanoke, VA 24015",
+        "phone": "(540) 342-4773",
+        "email": "reservations@taazaroanoke.com",
+        "url": "https://taazaroanoke.com/catering-banquets/",
+        "notes": "Off-site Indian catering sized from about 50 to 500 guests, with menu planning help, staff and equipment; also a private dining room at the restaurant for parties of roughly 12–40. Call to set up a planning appointment."
+      }
+    ]
+  },
+  "services": {},
+  "marketplace": [],
+  "associations": [
+    {
+      "name": "India Heritage Society (IHS)",
+      "address": "7221 Branico Dr, Roanoke, VA 24018 (Shantiniketan Temple)",
+      "phone": "(540) 989-7760",
+      "email": "seva@roanoketemple.org",
+      "url": "https://www.roanoketemple.org/about",
+      "notes": "The Roanoke Valley's main Indian community organization, founded in the 1980s as the Indian Religious Society. Besides running Shantiniketan Temple, it hosts the free Festival of India each August at Elmwood Park downtown (dance, music and food stalls from local restaurants and home cooks), a yearly Diwali program, and community health fairs with free screenings and flu shots."
+    }
+  ],
+  "events": []
+}

@@ -1,0 +1,1480 @@
+{
+  "brand": "Desi World",
+  "tagline": "Richmond’s curated one-stop for Indian life — faith, food, services, marketplace, associations, events.",
+  "city": "Richmond, Virginia",
+  "tabs": [
+    "Faith",
+    "Food",
+    "Services",
+    "Marketplace",
+    "Associations",
+    "Events"
+  ],
+  "faith": [
+    {
+      "name": "Adhyatmik Seva Kendra — Parul Shah",
+      "phone": "(804) 943-7962",
+      "email": "parulaaa@comcast.net",
+      "notes": "Personal voluntary spiritual seva (not a commercial business): spiritual guidance and compassionate companionship for individuals and families (listening, senior/family support, home visits by arrangement)."
+    },
+    {
+      "name": "BAPS Shri Swaminarayan Mandir",
+      "address": "7041 Route 1, North Chesterfield, VA 23237",
+      "phone": "(804) 275-3726",
+      "url": "https://www.baps.org/richmond"
+    },
+    {
+      "name": "Chinmaya Mission Richmond",
+      "address": "11537-A Nuckols Rd, Glen Allen, VA 23059",
+      "phone": "(804) 504-1001",
+      "email": "director@chinmayarichmond.org",
+      "url": "https://cmwrc.chinmayadc.org/richmondchapter/",
+      "notes": "Richmond chapter of Chinmaya Mission (Vedanta / Hindu spiritual study). Sunday Bala Vihar values classes for kids Pre-K to 12th grade, plus language and shloka classes, Gita chanting and youth camps. Chapter home page also lists (804) 364-1396."
+    },
+    {
+      "name": "Hindu Center of Virginia / Richmond Temple",
+      "address": "6051 Springfield Road, Glen Allen, VA 23060",
+      "phone": "(804) 346-9954",
+      "email": "info@hinducenterofvirginia.org",
+      "url": "https://www.hinducenterofvirginia.org/",
+      "notes": "Hall ~250"
+    },
+    {
+      "name": "ISKCON Richmond",
+      "address": "14698 Scotchtown Rd, Montpelier, VA 23192",
+      "phone": "+1 (267) 475-6926",
+      "email": "connect@iskconrichmond.org",
+      "url": "https://www.iskconrichmond.org/",
+      "notes": "Krishna (Bhakti yoga) spiritual community with a children's school, book club, and mantra music. Saturday program at 10825 Midlothian Tpke, North Chesterfield, VA 23235."
+    },
+    {
+      "name": "Islamic Center of Richmond (ICR) / Masjid Yusuf",
+      "address": "8481 Hungary Rd, Glen Allen, VA 23060",
+      "phone": "(804) 273-9292",
+      "email": "info@icrva.org",
+      "url": "https://www.icrva.org/",
+      "notes": "Indian-serving (mixed); Al-Souq on campus"
+    },
+    {
+      "name": "Islamic Center of Virginia (ICVA)",
+      "address": "1241 Buford Rd, North Chesterfield, VA 23235",
+      "phone": "(804) 320-7333",
+      "email": "admin@islamiccenterva.org",
+      "url": "https://icva.info/",
+      "notes": "Indian-serving"
+    },
+    {
+      "name": "Jain deri inside HCV",
+      "address": "Inside Hindu Center of Virginia campus, Glen Allen",
+      "phone": "(804) 415-8020",
+      "url": "https://rvajaincenter.org/contactus/",
+      "notes": "Smaller deri on HCV campus"
+    },
+    {
+      "name": "Jain Society of Central Virginia",
+      "address": "8704 Park Central Drive, Richmond, VA 23227",
+      "phone": "(804) 415-8020",
+      "email": "info@rvajaincenter.org",
+      "url": "https://rvajaincenter.org/hours-location/"
+    },
+    {
+      "name": "Richmond Sai Center (Sathya Sai Center of Richmond)",
+      "address": "6051 Springfield Road, Glen Allen, VA 23060",
+      "phone": "(804) 346-9954",
+      "url": "https://www.richmondsathyasaicenter.org/",
+      "notes": "Meets Sundays 9:30am–12pm in the Hindu Center of Virginia basement: bhajans, study circle and Balvikas (kids' values classes). Open to all. Phone is the Hindu Center's number."
+    },
+    {
+      "name": "Richmond Sikh Gurdwara / SACVI",
+      "address": "4500 Marty Blvd, Richmond, VA 23234",
+      "phone": "(804) 690-8766",
+      "url": "https://richmondsikhgurdwara.org/"
+    },
+    {
+      "name": "Sri Amrutha Sai Narayana Sarveshwaralayam",
+      "address": "340 Three Chopt Rd, Manakin Sabot, VA 23103",
+      "phone": "(804) 708-0867",
+      "url": "https://sriamruthasai.org/"
+    },
+    {
+      "name": "West End Islamic Center (WEIC)",
+      "address": "5000 Shady Grove Rd, Glen Allen, VA 23059",
+      "phone": "(804) 855-7884",
+      "url": "https://weicrva.org/"
+    }
+  ],
+  "food": {
+    "grocery": [
+      {
+        "name": "Bhavani Cash & Carry",
+        "address": "8400 W Broad St, Henrico, VA 23294",
+        "phone": "(804) 217-8400",
+        "url": "http://www.bhavanicashandcarry.com",
+        "notes": "Indian-Asian grocery on West Broad. Open daily 9am–8pm (per Yelp; call to confirm)."
+      },
+      {
+        "name": "Laxmi Palace",
+        "tags": [],
+        "address": "3423 Old Parham Rd, Henrico, VA 23294",
+        "phone": "(804) 217-7066",
+        "email": "laxmipalaceusa@gmail.com",
+        "url": "https://www.laxmipalace.com/",
+        "notes": "Vegetarian supermarket with a wide herb and produce selection."
+      },
+      {
+        "name": "Maharaja Indian Grocery & Store",
+        "address": "3851 Springfield Rd, Glen Allen, VA 23060",
+        "phone": "(804) 965-2723",
+        "notes": "Indian grocery, often cited for South Indian items, produce, and halal; apparel and handicrafts in the same shop."
+      },
+      {
+        "name": "Paradise Market",
+        "address": "4040 Cox Rd G, Glen Allen, VA 23060",
+        "phone": "(804) 918-1199",
+        "url": "https://www.innsbrookshoppes.com/directory/paradise-market",
+        "notes": "Halal meat + Indian grocery"
+      },
+      {
+        "name": "Rangoli Indo-Pak Groceries",
+        "address": "7104 Hull Street Rd, North Chesterfield, VA 23235",
+        "phone": "(804) 745-2440"
+      },
+      {
+        "name": "Royal Bazaar",
+        "address": "2600 Tuckernuck Dr, Henrico, VA 23294",
+        "phone": "(804) 308-8837",
+        "url": "https://nextdoor.com/pages/royal-bazaar-henrico-va/",
+        "notes": "Large Indian grocery in Henrico."
+      },
+      {
+        "name": "Triveni Supermarket",
+        "address": "9101 West Broad Street, Henrico, VA 23294",
+        "phone": "(704) 324-3322",
+        "url": "https://www.visitrichmondva.com/listing/triveni-supermarket/15303/"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Al-Souq",
+        "address": "8481 Hungary Rd, Glen Allen, VA 23060",
+        "phone": "(804) 273-9292",
+        "url": "https://www.icrva.org/al-souq/",
+        "notes": "ICR campus restaurant"
+      },
+      {
+        "name": "Anant Cuisine of India",
+        "address": "4348 Pouncey Tract Rd, Glen Allen, VA 23060",
+        "phone": "(804) 658-1951",
+        "email": "anantcuisine@gmail.com",
+        "url": "https://www.anantva.com/",
+        "notes": "Catering available; also dine-in restaurant."
+      },
+      {
+        "name": "Anokha",
+        "address": "4015 Lauderdale Drive, Richmond, VA 23233",
+        "phone": "(804) 360-8686",
+        "url": "https://www.anokha.us/location/"
+      },
+      {
+        "name": "Bajra Indian Bistro",
+        "address": "711 N Lombardy Street, Richmond, VA 23220",
+        "phone": "(804) 716-5380",
+        "url": "https://www.bajrarva.com/"
+      },
+      {
+        "name": "Carytown Indian Cuisine",
+        "address": "2907 W Cary Street, Richmond, VA 23221",
+        "phone": "(804) 918-1404",
+        "url": "https://www.carytownindiancuisine.com/"
+      },
+      {
+        "name": "Honest Restaurant (Honest RVA)",
+        "address": "8900 W Broad St., Richmond, VA 23294",
+        "phone": "(804) 409-5963",
+        "email": "honestrichmond@gmail.com",
+        "url": "https://honestrva.com/",
+        "notes": "Indian vegetarian and street-food style; catering available."
+      },
+      {
+        "name": "Hyderabad Biryani House",
+        "address": "4040 Cox Rd H, Glen Allen, VA 23060",
+        "phone": "(804) 270-6263",
+        "url": "https://www.innsbrookshoppes.com/directory/hyderabad-biryani-house"
+      },
+      {
+        "name": "India K' Raja Restaurant",
+        "address": "9051 W Broad St #5, Richmond, VA 23294",
+        "phone": "(804) 965-6345",
+        "email": "info@indiakraja.com",
+        "url": "https://www.indiakraja.com/",
+        "notes": "Henrico's first Indian restaurant (est. 1995), on W Broad near Triveni."
+      },
+      {
+        "name": "Indian Aroma",
+        "tags": [],
+        "address": "11636 W Broad St, Henrico, VA 23233",
+        "phone": "(804) 729-4181",
+        "url": "https://www.indianaromava.com/"
+      },
+      {
+        "name": "Jannat Indian Cuisine",
+        "address": "7801 W Broad St Suite #6, Henrico, VA 23294",
+        "phone": "(804) 562-8905",
+        "email": "jannathenrico@gmail.com",
+        "url": "https://www.jannatva.com/",
+        "notes": "Indian restaurant — lunch and dinner."
+      },
+      {
+        "name": "Kismet Modern Indian",
+        "address": "2918 W Broad St, Richmond, VA 23230",
+        "phone": "(804) 499-3100",
+        "url": "https://kismetrva.com/"
+      },
+      {
+        "name": "Lehja",
+        "address": "11800 West Broad Street Suite 910, Richmond, VA 23233",
+        "phone": "(804) 364-1111",
+        "email": "info@lehja.com",
+        "url": "http://www.lehja.com/contact-us.html",
+        "notes": "Also full-service restaurant (Short Pump)."
+      },
+      {
+        "name": "Lemon Cuisine of India",
+        "address": "3215 West Broad Street, Richmond, VA 23230",
+        "phone": "(804) 204-1800",
+        "url": "https://lemoncuisineofindia.com/"
+      },
+      {
+        "name": "Namaste India Palace",
+        "address": "12012 Southshore Pointe Dr, Midlothian, VA",
+        "url": "https://namasteindiapalace.com/",
+        "notes": "Kerala; catering"
+      },
+      {
+        "name": "Pakwaan Indian Cuisine",
+        "tags": [],
+        "address": "14862 Hull Street Rd, Chesterfield, VA 23832",
+        "phone": "(804) 608-1058",
+        "url": "https://www.pakwaanva.com/"
+      },
+      {
+        "name": "Spice Indian Cuisine",
+        "address": "1090 Virginia Center Pkwy Ste #102, Glen Allen, VA 23059",
+        "phone": "(804) 351-5148",
+        "url": "https://www.spiceindiancuisinerva.com/"
+      },
+      {
+        "name": "Swagat Indian Cuisine",
+        "tags": [],
+        "address": "6423 Centralia Road, Chesterfield, VA 23832",
+        "phone": "(804) 318-1722",
+        "url": "https://www.swagatva.com/"
+      },
+      {
+        "name": "Taste of India",
+        "tags": [],
+        "address": "9930 Midlothian Tpke, Richmond, VA 23235",
+        "phone": "(804) 323-5999",
+        "url": "http://vatasteofindia.com/Contact"
+      },
+      {
+        "name": "White Tiger Indian Restaurant & Bar",
+        "address": "3991 Glenside Drive, Richmond, VA 23228",
+        "phone": "(804) 303-9563",
+        "url": "https://whitetigerva.com/",
+        "notes": "Catering + event hall ~80"
+      }
+    ],
+    "catering": [
+      {
+        "name": "Anant Cuisine of India",
+        "address": "4348 Pouncey Tract Rd, Glen Allen, VA 23060",
+        "phone": "(804) 658-1951",
+        "url": "https://www.anantva.com/",
+        "notes": "Catering available; also dine-in restaurant."
+      },
+      {
+        "name": "Carytown Indian Cuisine",
+        "phone": "(804) 918-1404",
+        "url": "https://www.carytownindiancuisine.com/catering/"
+      },
+      {
+        "name": "Heavenly Bites by Rinu",
+        "phone": "(469) 920-7057",
+        "url": "https://www.heavenlybitesbyrinu.com/",
+        "notes": "Homemade treats and desserts, including Diwali macarons. Order via website."
+      },
+      {
+        "name": "Honest Restaurant (Honest RVA)",
+        "address": "8900 W Broad St., Richmond, VA 23294",
+        "phone": "(804) 409-5963",
+        "email": "honestrichmond@gmail.com",
+        "url": "https://honestrva.com/",
+        "notes": "Catering for special occasions (see restaurant listing)."
+      },
+      {
+        "name": "India K' Raja Restaurant",
+        "address": "9051 W Broad St #5, Richmond, VA 23294",
+        "phone": "(804) 965-6345",
+        "email": "info@indiakraja.com",
+        "url": "https://www.indiakraja.com/",
+        "notes": "Also dine-in restaurant."
+      },
+      {
+        "name": "Jannat Indian Cuisine",
+        "address": "7801 W Broad St Suite #6, Henrico, VA 23294",
+        "phone": "(804) 562-8905",
+        "email": "jannathenrico@gmail.com",
+        "url": "https://www.jannatva.com/",
+        "notes": "Also dine-in restaurant."
+      },
+      {
+        "name": "Khushbu / Kay’s Desi Kitchen",
+        "address": "2601 Maury Street #2, Richmond, VA 23224",
+        "phone": "(804) 610-9530",
+        "email": "KaysKhushbu@gmail.com",
+        "url": "https://www.kayskhushbu.com/about-us"
+      },
+      {
+        "name": "Lehja",
+        "address": "11800 West Broad Street Suite 910, Richmond, VA 23233",
+        "phone": "(804) 364-1111",
+        "url": "http://www.lehja.com/contact-us.html",
+        "notes": "Also full-service restaurant (Short Pump)."
+      },
+      {
+        "name": "Lemon Cuisine of India",
+        "phone": "(804) 204-1800",
+        "url": "https://lemoncuisineofindia.com/"
+      },
+      {
+        "name": "Namaste India Palace",
+        "url": "https://namasteindiapalace.com/"
+      },
+      {
+        "name": "Pakwaan",
+        "phone": "(804) 608-1058",
+        "url": "https://www.pakwaanva.com/"
+      },
+      {
+        "name": "Suvai Foods",
+        "address": "Glen Allen, VA 23059",
+        "phone": "(804) 368-5497",
+        "url": "https://www.suvaifoods.us/",
+        "notes": "Home-style South Indian food: daily fresh menu (order by noon for same-day delivery), idli/dosa and millet batters, and party orders.",
+        "info_missing": {
+          "note": "We couldn't find a working website or any reviews yet (site was down when we checked).",
+          "ask": "Ordered from them, or know their current website? Email us at hello@desiworld.net and we'll update this listing."
+        }
+      },
+      {
+        "name": "Triveni",
+        "phone": "(704) 324-3322",
+        "url": "https://www.visitrichmondva.com/listing/triveni-supermarket/15303/",
+        "notes": "Chain lists catering"
+      },
+      {
+        "name": "White Tiger",
+        "phone": "(804) 303-9563",
+        "url": "https://whitetigerva.com/"
+      }
+    ]
+  },
+  "services": {
+    "halls": [
+      {
+        "name": "Atlas 42",
+        "address": "4032 Cox Rd Suite A, Glen Allen, VA 23060",
+        "phone": "(804) 965-0420",
+        "email": "info@atlas42.com",
+        "url": "https://www.atlas42.com/",
+        "notes": "Modern event venue in Innsbrook (Glen Allen) for weddings, parties, and private celebrations. Flexible indoor/outdoor setups."
+      },
+      {
+        "name": "Cultural Center of India / CCIVA",
+        "address": "6641 Ironbridge Parkway, Chester, VA 23831",
+        "phone": "(804) 536-2524",
+        "email": "nitapansuria@yahoo.com",
+        "url": "http://ccihall.com/",
+        "notes": "Large rental hall for weddings, receptions, birthdays, and community events. Main hall ~8,000 sq ft with stage, dining hall, and commercial kitchen. Also (804) 425-6550."
+      },
+      {
+        "name": "Dover Hall",
+        "address": "1500 Manakin Rd, Manakin-Sabot, VA 23103",
+        "phone": "(804) 784-6051",
+        "url": "https://www.doverhall.com/weddings",
+        "notes": "Luxury estate wedding venue in Goochland (premium-priced). Ballroom seats ~125 plated; Glass Hall up to ~400. In-house catering. Has hosted an Indian wedding with mehndi and a mandap."
+      },
+      {
+        "name": "Govinda Restaurant banquet hall",
+        "address": "812 West Marshall Street, Richmond, VA 23220",
+        "phone": "(804) 398-3383",
+        "email": "govindarva@gmail.com",
+        "url": "https://www.govindava.com/banquet",
+        "notes": "Banquet hall with in-house catering — weddings, parties, and larger gatherings."
+      },
+      {
+        "name": "Greater Richmond Convention Center",
+        "address": "403 N 3rd St, Richmond, VA 23219",
+        "url": "https://www.richmondcenter.com/",
+        "notes": "Large downtown convention venue (e.g. Festival of India and big community events)."
+      },
+      {
+        "name": "HCV community hall (Hindu Center of Virginia)",
+        "address": "6051 Springfield Road, Glen Allen, VA 23060",
+        "phone": "(804) 346-9954",
+        "email": "Rental@HinduCenterOfVirginia.org",
+        "url": "https://www.hinducenterofvirginia.org/RentalInformation.html",
+        "notes": "Community hall rental (~250 seats) with stage, audio, and kitchen access — birthdays, weddings, and private functions. Members / community rental."
+      },
+      {
+        "name": "Hilton Richmond Hotel & Spa / Short Pump",
+        "address": "12042 West Broad Street, Richmond, VA 23233",
+        "phone": "(804) 364-3600",
+        "url": "https://www.hilton.com/en/hotels/ricwshf-hilton-richmond-hotel-and-spa-short-pump/",
+        "notes": "Wedding hotel in Short Pump. Capital Ballroom (about 10,475 sq ft) holds up to ~500 guests; venue listings note it hosts many South Asian weddings, including baraats.",
+        "tags": [
+          "Wedding hotel"
+        ]
+      },
+      {
+        "name": "Historic Tuckahoe",
+        "address": "12601 River Road, Richmond, VA 23238",
+        "email": "HistoricTuckahoe@gmail.com",
+        "url": "https://www.visithistorictuckahoe.com/plan-your-event/",
+        "notes": "Historic estate; outdoor wedding and event venue."
+      },
+      {
+        "name": "Noorani Kabab House",
+        "address": "2757 Hungary Spring Road, Henrico, VA 23294",
+        "phone": "(804) 217-8055",
+        "url": "https://sahmadzai.com/portfolio/noorani/index.html",
+        "notes": "Pakistani and Indian restaurant; event reservations for up to 150 people. Catering also available."
+      },
+      {
+        "name": "Occasions Event Hall",
+        "address": "1108 E Nine Mile Rd, Highland Springs, VA 23075",
+        "phone": "(804) 554-6915",
+        "email": "occasionseventhall@yahoo.com",
+        "url": "https://www.occasionseventhall.com/",
+        "notes": "Rental hall for weddings, birthdays, graduations, and parties. Tables/chairs, kitchenette, bar and DJ area, parking."
+      },
+      {
+        "name": "SACVI Gurdwara private events",
+        "phone": "(804) 690-8766",
+        "url": "https://richmondsikhgurdwara.org/langar-rentals/rentals/",
+        "notes": "Private event / langar hall rentals at the Richmond Sikh Gurdwara."
+      },
+      {
+        "name": "The Place at Innsbrook",
+        "address": "4036-C Cox Road, Glen Allen, VA 23060",
+        "phone": "(804) 346-2100",
+        "url": "https://www.theplaceatinnsbrook.com/",
+        "notes": "Banquet venue for weddings, parties, and meetings (up to ~225). Full-service style hall in Innsbrook."
+      },
+      {
+        "name": "White Tiger event hall",
+        "address": "3991 Glenside Drive, Richmond, VA 23228",
+        "phone": "(804) 303-9563",
+        "url": "https://whitetigerva.com/",
+        "notes": "Event hall (~80) at White Tiger Indian Restaurant & Bar — parties and smaller receptions."
+      },
+      {
+        "name": "Zaiqa party hall",
+        "address": "3409 Old Parham Road, Henrico, VA 23294",
+        "phone": "(804) 447-1117",
+        "email": "info@zaiqarva.com",
+        "url": "https://zaiqarva.com/restaurant/",
+        "notes": "Party hall at Zaiqa (Indian and Pakistani restaurant) for family or corporate events up to 50."
+      }
+    ],
+    "dance_music": [
+      {
+        "name": "Apsaras Arts Dance Group",
+        "url": "https://apsarasvirginia.com/",
+        "notes": "Bharatanatyam"
+      },
+      {
+        "name": "HCV classes",
+        "phone": "(804) 346-9954",
+        "email": "classes@hinducenterofvirginia.org",
+        "url": "https://www.hinducenterofvirginia.org/Classes.html",
+        "notes": "Bharatanatyam, Kuchipudi, Hindi, Marathi, yoga, visual arts, Bala Vikas"
+      },
+      {
+        "name": "Kalāsattva",
+        "url": "https://www.kalasattva.com/bharatnatyam",
+        "notes": "Bharatanatyam; Richmond classes"
+      },
+      {
+        "name": "Nrityaniketan",
+        "url": "https://nrityaniketan.com/new-class-information/",
+        "notes": "Richmond-area branch"
+      },
+      {
+        "name": "Taalim School of Indian Music",
+        "phone": "+1 732-898-2252",
+        "url": "https://taalim.com/classes/",
+        "notes": "Tabla; Charlottesville and Richmond branch listed"
+      },
+      {
+        "name": "Richmond Indian Dance Academy (RIDA)",
+        "area": "Richmond area — contact via site",
+        "url": "https://ridabolly.com/",
+        "notes": "Bollywood / Indian dance classes. Founded 2023 by Anshu Pal Garcha. Contact form on site: https://ridabolly.com/about-us"
+      }
+    ],
+    "tutors": [
+      {
+        "name": "Chinmaya Mission Richmond",
+        "address": "11537-A Nuckols Rd, Glen Allen, VA 23059",
+        "phone": "(804) 504-1001",
+        "email": "director@chinmayarichmond.org",
+        "url": "https://cmwrc.chinmayadc.org/richmondchapter/",
+        "notes": "Sunday Bala Vihar (Pre-K to 12th grade) plus language and shloka classes at the Chinmaya Mission Richmond chapter in Glen Allen. Same organization as the Associations listing."
+      },
+      {
+        "name": "Eye Level Learning Center of Glen Allen–Short Pump",
+        "address": "10921 W Broad St Suite B, Glen Allen, VA 23060",
+        "phone": "(804) 527-2100",
+        "notes": "math/reading learning center"
+      },
+      {
+        "name": "Huntington Learning Center — Richmond–Short Pump",
+        "address": "12020 W. Broad Street, Suite 102, Henrico, VA 23233",
+        "phone": "(804) 223-5000",
+        "url": "https://huntingtonhelps.com/locations/richmond-short-pump-va/",
+        "notes": "K–12 tutoring and test prep (math and more); in-center or online. Short Pump."
+      },
+      {
+        "name": "Kumon of Glen Allen - Short Pump",
+        "address": "4300 Pouncey Tract Rd Suite 7, Glen Allen, VA 23060",
+        "phone": "(804) 869-4019",
+        "url": "https://www.kumon.com/",
+        "notes": "math/reading learning center"
+      },
+      {
+        "name": "Kumon of Henrico - West Tower",
+        "address": "8906-I W Broad St, Richmond, VA 23294",
+        "phone": "(804) 887-7707",
+        "url": "https://www.kumon.com/henrico-west-towers",
+        "notes": "math/reading learning center"
+      },
+      {
+        "name": "Kumon of Midlothian - Pocono Crossing",
+        "address": "10444 Midlothian Turnpike, Richmond, VA 23235",
+        "phone": "(804) 677-3960",
+        "url": "https://www.kumon.com/",
+        "notes": "math/reading learning center"
+      },
+      {
+        "name": "Kumon of Richmond - Libbie",
+        "address": "6213 W Broad St, Richmond, VA 23230",
+        "phone": "(804) 256-5600",
+        "url": "https://kumon.com/richmond-libbie",
+        "notes": "math/reading learning center"
+      },
+      {
+        "name": "Kumon of Richmond - Regency",
+        "address": "8974 Quioccasin Rd, Richmond, VA 23229",
+        "phone": "(804) 467-3385",
+        "url": "https://www.kumon.com/richmond-regency",
+        "notes": "math/reading learning center"
+      },
+      {
+        "name": "Mathnasium of Midlothian",
+        "address": "15604 Westchester Commons Way, Midlothian, VA 23113",
+        "phone": "(804) 378-2211",
+        "url": "https://www.mathnasium.com/math-centers/midlothian",
+        "notes": "math/reading learning center"
+      },
+      {
+        "name": "Mathnasium of Short Pump",
+        "address": "11530 D West Broad Street, Richmond, VA 23233",
+        "phone": "(804) 364-3333",
+        "email": "shortpump@mathnasium.com",
+        "url": "https://www.mathnasium.com/math-centers/shortpump",
+        "notes": "math/reading learning center"
+      },
+      {
+        "name": "Mathnasium of Tuckahoe",
+        "address": "7110 Patterson Ave Suite B, Richmond, VA 23229",
+        "phone": "(804) 282-3805",
+        "url": "https://www.mathnasium.com/math-centers/tuckahoe",
+        "notes": "math/reading learning center"
+      },
+      {
+        "name": "Punjabi School of Richmond (PSOR)",
+        "phone": "804-502-3086",
+        "email": "PSOR.RVA@gmail.com",
+        "url": "https://richmondsikhgurdwara.org/education/punjabi-school-of-richmond-psor/",
+        "notes": "Twin Hickory Library Short Pump; ages 6+ in session / waiting list"
+      },
+      {
+        "name": "Richmond Kannada Kali",
+        "area": "Richmond and Central Virginia",
+        "email": "smitha.murthy@kannadaacademy.com",
+        "url": "https://richmondkk.kannadaacademy.com/register",
+        "notes": "Volunteer-run Kannada language classes for children in Richmond and Central Virginia, to keep Kannada language and culture going. Classes virtual, Sundays 3:00–4:30 PM; annual fee $130 (2026–27, per register page). Distinct from Richmond Kannada Sangha."
+      },
+      {
+        "name": "Richmond Tamil School (Richmond Tamil Sangam)",
+        "address": "13501 N Gayton Rd, Henrico, VA 23233",
+        "url": "https://sites.google.com/view/rts-tamil-school/classes",
+        "notes": "Fridays 5:45–8:45 pm"
+      },
+      {
+        "name": "Sylvan Learning — Short Pump",
+        "address": "200 Westgate Parkway Suite 101, Richmond, VA 23233",
+        "phone": "(804) 750-1024",
+        "notes": "math/reading learning center"
+      },
+      {
+        "name": "West End Islamic Center Sunday School",
+        "url": "https://weicrva.org/sunday-school/",
+        "notes": "New start Sep 13, 2026"
+      }
+    ],
+    "sports": [
+      {
+        "name": "acac Dolphin Swim School — Midlothian",
+        "address": "11621 Robious Road, Midlothian, VA 23113",
+        "phone": "(804) 378-1600",
+        "url": "https://acac.com/program/aquatics/",
+        "notes": "Swim school and lessons at acac Midlothian (ages 3+ group programs; private options also offered)."
+      },
+      {
+        "name": "acac Dolphin Swim School — Short Pump",
+        "address": "2201 Old Brick Road, Glen Allen, VA 23060",
+        "phone": "(804) 464-0990",
+        "url": "https://acac.com/program/aquatics/",
+        "notes": "Swim school and lessons at acac Short Pump."
+      },
+      {
+        "name": "Aqua-Tots Swim School — Midlothian",
+        "address": "1205 Carmia Way, Richmond, VA 23235",
+        "phone": "(804) 205-1184",
+        "email": "midlothianinfo@aqua-tots.com",
+        "url": "https://www.aqua-tots.com/richmond-midlothian/",
+        "notes": "Year-round swim lessons for babies, toddlers, and kids."
+      },
+      {
+        "name": "Blue Wave Taekwondo",
+        "address": "13700 Genito Road, Suite 6, Midlothian, VA 23112",
+        "phone": "(804) 794-1462",
+        "url": "https://bluewavetkd.com/locations/richmond-va-blue-wave/"
+      },
+      {
+        "name": "City of Richmond Parks — Aquatics / swim lessons",
+        "url": "https://www.rva.gov/parks-recreation/aquatics",
+        "notes": "City public pools and swim classes (indoor year-round options). Register through Richmond Parks recreation programs."
+      },
+      {
+        "name": "Goldfish Swim School — Richmond West End",
+        "address": "9782 Gayton Road, Richmond, VA 23238",
+        "phone": "(804) 441-7882",
+        "url": "https://goldfishswimschool.com/richmond-west-end/",
+        "notes": "Kids swim school (infants through ~age 12) — West End / Gayton Crossing."
+      },
+      {
+        "name": "Jaskaran Malhotra Cricket Academy",
+        "phone": "(929) 363-9524",
+        "url": "https://www.jmcricket.com/"
+      },
+      {
+        "name": "Martial Arts World Glen Allen",
+        "phone": "(804) 501-0202",
+        "url": "https://martialartsworldglenallen.com/"
+      },
+      {
+        "name": "Midlothian Tennis Club",
+        "address": "3650 Brandermill Pkwy, Midlothian, VA 23112",
+        "phone": "(804) 763-6006",
+        "url": "https://midlothiantennis.com/",
+        "notes": "Tennis club with pros and lessons for all ages and levels."
+      },
+      {
+        "name": "Parul Shah — Chess coaching",
+        "phone": "(804) 943-7962",
+        "email": "parulaaa@comcast.net",
+        "notes": "Chess coaching and classes for kids, teens, and adults (club, classes, camps, private lessons)."
+      },
+      {
+        "name": "Performance Pickleball RVA",
+        "address": "8641 Quioccasin Road, Henrico, VA",
+        "phone": "(804) 997-4964",
+        "email": "info@ppbrva.com",
+        "url": "https://ppbrva.com/",
+        "notes": "Indoor pickleball facility with lessons, clinics, and coaching."
+      },
+      {
+        "name": "Sancilio Tennis Academy",
+        "address": "Midlothian Athletic Club, 10800 Center View Dr, Richmond, VA 23235",
+        "phone": "(804) 405-8885",
+        "email": "info@sanciliotennis.com",
+        "url": "https://sanciliotennis.com/",
+        "notes": "Tennis coaching for juniors and adults (lessons and academy training). Office also in Henrico."
+      },
+      {
+        "name": "True Black Belt",
+        "address": "11367 Nuckols Rd, Glen Allen, VA 23059",
+        "phone": "(804) 944-5380",
+        "url": "https://trueblackbelt.com/"
+      }
+    ],
+    "wedding": [
+      {
+        "name": "Ajay Doshi",
+        "phone": "(309) 966-5079",
+        "notes": "Event and wedding photography."
+      },
+      {
+        "name": "DJ Geeta",
+        "address": "3400 Chestnut Springs Place, Richmond, VA 23233",
+        "phone": "(347) 247-0453",
+        "url": "https://www.weddingwire.com/biz/dj-geeta-richmond/b8d89d17dacd00d7.html",
+        "notes": "South Asian / fusion wedding DJ & MC (baraat, sangeet, reception); Asian-owned per WeddingWire."
+      },
+      {
+        "name": "Gulmohar Weddings",
+        "address": "3603 Speeks Drive, Midlothian, VA",
+        "phone": "(804) 614-4689",
+        "url": "https://www.gulmoharweddings.com/",
+        "notes": "Indian wedding decorator / planner (mandap, mehndi & sangeet decor)."
+      },
+      {
+        "name": "S & S Royal Events LLC",
+        "address": "12725 Westin Estates Dr, Glen Allen, VA 23059",
+        "phone": "+1 217-390-6997",
+        "email": "snsroyalevents@gmail.com",
+        "url": "https://snsroyalevents.com/",
+        "notes": "Indian wedding decor & planning (reception stage, sangeet, haldi); venues include CCIVA / Short Pump."
+      },
+      {
+        "name": "Sudeep Gowda",
+        "phone": "(804) 397-3007",
+        "notes": "Photographer and videographer for events and weddings."
+      },
+      {
+        "name": "The Wedding Elegance / Chetali Shah",
+        "url": "https://www.theweddingelegance.com/indian-wedding-planner-virginia/",
+        "notes": "Traveling; lists Richmond"
+      },
+      {
+        "name": "Tum Hi Ho Events (Virginia / DMV)",
+        "phone": "(336) 447-3689",
+        "email": "info@TumHiHoEvents.com",
+        "url": "https://www.tumhihoevents.com/virginia-wedding-planner",
+        "notes": "Indian wedding planners listing Richmond among VA cities; HQ Edison NJ — traveling / regional."
+      },
+      {
+        "name": "Xiaoqi Li Photography",
+        "email": "hello@xiaoqili.com",
+        "url": "https://xiaoqili.com/",
+        "notes": "Richmond photographer with documented Indian / multicultural weddings (e.g. Branch Museum)."
+      }
+    ],
+    "mehndi": [
+      {
+        "name": "Hennafy Studio",
+        "address": "3912 Alderleaf Ln, Richmond, VA 23223",
+        "phone": "(443) 805-8160",
+        "url": "https://www.hennafy.com/"
+      },
+      {
+        "name": "TheHennaLady",
+        "area": "Chesterfield",
+        "phone": "(804) 314-1738",
+        "email": "mail@thehennalady.com",
+        "url": "http://www.thehennalady.com/"
+      }
+    ],
+    "beauty": [
+      {
+        "name": "A1 Brows",
+        "address": "7801 W Broad St Ste 9, Richmond, VA 23294",
+        "phone": "(804) 672-7697",
+        "url": "https://www.a1brows.com/",
+        "notes": "Also Glen Allen: 1080 Virginia Center Pkwy Ste 113 · (804) 330-6577"
+      },
+      {
+        "name": "Art Brows",
+        "address": "7574 W Broad St, Henrico, VA 23228",
+        "phone": "(804) 716-0019",
+        "url": "https://www.fresha.com/lvp/art-brows-west-broad-street-henrico-9R5eKE",
+        "notes": "Walk-in eyebrow threading and henna parlor. Booking via Fresha."
+      },
+      {
+        "name": "BYOU Laser Clinic (Glen Allen)",
+        "address": "4332 Pouncey Tract Rd, Glen Allen, VA 23060",
+        "phone": "(804) 584-6399",
+        "url": "https://www.byoulaserclinic.com/",
+        "notes": "Laser hair removal, skin and body treatments. Multi-city med spa; text line shown."
+      },
+      {
+        "name": "Miracle Eyebrows (Chesterfield Towne Center)",
+        "address": "11500 Midlothian Tpke Space 632, Richmond, VA 23235",
+        "phone": "(804) 379-4372",
+        "url": "https://www.mbrows.com/areas-served/chesterfield-town-center-(store)",
+        "notes": "Chesterfield Towne Center store page on mbrows.com."
+      },
+      {
+        "name": "Nilam Threading & Spa",
+        "address": "9920 Midlothian Turnpike, North Chesterfield, VA 23235",
+        "phone": "(804) 467-1756"
+      },
+      {
+        "name": "OnfleekBROWS LLC (Meghna Magar)",
+        "address": "8760 Landmark Rd Suite B, Henrico, VA 23228",
+        "email": "onfleekbrowsnbeauty@gmail.com",
+        "url": "https://book.heygoldie.com/f3ec05573c7f",
+        "notes": "Booking via Heygoldie"
+      },
+      {
+        "name": "Priya Threading Zone at Posh Nails Salon",
+        "address": "13700 Genito Rd Suite 7, Midlothian, VA 23112",
+        "phone": "(804) 210-6623",
+        "notes": "Threading booth inside Posh Nails Salon. Threading and waxing; by appointment."
+      },
+      {
+        "name": "Roopam Esthetics Medspa",
+        "address": "5213 Hickory Park Dr Ste B, Glen Allen, VA 23059",
+        "phone": "(804) 728-9431",
+        "url": "https://roopamesth.square.site/",
+        "notes": "Glen Allen threading/medspa (Vineela)."
+      },
+      {
+        "name": "Salon Tas",
+        "address": "1807 Raintree Drive, Richmond, VA 23238",
+        "phone": "(804) 302-0551",
+        "url": "https://salontas.com/",
+        "notes": "South Asian hair and bridal. Text preferred; also call (804) 447-5802."
+      },
+      {
+        "name": "Shortpump Threading",
+        "address": "4300 Pouncey Tract Rd Ste H-16, Glen Allen, VA 23060",
+        "phone": "(804) 512-2835",
+        "email": "shortpumpthreading@gmail.com",
+        "url": "https://shortpumpthreading.com/"
+      },
+      {
+        "name": "Glam by MK (Manpreet Kaur)",
+        "area": "Glen Allen, travels",
+        "url": "https://www.theknot.com/marketplace/glam-by-mk-glen-allen-va-2078290",
+        "notes": "Bridal hair and makeup; travels to clients. Instagram @_glam_by_mk_"
+      },
+      {
+        "name": "Pankti Shimmers",
+        "area": "Mobile — contact via site",
+        "phone": "804-274-9886",
+        "url": "https://panktishimmers.com/makeup-artist-in-richmond-va",
+        "notes": "Mobile South Asian bridal makeup and saree draping."
+      },
+      {
+        "name": "Best Brows",
+        "address": "10823 W Broad St, Glen Allen, VA 23060",
+        "phone": "(804) 716-7728",
+        "url": "https://www.yelp.com/biz/best-brows-glen-allen",
+        "notes": "Threading, waxing, tinting, lash extensions. Walk-ins welcome (Parkside Marketplace)."
+      }
+    ],
+    "health": [
+      {
+        "name": "Shine Dental",
+        "address": "9601 Amberdale Drive, Richmond, VA 23236",
+        "phone": "(804) 554-0010",
+        "url": "https://www.shinedentalva.com/",
+        "notes": "Family dental practice in Richmond for checkups, cleanings and other general dentistry. Same-day appointments can be booked on the office website."
+      }
+    ],
+    "legal": [
+      {
+        "name": "Challa Law Group",
+        "address": "5040 Sadler Place #200, Glen Allen, VA 23060",
+        "phone": "(804) 360-8482",
+        "email": "info@challalaw.com",
+        "url": "https://challalaw.com/"
+      },
+      {
+        "name": "Fayad Law, P.C. (Richmond)",
+        "address": "8501 Mayland Dr. Suite 101, Richmond, VA 23294",
+        "phone": "(804) 249-4747",
+        "url": "https://fayadlaw.com/richmond/",
+        "notes": "Immigration incl. H-1B / employment visas; Indian-serving. Also Fairfax & DC offices."
+      },
+      {
+        "name": "The Patel Law Firm, PLLC",
+        "address": "10301 Memory Lane, Suite 201, Chesterfield, VA 23832",
+        "phone": "(804) 420-8230",
+        "url": "https://www.patellawfirmva.com/",
+        "notes": "Litigation, traffic/criminal, estate planning, insurance defense, business — Greater Richmond."
+      }
+    ],
+    "insurance_real_estate": [
+      {
+        "name": "Kinjal Patel / The Davis Group",
+        "address": "6802 Paragon Place, Richmond, VA 23230",
+        "phone": "(804) 301-7938",
+        "email": "kinjal@centralvarealty.com",
+        "url": "https://www.centralvarealty.com/team/kinjal-patel"
+      },
+      {
+        "name": "Parnita Singh / Love Richmond Homes (Virginia Capital Realty)",
+        "address": "1106 North Thompson Street, Richmond, VA 23230",
+        "phone": "(804) 513-0019",
+        "email": "realtorparnita@gmail.com",
+        "url": "https://loverichmondhomes.com/",
+        "notes": "Realtor — Richmond, Glen Allen, Henrico, Midlothian, Chesterfield."
+      },
+      {
+        "name": "The Ricky Patel Agency (Brightway)",
+        "address": "4101 Cox Rd Ste 200 Ofc 215, Glen Allen, VA 23060",
+        "phone": "(804) 231-8054",
+        "email": "ricky.patel@brightway.com",
+        "url": "https://www.brightway.com/agencies/va/glen-allen/0826"
+      }
+    ],
+    "banking_finance": [
+      {
+        "name": "Hemang Oza, MBA (Finance) — Southern Bank",
+        "address": "Southern Bank Richmond branch, 7130 Glen Forest Drive, Richmond, VA 23226",
+        "phone": "(757) 446-6911",
+        "fax": "(757) 446-6986",
+        "email": "hemang.oza@southernbank.com",
+        "url": "https://www.southernbank.com/",
+        "notes": "Senior Vice President / Commercial Banker at Southern Bank (in business since 1901). Works with physicians, dentists and the Indian community. NMLS #374263. Hemang's office is in Norfolk and he also serves Richmond clients. Southern Bank's Richmond branch phone: (804) 719-7017.",
+        "details": {
+          "summary": "Services offered",
+          "intro": "We offer all banking products in Virginia and NE North Carolina.",
+          "groups": [
+            {
+              "title": "Loans",
+              "items": [
+                "Practice finance (Medical & Dental, up to 100% financing)",
+                "Commercial real estate: construction to perm for owner-occupied CRE (SBA 504 / Conventional)",
+                "HELOC (owner-occupied residential homes)",
+                "Home mortgage for purchasing existing homes; construction to perm for owner-occupied homes",
+                "Personal & Business Visa credit cards"
+              ]
+            },
+            {
+              "title": "Retail banking",
+              "items": [
+                "Personal & Business checking / savings / CDs / Money Market accounts",
+                "Online banking & Treasury services",
+                "Merchant services (credit card processing)"
+              ]
+            },
+            {
+              "title": "Wealth management",
+              "items": [
+                "Financial planning and investments",
+                "Retirement accounts (IRA / 401k)",
+                "Stocks / Bonds / Money Market etc."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "accounting_tax": [
+      {
+        "name": "Chirag Patel CPA PLLC",
+        "address": "4860 Cox Road Suite 200, Glen Allen, VA 23060",
+        "phone": "(804) 719-1711",
+        "fax": "(804) 977-2714",
+        "email": "chiragpatel@chiragpatelcpa.com",
+        "url": "https://www.chiragpatelcpa.com/",
+        "notes": "CPA firm for individuals and businesses: tax returns and planning, bookkeeping, payroll and QuickBooks. Second office in Chesapeake (Hampton Roads).",
+        "details": {
+          "summary": "Services offered",
+          "intro": "Free initial consultation.",
+          "groups": [
+            {
+              "title": "Individuals",
+              "items": [
+                "Personal financial planning",
+                "Estate planning",
+                "Elder care"
+              ]
+            },
+            {
+              "title": "Business",
+              "items": [
+                "Small business accounting",
+                "Payroll",
+                "Part-time CFO",
+                "Audits, reviews and compilations",
+                "Cash flow management",
+                "Bank financing",
+                "Business valuation",
+                "Strategic business planning",
+                "Succession planning",
+                "New business formation",
+                "Non-profit organizations",
+                "Internal controls",
+                "Litigation support"
+              ]
+            },
+            {
+              "title": "Tax",
+              "items": [
+                "Tax preparation",
+                "Tax planning",
+                "IRS audit representation",
+                "Help with IRS problems: back taxes, unfiled returns, payroll tax issues, liens, levies, wage garnishment, payment plans, offer in compromise, innocent spouse relief"
+              ]
+            },
+            {
+              "title": "QuickBooks",
+              "items": [
+                "Setup",
+                "Training",
+                "Tune-up"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "travel": [
+      {
+        "name": "Gopalakrishna Kaliyaperumal",
+        "phone": "(804) 625-5927",
+        "notes": "Airport taxi Richmond ↔ IAD (Dulles)."
+      },
+      {
+        "name": "Hiral Kumar",
+        "phone": "(804) 997-9330",
+        "notes": "Airport taxi / shuttle Richmond ↔ IAD (Dulles)."
+      },
+      {
+        "name": "Jannat Travel & Tours",
+        "address": "10404 Patterson Avenue, Henrico, VA 23238",
+        "phone": "(804) 479-0789",
+        "email": "as@jannattraveltours.com",
+        "url": "https://jannattraveltours.com/",
+        "notes": "Airline consolidator fares (Gulf carriers + others); visa/passport incl. India; Hajj/Umrah. Indian-serving (mixed Muslim/South Asian)."
+      },
+      {
+        "name": "Mahendra",
+        "phone": "(804) 502-2149",
+        "notes": "Airport taxi / pickup-drop Richmond ↔ IAD (Dulles)."
+      },
+      {
+        "name": "New Flights Travel Inc",
+        "address": "Glen Allen, VA 23060",
+        "phone": "(804) 360-5906",
+        "notes": "International airline tickets, custom holiday packages and cruises."
+      },
+      {
+        "name": "Pritpal",
+        "phone": "(804) 269-6456",
+        "notes": "Airport taxi / pickup-drop Richmond ↔ IAD (Dulles)."
+      },
+      {
+        "name": "Richmond Limousine",
+        "address": "10101 W Broad St, Glen Allen, VA 23060",
+        "phone": "(804) 266-2800",
+        "email": "Info@RichmondLimo.com",
+        "url": "https://richmondlimo.com/",
+        "notes": "Limo, van, sedan, and bus chauffeured service, including airport runs."
+      },
+      {
+        "name": "Rose Travel & Tours",
+        "address": "4414 Walton Farms Dr, Henrico, VA 23294",
+        "phone": "(804) 273-1740",
+        "notes": "India airfare and travel planning for the Richmond metro."
+      },
+      {
+        "name": "Travtask LLC",
+        "address": "3619 Chamberlayne Ave, Richmond, VA 23227",
+        "phone": "(888) 595-6609",
+        "email": "contact@travtask.com",
+        "url": "https://www.travtask.com/",
+        "notes": "Richmond-based travel agency; flight deals focus."
+      }
+    ],
+    "wellness_spiritual": [
+      {
+        "name": "AURJYOTISHCHAKRA — Parul Shah",
+        "phone": "(804) 943-7962",
+        "email": "parulaaa@comcast.net",
+        "notes": "Educational & awareness sessions: Ayurveda in daily life; spiritual Jyotish awareness; chakra & meditation awareness; meditation teacher training. Individual sessions and structured training"
+      }
+    ],
+    "nanny_cook_elder": [
+      {
+        "name": "Maa Durga Homecare",
+        "address": "5348 Twin Hickory Rd, Glen Allen, VA 23059",
+        "phone": "(804) 426-9244",
+        "notes": "Elder / in-home supportive care; no consumer website"
+      }
+    ],
+    "business_broker": [
+      {
+        "name": "Transworld Business Advisors — Rupesh Bharad",
+        "tags": [
+          "business-broker",
+          "M&A",
+          "Glen-Allen"
+        ],
+        "address": "5300 Hickory Park Drive, Suite 225, Glen Allen, VA 23059",
+        "phone": "(804) 835-6363",
+        "email": "rupesh@tworld.com",
+        "url": "https://www.tworld.com/agent/rupeshbharad/",
+        "notes": "Business broker (buy/sell businesses), M&A and exit planning."
+      }
+    ],
+    "printing_signs": [
+      {
+        "name": "Printco Signs",
+        "address": "Glen Allen, VA 23060",
+        "phone": "(804) 552-3430",
+        "email": "info@printcosigns.com",
+        "url": "https://www.printcosigns.com/",
+        "notes": "Custom signs, banners, business cards and other printing for businesses and personal events; online ordering."
+      }
+    ],
+    "auto": [
+      {
+        "name": "Burleigh's Body Shop",
+        "address": "2211 Tazewell St, Richmond, VA 23222",
+        "phone": "(804) 321-6701",
+        "email": "mcorbin@burleighsbodyshop.com",
+        "url": "https://www.burleighsbodyshop.com/",
+        "notes": "Auto body and collision repair shop in Richmond. The shop works on Teslas and other vehicles."
+      },
+      {
+        "name": "S&S Auto Body Shop",
+        "address": "5001 W Clay St, Richmond, VA 23230",
+        "phone": "(804) 288-8091",
+        "email": "ssbodyshopss@gmail.com",
+        "url": "https://bestbodyshoprichmond.com/",
+        "notes": "Auto body and collision repair shop in Richmond, including paint, glass and dent repair."
+      }
+    ],
+    "schools": [
+      {
+        "name": "Academy of Academic Excellence",
+        "address": "12345 Gayton Road, Richmond, VA 23238",
+        "phone": "(804) 740-6500",
+        "email": "Dean@academy-of-excellence.com",
+        "url": "https://academy-of-excellence.com/",
+        "notes": "PreK–5 private school; founded by Rita T. Busch."
+      },
+      {
+        "name": "Montessori Kids Universe Short Pump",
+        "address": "3450A Lauderdale Drive, Richmond, VA 23233",
+        "phone": "(804) 652-9773",
+        "email": "admin.shortpump@mkuschools.com",
+        "url": "https://shortpump.montessorikidsuniverse.com/",
+        "notes": "Montessori preschool and child care."
+      },
+      {
+        "name": "West End Montessori School",
+        "address": "9307 Quioccasin Road, Richmond, VA 23229",
+        "phone": "(804) 523-7536",
+        "url": "https://westendmontessori.com/",
+        "notes": "Montessori private school serving Early Childhood through 6th grade."
+      }
+    ],
+    "funeral_cremation": [
+      {
+        "name": "Affinity Funeral Service",
+        "address": "2720 Enterprise Parkway, Richmond, VA 23294",
+        "phone": "804-477-3136",
+        "email": "info@affinityfuneralservice.com",
+        "url": "https://affinityfuneralservice.com/",
+        "notes": "Family-owned funeral home with a company-owned crematory; cremated remains are usually returned in about 3–5 days. Second chapel at 8074 Mechanicsville Turnpike, Mechanicsville, VA 23111."
+      },
+      {
+        "name": "Bliley's — Central",
+        "address": "3801 Augusta Avenue, Richmond, VA 23230",
+        "phone": "(804) 355-3800",
+        "email": "info@blileys.com",
+        "url": "https://www.blileys.com/contact/central",
+        "notes": "Funeral and cremation; cremations are done at Bliley's own Cremation Center (Chippenham location)."
+      },
+      {
+        "name": "Bliley's — Chippenham (Cremation Center)",
+        "address": "6900 Hull Street Road, Richmond, VA 23224",
+        "phone": "(804) 545-6900",
+        "email": "info@blileys.com",
+        "url": "https://www.blileys.com/services/cremation-center",
+        "notes": "Funeral home with Bliley's own on-site Cremation Center. Bliley's says families can usually arrange to witness the cremation; ask when you call."
+      },
+      {
+        "name": "Bliley's — Staples Mill",
+        "address": "8510 Staples Mill Road, Richmond, VA 23228",
+        "phone": "(804) 523-8510",
+        "email": "info@blileys.com",
+        "url": "https://www.blileys.com/contact/staples-mill",
+        "notes": "Funeral and cremation; cremations are done at Bliley's own Cremation Center (Chippenham location)."
+      },
+      {
+        "name": "Morrissett Funeral and Cremation Service",
+        "address": "6500 Iron Bridge Rd, Richmond, VA 23234",
+        "phone": "(804) 275-7828",
+        "email": "info@morrissett.com",
+        "url": "https://www.morrissett.com/",
+        "notes": "Locally owned funeral home (Chesterfield side) providing its own crematory services; direct cremation or cremation with a service before or after. Open 9am–5pm daily, available 24 hours."
+      },
+      {
+        "name": "Nelsen Funeral Home & Crematory",
+        "address": "4650 South Laburnum Avenue, Richmond, VA 23231",
+        "phone": "804-222-8601",
+        "url": "https://www.dignitymemorial.com/funeral-homes/virginia/richmond/nelsen-richmond/5086",
+        "notes": "Funeral home and crematory (East End / Henrico), serving families since 1892. Viewing before cremation is offered; reception center next door. Part of the Dignity Memorial network."
+      },
+      {
+        "name": "Woody Funeral Home — Atlee Chapel",
+        "address": "9271 Shady Grove Road, Mechanicsville, VA 23116",
+        "phone": "804-730-0035",
+        "url": "https://www.dignitymemorial.com/funeral-homes/virginia/mechanicsville/woody-funeral-home-atlee-chapel/4560",
+        "notes": "Full-service funeral and cremation chapel; cremations are done at Woody's own crematory at the Parham Chapel. Part of the Dignity Memorial network."
+      },
+      {
+        "name": "Woody Funeral Home — Huguenot Chapel",
+        "address": "1020 Huguenot Road, Midlothian, VA 23113",
+        "phone": "804-794-1000",
+        "url": "https://www.dignitymemorial.com/funeral-homes/virginia/midlothian/woody-funeral-home-huguenot-chapel/4712",
+        "notes": "Full-service funeral and cremation chapel; cremations are done at Woody's own crematory at the Parham Chapel. Part of the Dignity Memorial network."
+      },
+      {
+        "name": "Woody Funeral Home — Parham Chapel",
+        "address": "1771 North Parham Road, Richmond, VA 23229",
+        "phone": "804-288-3013",
+        "url": "https://www.dignitymemorial.com/funeral-homes/virginia/richmond/woody-funeral-home-parham/4710",
+        "notes": "Funeral and cremation, serving all faiths since 1905. Has its own on-site crematory, which serves all Woody locations. Part of the Dignity Memorial network."
+      }
+    ]
+  },
+  "marketplace": [
+    {
+      "name": "AryaFashions",
+      "phone": "(804) 868-5160",
+      "email": "info@aryafashions.com",
+      "url": "https://www.aryafashions.com/",
+      "notes": "Online Jadau/Kundan jewelry; Central Virginia 804 Also etsy.com/shop/aryafashions · Instagram @shoparyafashions."
+    },
+    {
+      "name": "BNJ Fashions",
+      "address": "4448 Willow Run Terrace, Glen Allen, VA 23060",
+      "url": "https://www.facebook.com/BNJFashions/",
+      "notes": "Ethnic Indian dresses, sarees, jewelry by appointment (Richmond Magazine).Confirm hours before visiting."
+    },
+    {
+      "name": "My India Goods LLC",
+      "address": "11505 Dublin Rd, Glen Allen, VA 23060"
+    },
+    {
+      "name": "Nihal Fashions",
+      "address": "7410 Hull Street Rd Ste 200 Unit #139, North Chesterfield, VA 23235",
+      "phone": "(804) 298-1237",
+      "email": "sales@nihalfashions.com",
+      "url": "https://www.nihalfashions.com/",
+      "notes": "Online / office suite, not a walk-in boutique"
+    },
+    {
+      "name": "SHRISH LLC",
+      "phone": "(765) 325-5577",
+      "url": "https://www.shrish.co/",
+      "notes": "Specialty Andhra pantry (pickles/podi/sweets + seasonal mangoes), not clothing. No public storefront; local pickup Short Pump / Chesterfield / Mechanicsville after order."
+    },
+    {
+      "name": "Sri Saanvi Fashions",
+      "address": "Glen Allen, VA 23060",
+      "phone": "(804) 292-1674",
+      "email": "sales@srisaanvifashions.com",
+      "url": "https://srisaanvifashions.com/",
+      "notes": "Online / residential base; sarees & Indian dresses"
+    },
+    {
+      "name": "Vraj Jewelers LLC",
+      "address": "10891 Holman Ridge Rd, Glen Allen, VA 23059",
+      "notes": "Jewelry."
+    }
+  ],
+  "associations": [
+    {
+      "name": "Chinmaya Mission Richmond",
+      "address": "11537-A Nuckols Rd, Glen Allen, VA 23059",
+      "phone": "(804) 504-1001",
+      "email": "director@chinmayarichmond.org",
+      "url": "https://cmwrc.chinmayadc.org/richmondchapter/",
+      "notes": "Richmond chapter of Chinmaya Mission (Vedanta / Hindu spiritual study). Sunday Bala Vihar values classes for kids Pre-K to 12th grade, plus language and shloka classes, Gita chanting and youth camps. Chapter home page also lists (804) 364-1396."
+    },
+    {
+      "name": "Cultural Center of India / CCIVA",
+      "address": "6641 Ironbridge Parkway, Chester, VA 23831",
+      "phone": "(804) 536-2524",
+      "url": "https://cciva.info/"
+    },
+    {
+      "name": "GRAMAM (Greater Richmond Association of Malayalees)",
+      "email": "gramam.va@gmail.com",
+      "url": "https://gramam.net/",
+      "notes": "Malayalee association; ~300 families"
+    },
+    {
+      "name": "GRBA / Greater Richmond Bengali Association",
+      "address": "PO Box 4622, Glen Allen, VA 23058",
+      "email": "info@mygrba.org",
+      "url": "https://www.mygrba.org/",
+      "notes": "Bengali association"
+    },
+    {
+      "name": "Greater Richmond Marathi Mandal",
+      "url": "https://www.grmm.us/",
+      "notes": "Marathi association (GRMM)"
+    },
+    {
+      "name": "Greater Richmond Telugu Association",
+      "phone": "(804) 601-0106",
+      "url": "https://www.grtava.com/",
+      "notes": "Also known as GRTA / Telugu community"
+    },
+    {
+      "name": "Gujarati Samaj RVA",
+      "email": "info@gujaratisamajrva.org",
+      "url": "https://www.gujaratisamajrva.org/",
+      "notes": "Gujarati Samaj"
+    },
+    {
+      "name": "India Association of Virginia",
+      "email": "info@iava.us",
+      "url": "https://iava.us/",
+      "notes": "Metro Richmond & Tri-cities (IAVA)"
+    },
+    {
+      "name": "ISKCON Richmond",
+      "address": "14698 Scotchtown Rd, Montpelier, VA 23192",
+      "phone": "+1 (267) 475-6926",
+      "email": "connect@iskconrichmond.org",
+      "url": "https://www.iskconrichmond.org/",
+      "notes": "Krishna (Bhakti yoga) spiritual community with a children's school, book club, and mantra music. Saturday program at 10825 Midlothian Tpke, North Chesterfield, VA 23235."
+    },
+    {
+      "name": "Nepali Community of Greater Richmond (NCRVA)",
+      "area": "Richmond, VA 23227",
+      "phone": "(601) 291-3886",
+      "email": "nepalicommunityrichmondva@ncrva.org",
+      "url": "https://www.ncrva.org/",
+      "notes": "Nepali community organization for Greater Richmond. Cultural events, community support, and a gathering point for Nepali-Americans and people of Nepali descent."
+    },
+    {
+      "name": "Odia Society RVA",
+      "area": "Richmond, VA 23233",
+      "url": "https://www.odiasocietyrva.org/",
+      "notes": "Odia (Odisha) cultural nonprofit, 501(c)(3). Website currently opens a members' page."
+    },
+    {
+      "name": "Richmond Kannada Sangha",
+      "url": "https://www.richmond-kannadasangha.org/",
+      "notes": "Kannada association (RKS)"
+    },
+    {
+      "name": "Richmond Rasikas",
+      "url": "https://www.richmondrasikas.org/",
+      "notes": "Carnatic classical music society. Concerts held at Hindu Center of Virginia, 6051 Springfield Rd, Glen Allen, VA 23060 (venue, not their office)."
+    },
+    {
+      "name": "Richmond Sai Center (Sathya Sai Center of Richmond)",
+      "address": "6051 Springfield Road, Glen Allen, VA 23060",
+      "phone": "(804) 346-9954",
+      "url": "https://www.richmondsathyasaicenter.org/",
+      "notes": "Meets Sundays 9:30am–12pm in the Hindu Center of Virginia basement: bhajans, study circle and Balvikas (kids' values classes). Open to all. Phone is the Hindu Center's number."
+    },
+    {
+      "name": "Richmond Tamil Sangam",
+      "url": "https://www.richmondtamilsangam.org/",
+      "notes": "Tamil sangam / community"
+    },
+    {
+      "name": "Royal Rajasthanis of Richmond (RRR)",
+      "area": "Richmond / Glen Allen, VA",
+      "email": "contact@rrrva.org",
+      "url": "https://rrrva.org/",
+      "notes": "Rajasthani community association (Parivaar-style); founded 2021"
+    },
+    {
+      "name": "Sewa International — Richmond Chapter",
+      "area": "Richmond, VA",
+      "phone": "(804) 334-1980",
+      "email": "Richmond@sewausa.org",
+      "url": "https://www.sewausa.org/Richmond",
+      "notes": "Richmond chapter of Sewa International, a Hindu faith-based service nonprofit: family services, tutoring, and volunteer hours for teens. Chapter coordinator: Vivek Chamala.",
+      "info_missing": {
+        "note": "No street address or dated local events published yet.",
+        "ask": "Know their address or upcoming events? Email us at hello@desiworld.net and we'll update this listing."
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "CCIVA Navratri",
+      "url": "https://cciva.info/",
+      "dates": "Oct 16–17 & 23–24, 2026"
+    },
+    {
+      "name": "CCI Navratri Weekend 2 — Garba & Raas with Kalpesh Kharva",
+      "dates": "Oct 23–24, 2026",
+      "address": "6641 Iron Bridge Pkwy, Chester, VA 23831",
+      "url": "https://cciva.info/",
+      "notes": "Cultural Center of India. Fri–Sat, garba from 8pm with live music by Kalpesh Kharva; complimentary food 7–9pm. Tickets $15, students with ID $10, CCI members free. Details on the CCI site."
+    },
+    {
+      "name": "Diwali Storytime & Fun with Aditi Wardhan Singh",
+      "dates": "Oct 26, 2026",
+      "address": "Tuckahoe Area Library, 1901 Starling Dr, Henrico, VA 23229",
+      "phone": "(804) 501-1929",
+      "url": "https://henricolibrary-va.libcal.com/event/17271573",
+      "notes": "Henrico County Public Library, Community Authors Showcase, Mon 6–7pm, TU Meeting Room. Aditi Wardhan Singh (Raising World Children) reads her bilingual English/Hindi book Our Diwali, Huumari Diwali, with interactive Diwali activities. All ages. Registration form: https://forms.gle/omAGDETCMyDbWCTD7"
+    },
+    {
+      "name": "BAPS Richmond Kids’ Diwali Celebration",
+      "address": "7041 Route 1, North Chesterfield, VA 23237",
+      "phone": "(804) 275-3726",
+      "url": "https://www.baps.org/richmond/events/kids-diwali-celebration",
+      "notes": "At BAPS Shri Swaminarayan Mandir on Route 1. Sun 1–7pm. A family Diwali celebration for kids, with hands-on activities about Diwali traditions and values.",
+      "dates": "Nov 1, 2026"
+    },
+    {
+      "name": "ISCOVA Diwali Celebration",
+      "dates": "Nov 7, 2026",
+      "address": "6641 Iron Bridge Pkwy, Chester, VA 23831",
+      "url": "https://iscova.com/",
+      "notes": "Indian Sports Club of Virginia's yearly Diwali party at the Cultural Center of India. Sat 6–11pm. Adults $75 in advance or $100 at the door; kids under 18 free. RSVP by Nov 1 on the ISCOVA site."
+    },
+    {
+      "name": "BAPS Richmond Diwali and Chopda Pujan",
+      "address": "7041 Route 1, North Chesterfield, VA 23237",
+      "phone": "(804) 275-3726",
+      "url": "https://www.baps.org/richmond/events/diwali-and-chopda-pujan",
+      "notes": "At BAPS Shri Swaminarayan Mandir on Route 1. Sun 2–8pm. Diwali celebration with Chopda Pujan (blessing of new account books), ending with fireworks.",
+      "dates": "Nov 8, 2026"
+    },
+    {
+      "name": "Hindu Center of Virginia Annakut Mahotsav",
+      "dates": "Nov 10, 2026",
+      "address": "6051 Springfield Rd, Glen Allen, VA 23060",
+      "phone": "(804) 346-9954",
+      "url": "https://www.therichmondtemple.org/",
+      "notes": "At The Richmond Temple on the Hindu Center of Virginia campus. Tue: samagri offering 6:30pm, puja & path 7pm, prasad/dinner to follow. Annakut, a “mountain” of food offered in devotion after Diwali."
+    },
+    {
+      "name": "CCIVA Diwali dinner",
+      "url": "https://cciva.info/",
+      "dates": "Nov 14, 2026"
+    },
+    {
+      "name": "BAPS Richmond Annakut Darshan",
+      "address": "4204 Hermitage Rd, Richmond, VA 23227",
+      "phone": "(804) 275-3726",
+      "url": "https://www.baps.org/richmond/events/annakut-darshan",
+      "notes": "At the new BAPS Nutan Mandir on Hermitage Rd. Sat 12–6pm. Hindu New Year (the day after Diwali) with Annakut darshan, a “mountain” of hundreds of vegetarian dishes offered in devotion.",
+      "dates": "Nov 14, 2026"
+    }
+  ]
+}

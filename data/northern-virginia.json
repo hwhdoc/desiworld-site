@@ -1,0 +1,1997 @@
+{
+  "brand": "Desi World",
+  "tagline": "Northern Virginia’s curated one-stop for Indian life — faith, food, services, marketplace, associations, events.",
+  "city": "Northern Virginia",
+  "tabs": [
+    "Faith",
+    "Food",
+    "Services",
+    "Marketplace",
+    "Associations",
+    "Events"
+  ],
+  "faith": [
+    {
+      "name": "BAPS Shri Swaminarayan Mandir — Northern Virginia",
+      "address": "4160 Pleasant Valley Road, Chantilly, VA 20151",
+      "phone": "(571) 299-4788",
+      "url": "https://www.baps.org/northernvirginia",
+      "notes": "BAPS Hindu mandir for Northern Virginia.",
+      "subarea": "chantilly"
+    },
+    {
+      "name": "Durga Temple of Virginia",
+      "address": "8400 Durga Place, Fairfax Station, VA 22039",
+      "phone": "(703) 690-9355",
+      "email": "contact@durgatemple.org",
+      "url": "https://www.durgatemple.org/",
+      "notes": "Flagship Fairfax Station temple.",
+      "subarea": "fairfax"
+    },
+    {
+      "name": "Gurdwara Sahib Sikh Sangat of Virginia",
+      "address": "3901 Centerview Drive, Suites C & D, Chantilly, VA 20151",
+      "phone": "(703) 646-2529",
+      "email": "contact@sikhsangatofva.org",
+      "url": "https://sikhsangatofva.org/",
+      "notes": "Chantilly gurdwara; weekly diwans Thu and Sun.",
+      "subarea": "chantilly"
+    },
+    {
+      "name": "Hindu Vedic Temple of Virginia",
+      "address": "21580 Atlantic Blvd, Suite 105, Sterling, VA 20166",
+      "phone": "(703) 723-0033",
+      "url": "https://www.hinduvedictemple.org/",
+      "notes": "Hindu temple; call to confirm hours.",
+      "subarea": "ashburn-sterling"
+    },
+    {
+      "name": "Jain Temple of Virginia (JTVA)",
+      "address": "3656 Centerview Drive, Unit 5, Chantilly, VA 20151",
+      "phone": "(571) 299-6688",
+      "email": "contact@jaintempleva.org",
+      "url": "https://www.jaintempleva.org/",
+      "notes": "Local Jain derasar.",
+      "subarea": "chantilly"
+    },
+    {
+      "name": "Raj Khalsa Gurdwara",
+      "address": "22821 Silverbrook Center Drive, Sterling, VA 20166",
+      "phone": "(703) 376-3430",
+      "notes": "Sterling gurdwara.",
+      "subarea": "ashburn-sterling"
+    },
+    {
+      "name": "Rajdhani Mandir",
+      "address": "4525 Pleasant Valley Road, Chantilly, VA 20151",
+      "phone": "(703) 378-8401",
+      "url": "https://rajdhanimandir.org/",
+      "notes": "Major NOVA Hindu temple.",
+      "subarea": "chantilly"
+    },
+    {
+      "name": "Sikh Center of Virginia (Gurdwara)",
+      "subarea": "prince-william",
+      "address": "8015 Buckhall Road, Manassas, VA 20111",
+      "phone": "(703) 368-1300",
+      "email": "scvgurdwara@gmail.com",
+      "url": "https://sikhcenterofvirginia.org/",
+      "notes": "Prince William County's gurdwara off Buckhall Rd, started in 2009. Sunday diwan and langar, plus Wednesday evening Rehras and langar."
+    },
+    {
+      "name": "Sikh Foundation of Virginia",
+      "address": "7250 Ox Road, Fairfax Station, VA 22039",
+      "phone": "(703) 323-8849",
+      "notes": "Gurdwara / Sikh community.",
+      "subarea": "fairfax"
+    },
+    {
+      "name": "Singh Sabha Gurdwara",
+      "address": "12001 Braddock Road, Fairfax, VA 22030",
+      "phone": "(703) 278-8333",
+      "url": "https://ssgva.org/",
+      "notes": "Public walk-in gurdwara (est. 1998).",
+      "subarea": "fairfax"
+    },
+    {
+      "name": "Sri Lakshmi Narasimha Swamy Seva Samiti (SLNS Temple)",
+      "address": "26532 Gum Spring Road, Chantilly, VA 20152",
+      "phone": "(571) 567-5731",
+      "url": "https://slnst.org/",
+      "notes": "Hindu temple (South Riding / Gum Spring side); daily morning hours, longer on weekends; Tuesday Hanuman Vadamala Archana; canteen.",
+      "subarea": "chantilly"
+    },
+    {
+      "name": "Sri Sathya Sai Center of Loudoun",
+      "address": "Legacy Elementary School, 22995 Minerva Drive, Ashburn, VA 20148",
+      "phone": "(571) 842-1969",
+      "email": "president@loudounsai.org",
+      "url": "https://www.loudounsai.org/",
+      "notes": "Weekly Sunday meetings at Legacy Elementary (no temple building); seva and devotion.",
+      "subarea": "ashburn-sterling"
+    },
+    {
+      "name": "Sri Venkateswara Lotus Temple",
+      "address": "12501 Braddock Road, Fairfax, VA 22030",
+      "phone": "(703) 815-4850",
+      "email": "svlotustemple@svlotustemple.org",
+      "url": "https://www.svlotustemple.org/",
+      "notes": "Hindu temple in Fairfax.",
+      "subarea": "fairfax"
+    },
+    {
+      "name": "The Hindu Temple of Virginia — Balaji Temple",
+      "address": "44799 Acacia Ln, Sterling, VA 20166",
+      "phone": "(703) 373-7326",
+      "email": "seva@ht-va.org",
+      "url": "https://www.hindutempleofvirginia.org/",
+      "notes": "Hindu temple (Balaji).",
+      "subarea": "ashburn-sterling"
+    }
+  ],
+  "food": {
+    "grocery": [
+      {
+        "name": "Aditi Spice Depot — Herndon",
+        "address": "600 Carlisle Drive, Herndon, VA 20170",
+        "phone": "(703) 464-1100",
+        "email": "aditispicedepot@gmail.com",
+        "url": "https://aditispicedepotherndon.com/",
+        "notes": "Independent Indian grocery.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Aditi Spice Depot — Vienna",
+        "address": "409 Maple Ave E, Vienna, VA 22180",
+        "phone": "(703) 938-3400",
+        "notes": "Small Indian grocery: spices, lentils, frozen foods, curry leaves and cookware.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Best Desi Bazaar",
+        "subarea": "prince-william",
+        "address": "14455 Jefferson Davis Hwy, Unit 6, Woodbridge, VA 22191",
+        "phone": "(703) 497-2222",
+        "url": "https://www.facebook.com/bestdesibazaar",
+        "notes": "Long-running Indo-Pak grocery on Route 1 in Woodbridge: spices, lentils and rice, frozen foods, halal meat and puja items. Indian-serving, not India-only."
+      },
+      {
+        "name": "Bombay Food & Gifts",
+        "address": "11213 Lee Hwy Ste D, Fairfax, VA 22030",
+        "phone": "(703) 352-3663",
+        "url": "http://bombayfoods.com/",
+        "notes": "Indian grocery and sweets with a chaat counter.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Delhi Bazaar — Ashburn",
+        "address": "44260 Ice Rink Plaza, Suite 110, Ashburn, VA 20147",
+        "phone": "(703) 726-1110",
+        "notes": "Indian/Pakistani grocery in Ice Rink Plaza; call to confirm hours.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Dukaan",
+        "address": "11116 Lee Hwy, Fairfax, VA 22030",
+        "phone": "(703) 273-7400",
+        "notes": "Indian (and Nepali) grocery: spices, produce, snacks, frozen.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Fair Price",
+        "subarea": "prince-william",
+        "address": "13863 Smoketown Rd, Woodbridge, VA 22192",
+        "phone": "(703) 680-1170",
+        "url": "https://www.facebook.com/fairpricewoodbridge",
+        "notes": "Busiest Desi grocer in the Woodbridge / Potomac Mills area. Indo-Pak staples, spices, frozen foods and a halal meat counter. Indian-serving, not India-only."
+      },
+      {
+        "name": "Ginger & Spice Market",
+        "address": "6548A Little River Turnpike, Alexandria, VA 22312",
+        "phone": "(703) 916-1818",
+        "url": "https://www.gingerandspicemarket.com/",
+        "notes": "South Asian/Indian grocery next door to IndAroma: spice wall, produce and pooja aisle.",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "Hello2India — Herndon",
+        "address": "2320 Silver Arrow Way, Herndon, VA 20171",
+        "phone": "(703) 891-5500",
+        "email": "contact@hello2indiava.net",
+        "url": "https://hello2indiava.net/",
+        "notes": "Indian/South Asian grocery with food court, bakery and halal meat; catering.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "India A-1 Grocery",
+        "address": "4815-A Lee Highway, Arlington, VA 22207",
+        "phone": "(703) 841-9626",
+        "url": "https://www.indiaa1minerva.com/",
+        "notes": "Long-running Arlington Indian grocery: spices, dals and produce.",
+        "subarea": "arlington"
+      },
+      {
+        "name": "India Bazaar — Chantilly",
+        "address": "13961 Metrotech Dr, Chantilly, VA 20151",
+        "phone": "(703) 961-9717",
+        "url": "https://indiabazaarusa.com/",
+        "notes": "Indian grocery chain store.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "India Bazaar — Fairfax",
+        "address": "10980 Fairfax Blvd, Fairfax, VA 22030",
+        "phone": "(703) 268-5577",
+        "url": "https://indiabazaarusa.com/",
+        "notes": "Indian grocery chain store.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "India Bazaar — Springfield",
+        "address": "7106 Brookfield Plaza, Springfield, VA 22150",
+        "phone": "(703) 552-1388",
+        "url": "https://indiabazaarusa.com/",
+        "notes": "Indian grocery chain store.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "India Bazaar — Sterling",
+        "address": "46960 Cedar Lake Plaza #190, Sterling, VA 20164",
+        "phone": "(703) 444-8851",
+        "url": "https://indiabazaarusa.com/",
+        "notes": "Indian grocery chain store.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Indian Spice Food Market — South Riding",
+        "address": "24650 Southpoint Drive #100, South Riding, VA 20152",
+        "phone": "(571) 367-2987",
+        "notes": "Indian grocery with halal meat counter + hot snacks (samosa, mirchi bajji, pav bhaji).",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "Indian Spices — Falls Church",
+        "address": "1067 W Broad St B, Falls Church, VA 22046",
+        "phone": "(703) 532-1777",
+        "notes": "Longstanding independent Indian grocery.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "OM Spices — Chantilly Crossing",
+        "address": "14404 Chantilly Crossing Lane, Chantilly, VA 20151",
+        "phone": "(703) 665-6567",
+        "notes": "Independent Indian grocery in Chantilly Crossing.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "Patel Brothers — Ashburn",
+        "address": "43761 Parkhurst Plaza, Ashburn, VA 20147",
+        "phone": "(276) 579-1030",
+        "email": "ashburn@patelbros.com",
+        "url": "https://www.patelbros.com/locations",
+        "notes": "Indian grocery chain store.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Triveni Supermarket — South Riding",
+        "address": "43090 Peacock Market Plaza Suite 190, South Riding, VA 20152",
+        "phone": "(540) 440-5700",
+        "email": "info@trivenisupermarket.com",
+        "url": "https://trivenisupermarket.com/south-riding-store",
+        "notes": "Grocery + restaurant + bakery.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "United Bazaar Grocery & Halal",
+        "subarea": "prince-william",
+        "address": "8128 Sudley Rd, Manassas, VA 20109",
+        "phone": "(571) 229-2403",
+        "email": "info@unitedbazaarva.com",
+        "url": "https://unitedbazaarva.com/",
+        "notes": "Manassas South Asian grocer with Nepali and Indian staples, house-made frozen momos, spices, snacks and produce. Open daily; EBT accepted."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "A2B — Adyar Ananda Bhavan (Herndon)",
+        "address": "645 Elden St, Herndon, VA 20170",
+        "phone": "(571) 752-6028",
+        "url": "https://herndon.a2bva.com/",
+        "notes": "Pure-veg South Indian chain flagship (dosa/idli/thali, North Indian, Indo-Chinese, chaat) + sweets & snacks counter.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Aditi Gourmet",
+        "address": "405 Maple Ave E, Vienna, VA 22180",
+        "phone": "(703) 938-0100",
+        "url": "https://aditigourmet.com/",
+        "notes": "Indian restaurant.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Aditi Indian Dining — Kingstowne",
+        "address": "5926 Kingstowne Blvd, Suite 150, Alexandria, VA 22315",
+        "phone": "(703) 922-6111",
+        "email": "aditiindiancuisine@gmail.com",
+        "url": "https://myaditi.com/",
+        "notes": "Indian restaurant in Kingstowne Towne Center; catering for events of all sizes.",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "Amma Vegetarian Kitchen",
+        "address": "344 Maple Ave E, Vienna, VA 22180",
+        "phone": "(703) 938-5328",
+        "url": "https://ammavegetariankitchen.com/",
+        "notes": "South Indian vegetarian.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Amrut",
+        "address": "23634 Strickland Drive, Suite 150, Ashburn, VA 20148",
+        "phone": "(571) 540-9889",
+        "email": "info@amrut.restaurant",
+        "url": "https://amrut.restaurant/",
+        "notes": "Indian plus fusion pizza, fast-casual and fine dining under one roof (Biryani Grill group).",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Annalakshmi Kitchen (Shree Ganapathi Kitchen)",
+        "address": "8306B Old Courthouse Road, Vienna, VA 22182",
+        "phone": "(703) 872-9993",
+        "email": "annalakshmikitchen@gmail.com",
+        "url": "http://www.shreeganapathikitchen.com/",
+        "notes": "South Indian vegetarian.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Aroma Restaurant Bar & Banquet",
+        "address": "12821 Fair Lakes Parkway, Fairfax, VA 22033",
+        "phone": "(703) 865-8383",
+        "url": "https://www.aromarestaurant.com/",
+        "notes": "Indian dine-in, banquet and catering.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Aura Indian Food Paradise",
+        "address": "44630 Waxpool Road, Ashburn, VA 20147",
+        "phone": "(703) 842-7500",
+        "email": "aathidhya.va@gmail.com",
+        "url": "https://auraashburn.com/",
+        "notes": "Dine-in, café and bakery.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Banjara — Flavors of India",
+        "address": "44050 Ashburn Shopping Plaza, Suite 191, Ashburn, VA 20147",
+        "phone": "(703) 723-0040",
+        "url": "https://www.orderbanjarava.com/",
+        "notes": "North Indian / tandoori / biryani.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Bansari Indian Cuisine",
+        "address": "2750 Gallows Road, Suite H, Vienna, VA 22180",
+        "phone": "(571) 489-8500",
+        "url": "http://www.eatatbansari.com/",
+        "notes": "Indian restaurant.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Biryani Grill — Aldie / Stone Ridge",
+        "address": "42010 Village Center Plaza #170, Stone Ridge, VA 20105",
+        "phone": "(703) 570-4766",
+        "url": "https://biryanigrill.com/aldie",
+        "notes": "Dum biryani and tandoor; catering available.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Biryani Grill — Ashburn",
+        "address": "43530 Yukon Drive, Ashburn, VA 20147",
+        "phone": "(703) 480-0788",
+        "url": "https://biryanigrill.com/ashburn/",
+        "notes": "Dum biryani and tandoor; catering available.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Biryani Grill — Chantilly",
+        "address": "13635 US-50, Chantilly, VA 20151",
+        "phone": "(703) 637-8999",
+        "url": "https://biryanigrill.com/",
+        "notes": "Halal Indian / dum biryani.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "Biryani Point — Chantilly (inside India Bazaar)",
+        "address": "13961 Metrotech Drive, Chantilly, VA 20151",
+        "phone": "(571) 752-6295",
+        "url": "https://biryanipoint.us/",
+        "notes": "Biryani counter inside India Bazaar Chantilly; closed Mondays.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "Biryani Point — Fairfax",
+        "address": "inside India Bazaar, 10980 Fairfax Boulevard, Fairfax, VA 22030",
+        "phone": "(571) 407-5303",
+        "notes": "Indian and Indo-Chinese biryani counter inside India Bazaar Fairfax; mostly takeout.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Bollywood Bistro",
+        "address": "3955 Chain Bridge Road, Fairfax, VA 22030",
+        "phone": "(703) 273-0031",
+        "email": "bollywooddining@gmail.com",
+        "url": "https://bollywoodbistro.com/",
+        "notes": "Modern Indian; Fairfax flagship since 2009.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Bollywood Bistro Express — Ballston Quarter",
+        "address": "4238 Wilson Boulevard, Arlington, VA 22203",
+        "phone": "(571) 312-1071",
+        "email": "bollywoodbistroexpress@gmail.com",
+        "url": "https://www.bollywoodbistroexpress.com/",
+        "notes": "Fast-casual Indian bowls in Ballston Quarter food court.",
+        "subarea": "arlington"
+      },
+      {
+        "name": "Bollywood Masala — Old Town",
+        "address": "211 King Street, Alexandria, VA 22314",
+        "phone": "(703) 512-0175",
+        "email": "bollywoodoldtown@gmail.com",
+        "url": "https://bollywoodmasalaalexandria.com/",
+        "notes": "Old Town Indian.",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "Bombay Bites",
+        "address": "6007 Centreville Crest Lane #175, Centreville, VA 20121",
+        "phone": "(571) 655-2095",
+        "email": "info@bombaybites.us",
+        "url": "https://bombaybites.us/",
+        "notes": "Centreville dine-in/takeout + catering.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "Bombay Express",
+        "address": "1470 N Beauregard Street, Alexandria, VA 22311",
+        "phone": "(703) 931-9400",
+        "email": "bombayexpress6@gmail.com",
+        "url": "https://www.bombayexpressva.com/",
+        "notes": "Beauregard St Indian.",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "Bombay Velvet",
+        "address": "12100 Sunset Hills Road, Reston, VA 20190",
+        "phone": "(703) 956-9359",
+        "email": "info@bombayvelvet.us",
+        "url": "https://bombayvelvet.us/",
+        "notes": "Indian restaurant at Reston Town Center West.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Celebration by Rupa Vira",
+        "address": "44260 Ice Rink Plaza #120, Ashburn, VA 20147",
+        "phone": "(571) 281-2233",
+        "url": "https://celebrationva.com/",
+        "notes": "Modern Indian; Sunday brunch buffet; catering through Rupa Vira.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Chaatwala",
+        "address": "1050 Elden St, Herndon, VA 20170",
+        "phone": "(888) 504-9666",
+        "email": "order@chaatwala.us",
+        "url": "https://chaatwala.com/",
+        "notes": "Bollywood-themed chaat / street food (pani puri, vada pav, chole bhature, parathas), juice & falooda bar, games corner.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Chai Wyy",
+        "address": "298 Sunset Park Drive, Herndon, VA 20170",
+        "phone": "(703) 437-1267",
+        "email": "chaiwyyherndon@gmail.com",
+        "url": "https://chaiwyy.com/",
+        "notes": "Indian street food (chaat, Frankie, pav bhaji, curries, biryani).",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Chit Chaat Cafe",
+        "address": "200 Maple Ave E, Vienna, VA 22180",
+        "phone": "(571) 378-0867",
+        "email": "ankyllc23@gmail.com",
+        "url": "https://cafechitchaat.com/",
+        "notes": "Indian street food / chaat cafe.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Clay Pot Indian Bar & Restaurant",
+        "address": "3061 Centreville Rd Ste C, Herndon, VA 20171",
+        "phone": "(571) 299-3725",
+        "email": "info@claypotva.com",
+        "url": "https://www.claypotva.com/",
+        "notes": "Mandi and biryani focus; catering available. Closed Mondays.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Country Oven Bakery & Indian Cafe",
+        "address": "2501 Centreville Rd Unit 8, Herndon, VA 20171",
+        "phone": "(703) 793-2253",
+        "url": "https://order.toasttab.com/online/country-oven-2501-centerville-rd-unit-8",
+        "notes": "Indian bakery (custom and wedding cakes) plus South and North Indian cafe at the Village Center at Dulles.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Curry & Clay Oven",
+        "address": "5645 Langston Blvd, Arlington, VA 22207",
+        "phone": "(703) 215-7913",
+        "url": "https://www.curryclayovenrestaurant.com/",
+        "notes": "Halal Indian and fusion on Langston Blvd (Lee Hwy corridor); catering.",
+        "subarea": "arlington"
+      },
+      {
+        "name": "Curry Mantra",
+        "address": "9984 Main Street, Fairfax, VA 22031",
+        "phone": "(703) 218-8128",
+        "email": "fairfaxcurrymantra@gmail.com",
+        "url": "https://dccurrymantra.com/",
+        "notes": "North and South Indian classics.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Delhi Dhaba",
+        "address": "2424 Wilson Boulevard, Arlington, VA 22201",
+        "phone": "(703) 524-0008",
+        "email": "delhidhaba1@gmail.com",
+        "url": "https://delhidhaba.com/",
+        "notes": "Clarendon Indian; catering and brunch.",
+        "subarea": "arlington"
+      },
+      {
+        "name": "Desi Chowrastha — Herndon",
+        "address": "905 Herndon Pkwy, Herndon, VA 20170",
+        "phone": "(703) 261-9991",
+        "url": "https://www.desichowrastha.com/location/herndon",
+        "notes": "Indian eatery chain (dosa, biryani, chaat, Irani chai).",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Desi District — South Riding",
+        "address": "24640 Southpoint Drive, South Riding, VA 20152",
+        "phone": "(571) 367-4573",
+        "notes": "Fast-casual Indian chain in Gum Spring Village Center: biryani, mandi, chaat and dosa.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "Desi Oven (Aditi Kitchen)",
+        "address": "600 Carlisle Drive, Herndon, VA 20170",
+        "phone": "(703) 464-1775",
+        "email": "desiovenherndon@gmail.com",
+        "url": "https://aditikitchen.com/",
+        "notes": "Vegetarian North and South Indian kitchen next to Aditi Spice Depot (formerly Aditi Kitchen).",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Dishes of India",
+        "address": "1510 A Belleview Blvd, Alexandria, VA 22307",
+        "phone": "(703) 660-6085",
+        "email": "dishesofindia@aol.com",
+        "url": "https://www.dishesofindia.com/",
+        "notes": "North Indian (tandoori, biryani) in Belleview Shopping Center; weekend lunch buffet.",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "Diya Indian Cuisine",
+        "address": "218 N Lee Street, 2nd Floor, Alexandria, VA 22314",
+        "phone": "(703) 706-5338",
+        "email": "diyaindiancuisine.business@gmail.com",
+        "url": "https://diyaindiancuisine.com/",
+        "notes": "Old Town Indian (plus Nepalese dishes); fine dining.",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "EggHolic — Chantilly",
+        "address": "13951 Metrotech Drive, Chantilly, VA 20151",
+        "phone": "(703) 253-1646",
+        "url": "https://eggholic.com/indian-restaurant-in-chantilly-va",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "Haandi",
+        "address": "1222 W Broad St, Falls Church, VA 22046",
+        "phone": "(703) 533-3501",
+        "email": "kadhai1@yahoo.com",
+        "url": "https://www.haandi.com/",
+        "notes": "North Indian cuisine since 1989; a longstanding Falls Church favorite.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Himalayan Grill",
+        "subarea": "prince-william",
+        "address": "6624 Watts Rd, Haymarket, VA 20169",
+        "phone": "(571) 486-3485",
+        "url": "https://himalayangrillva.com/",
+        "notes": "Haymarket Indian and Nepalese kitchen (curries, tandoori, momos) with dine-in, takeout and delivery. Serves the Haymarket / Gainesville west end."
+      },
+      {
+        "name": "Hyderabad House — Fairfax",
+        "address": "11274 James Swart Cir, Fairfax, VA 22030",
+        "phone": "(703) 991-1760",
+        "url": "https://hyderabadhouseva.com/",
+        "notes": "Hyderabadi Indian chain location.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "IndAroma — Annandale / Alexandria",
+        "address": "6548C Little River Tpke, Alexandria, VA 22312",
+        "phone": "(703) 354-1812",
+        "email": "ContactUs@IndAroma.com",
+        "url": "https://indaroma.com/restaurant/",
+        "notes": "Modern Indian restaurant + major wedding caterer (same kitchen).",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "Indian Cafe",
+        "subarea": "prince-william",
+        "address": "5860 Mapledale Plaza, Woodbridge (Dale City), VA 22193",
+        "phone": "(571) 285-1046",
+        "url": "https://indiancafeva.com/",
+        "notes": "Small family-run Dale City spot with North Indian curries and biryani plus South Indian dosa and idli; halal meat and many vegetarian dishes."
+      },
+      {
+        "name": "Indochen — Old Town (Hyatt Centric)",
+        "address": "1615 King Street, Alexandria, VA 22314",
+        "phone": "(703) 672-0255",
+        "email": "indochenoldtown@gmail.com",
+        "url": "https://www.indochen.com/old-town-alexandria",
+        "notes": "Comfort Indian cuisine including Indo-Chinese, inside Hyatt Centric Old Town.",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "Jaipur Royal Indian Cuisine",
+        "address": "9401 Lee Hwy, Suite 105, Fairfax, VA 22031",
+        "phone": "(703) 766-1111",
+        "email": "info@jaipurcuisine.com",
+        "url": "https://www.jaipurcuisine.com/",
+        "notes": "North Indian and Rajasthani dishes; catering available.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Janatha Bar & Biryani — Ashburn",
+        "address": "43761 Parkhurst Plaza, Suite 120, Ashburn, VA 20147",
+        "phone": "(703) 723-6363",
+        "url": "https://janathabar-ashburn.com/",
+        "notes": "Chaat, biryani, kabobs and a bar.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Kalpasi Indian Cuisine",
+        "address": "13055 Worldgate Dr, Herndon, VA 20170",
+        "phone": "(703) 429-4388",
+        "url": "https://kalpasi.com/",
+        "notes": "Chettinad / South Indian (dosa, appam, seeraga samba biryani) with bar.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Kohinoor Dhaba",
+        "address": "2800 S Eads Street, Arlington, VA 22202",
+        "phone": "(703) 778-5005",
+        "url": "https://kohinoordhaba.com/",
+        "notes": "Crystal City Punjabi/Indian since 2008; weekday lunch specials.",
+        "subarea": "arlington"
+      },
+      {
+        "name": "Maharani Palace",
+        "address": "1030 Elden St, Herndon, VA 20170",
+        "phone": "(703) 544-0070",
+        "email": "namaste@maharanipalace.com",
+        "url": "https://www.maharanipalace.com/",
+        "notes": "North Indian; busy Herndon buffet and dinner spot.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Mayuri Indian Restaurant",
+        "address": "390 Elden Street, Herndon, VA 20170",
+        "phone": "(703) 955-7588",
+        "url": "https://mayurius.com/",
+        "notes": "Long-running lunch buffet; also offers catering.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Mehak Indian Restaurant",
+        "address": "43053 Pemberton Square Suite 130, South Riding, VA 20152",
+        "phone": "(571) 367-2492",
+        "email": "info@mehakindianrestaurant.com",
+        "url": "https://www.mehakindianrestaurant.com/",
+        "notes": "Indian restaurant in South Riding / Chantilly.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "Mehfil Indian Restaurant & Bar",
+        "address": "45999 Pigeon Drive, Suite 150, Sterling, VA 20165",
+        "phone": "(571) 375-7740",
+        "email": "mehfilvirginia@gmail.com",
+        "url": "https://mehfilva.com/",
+        "notes": "Punjabi / North Indian.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Mirch Dhamaka",
+        "address": "2443 Centreville Road, Suite G1, Herndon, VA 20171",
+        "phone": "(571) 752-6407",
+        "url": "https://mirchdhamaka.com/",
+        "notes": "Indian restaurant / cafe / bar.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Mirch Mantra — Chantilly",
+        "address": "4300 Chantilly Shopping Center, Suite 2F, Chantilly, VA 20151",
+        "phone": "(913) 832-3005",
+        "url": "https://mirchmantra.com/",
+        "notes": "Home-style Indian vegetarian; Tue–Sun 10:30am–7:30pm.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "Mumbai Central",
+        "address": "7505 Leesburg Pike (VA-7), Suite 125, Falls Church, VA 22043",
+        "phone": "(703) 272-4551",
+        "email": "hello@mumbaicentralva.com",
+        "url": "https://mumbaicentralva.com/",
+        "notes": "Modern Indian; Idylwood Plaza.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Namaste Jalsaa Restaurant & Bar",
+        "address": "1504 King Street, Alexandria, VA 22314",
+        "phone": "(571) 970-0615",
+        "email": "order@namastejalsaa.com",
+        "url": "https://www.namastejalsaa.com/",
+        "notes": "King St Indian (plus Nepalese/Himalayan); catering and private events.",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "Navarasa by Biryani Grill",
+        "address": "328 Elden Street, Herndon, VA 20170",
+        "phone": "(571) 570-2789",
+        "url": "https://biryanigrill.com/",
+        "notes": "Upscale restaurant from the Biryani Grill group.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Pakwaan Indian Cuisine",
+        "subarea": "prince-william",
+        "address": "7519 Linton Hall Rd, Gainesville, VA 20155",
+        "phone": "(571) 284-6105",
+        "url": "https://pakwaangainesville.com/",
+        "notes": "Linton Hall / Bristow-side Indian kitchen with North Indian, Punjabi and Mughlai dishes plus Nepali momos; thali lunch specials, dine-in, delivery and event catering."
+      },
+      {
+        "name": "Pastry Corner",
+        "address": "14027 Lee Jackson Memorial Hwy, Chantilly, VA 20151",
+        "phone": "(703) 263-1466",
+        "url": "https://pastrycornercafe.com/",
+        "notes": "Indian restaurant + bakery since 2015.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "PIND Indian Cuisine",
+        "address": "20522 Easthampton Plaza, Ashburn, VA 20147",
+        "phone": "(703) 729-0211",
+        "email": "gindermultanisingh@gmail.com",
+        "url": "https://pindindianrestaurant.com/",
+        "notes": "North Indian.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Pink Saffron",
+        "address": "1201 S Joyce Street, Arlington, VA 22202",
+        "phone": "(571) 867-9090",
+        "email": "pinksaffronindiancuisine@gmail.com",
+        "url": "https://thepinksaffron.com/",
+        "notes": "Modern regional Indian at Westpost / National Landing; catering for groups up to about 60.",
+        "subarea": "arlington"
+      },
+      {
+        "name": "Pista House Indian Cuisine",
+        "address": "2316 Hunters Woods Plaza, Reston, VA 20191",
+        "phone": "(703) 429-1931",
+        "url": "https://www.pistahousevirginia.com/",
+        "notes": "Hyderabadi dum biryani, curries and tandoori in Reston's Hunters Woods; catering available.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Preet Palace — Centreville",
+        "address": "14112 Lee Highway, Centreville, VA 20120",
+        "phone": "(703) 815-4300",
+        "url": "https://www.preetpalace.com/",
+        "notes": "Long-running North Indian restaurant with buffet, full bar and banquet room up to 135 guests. Tue–Sun, closed Mon.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "Punjabi By Nature — Chantilly",
+        "address": "13955 Metrotech Drive, Chantilly, VA 20151",
+        "phone": "(571) 830-0123",
+        "url": "https://punjabibynature.us/",
+        "notes": "North Indian / Punjabi; Metrotech plaza next to India Bazaar.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "Punjabi Junction",
+        "address": "23520 Overland Drive, Suite 122, Sterling, VA 20166",
+        "phone": "(703) 996-8810",
+        "email": "Info@punjabijunctionva.com",
+        "url": "https://punjabijunctionva.com/",
+        "notes": "Family-run Punjabi restaurant near Dulles.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Raaga Tandoor",
+        "address": "6030 F Burke Commons Rd, Burke, VA 22015",
+        "phone": "(703) 543-2312",
+        "email": "raagatandoor@gmail.com",
+        "url": "https://www.raagatandoor.com/",
+        "notes": "Indian restaurant in Burke; catering available.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Raji's Indian Cuisine (formerly Hyderabad No1 Biryani)",
+        "address": "4230 Lafayette Center Drive, Suite Q, Chantilly, VA 20151",
+        "phone": "(234) 320-7521",
+        "url": "https://www.rajisindiancuisine.com/",
+        "notes": "Biryani and Indian classics (formerly Hyderabad No1 Biryani); offers catering.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "Rangoli Indian Restaurant",
+        "subarea": "prince-william",
+        "address": "10223 Nokesville Road, Manassas, VA 20110",
+        "phone": "(703) 957-4900",
+        "url": "https://www.rangolirestaurant.com/",
+        "notes": "Manassas's best-known Indian restaurant in Riding Plaza: North Indian menu, lunch buffet, biryanis and a full bar; closed Mondays. Does catering and family meal packs."
+      },
+      {
+        "name": "RASA Arlington (Crystal City / National Landing)",
+        "address": "2200 Crystal Drive, Suite F, Arlington, VA 22202",
+        "phone": "(703) 888-0925",
+        "url": "https://www.rasa.co/rasa-arlington",
+        "notes": "Fast-casual Indian bowls and salads; catering.",
+        "subarea": "arlington"
+      },
+      {
+        "name": "Rasoiva",
+        "address": "2674 I Avenir Pl, Vienna, VA 22180",
+        "phone": "(703) 649-0480",
+        "email": "2674rasoi@gmail.com",
+        "url": "https://rasoiva.com/",
+        "notes": "Indian restaurant.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Rupa Vira's The Signature",
+        "address": "21760 Beaumeade Circle, Unit 120, Ashburn, VA 20147",
+        "phone": "(571) 442-8844",
+        "url": "https://thesignatureva.com/",
+        "notes": "Regional Indian; Saturday brunch buffet.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Saffron Indian Cuisine",
+        "address": "43170 Southern Walk Plaza, Suite 108, Ashburn, VA 20148",
+        "phone": "(703) 729-7704",
+        "email": "info@saffronva.com",
+        "url": "https://www.saffronva.com/",
+        "notes": "Indian since 2012; weekend lunch buffet; catering.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Saffron Indian Cuisine — Falls Church",
+        "address": "1077 West Broad Street, Falls Church, VA 22046",
+        "phone": "(703) 992-0077",
+        "email": "info@saffronfc.com",
+        "url": "https://www.saffronfc.com/",
+        "notes": "Indian restaurant in Falls Church; on-site catering available.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Sai Saravana Bhavan",
+        "address": "490 Elden Street (inside Lotte Plaza Market), Herndon, VA 20170",
+        "phone": "(703) 817-2214",
+        "url": "https://www.saisaravanabhavanrestaurant.com/",
+        "notes": "South Indian vegetarian; dosa and tiffin focus; catering and banquet hall.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "SangeethaS Bhavan",
+        "address": "364 Elden Street, Herndon, VA 20170",
+        "phone": "(703) 891-1760",
+        "url": "https://sangeethasbhavan.com/",
+        "notes": "Indian vegetarian restaurant on Elden.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Saravana Palace",
+        "address": "11725 Lee Hwy, Ste A15, Fairfax, VA 22030",
+        "phone": "(703) 218-4182",
+        "url": "http://www.saravanapalace.com/",
+        "notes": "South Indian vegetarian.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Saravanaa Bhavan — Chantilly",
+        "address": "14392 Chantilly Crossing Lane, Chantilly, VA 20151",
+        "phone": "(571) 752-6193",
+        "url": "https://www.saravanaabhavan.us/locations/chantilly",
+        "notes": "South Indian vegetarian chain.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "Spice Kraft Indian Bistro — Clarendon",
+        "address": "1135 N Highland Street, Arlington, VA 22201",
+        "phone": "(703) 527-5666",
+        "url": "https://www.spicekraftva.com/",
+        "notes": "Clarendon Indian + fusion.",
+        "subarea": "arlington"
+      },
+      {
+        "name": "Spice Kraft Indian Bistro — Del Ray",
+        "address": "2607 Mount Vernon Avenue, Alexandria, VA 22301",
+        "phone": "(703) 836-6363",
+        "url": "https://www.spicekraftva.com/",
+        "notes": "Del Ray Indian + fusion.",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "Spicelife Indian Fare — Bradlee",
+        "address": "3616 King Street, Alexandria, VA 22302",
+        "phone": "(703) 667-0544",
+        "url": "https://spicelifemd.com/",
+        "notes": "Fast-casual Indian (plus some Nepali dishes) in Bradlee Shopping Center.",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "Sundara Indian Restaurant & Cafe",
+        "address": "1320 Braddock Place, Suite 105, Alexandria, VA 22314",
+        "phone": "(703) 567-8788",
+        "url": "https://www.sundaraoldtown.com/",
+        "notes": "Indian near Braddock Metro (North and South, including Kerala); cafe breakfast and lunch plus dinner; catering.",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "Tandoori Village Restaurant",
+        "subarea": "prince-william",
+        "address": "7607 Centreville Rd, Manassas, VA 20111",
+        "phone": "(703) 369-6526",
+        "url": "https://tandoorivillagerestaurant.com/",
+        "notes": "Long-standing Manassas tandoor house near Manassas Park with biryanis, butter chicken and Peshawari-style kebabs; online ordering on its own site. Indian-serving, not India-only."
+      },
+      {
+        "name": "Taste of India — Gainesville",
+        "subarea": "prince-william",
+        "address": "14706 Lee Hwy, Gainesville, VA 20155",
+        "phone": "(703) 743-5169",
+        "email": "tasteofindianova@gmail.com",
+        "url": "https://tasteofindianova.com/",
+        "notes": "Gainesville Indian restaurant with North and South Indian dishes plus a few Nepali items (momo). Lunch and dinner daily; reservations and catering."
+      },
+      {
+        "name": "Taste of Tandoor",
+        "subarea": "prince-william",
+        "address": "13836 Smoketown Rd, Woodbridge, VA 22192",
+        "phone": "(703) 897-7200",
+        "url": "https://tasteoftandoor.com/",
+        "notes": "Woodbridge's most-reviewed Indian kitchen: North Indian tandoor and curry menu, dine-in and takeout, open daily."
+      },
+      {
+        "name": "Tava Fry",
+        "address": "44054 Pipeline Plaza, Suite 140, Ashburn, VA 20147",
+        "phone": "(703) 729-7860",
+        "email": "info@tavafry.com",
+        "url": "https://www.tavafry.com/",
+        "notes": "Mumbai-style halal Indian; dine-in, party hall and catering.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "The Bombay Canteen",
+        "address": "2010 Eisenhower Avenue, Alexandria, VA 22314",
+        "phone": "(703) 662-6006",
+        "email": "trangroupinc@yahoo.com",
+        "url": "https://www.thebombaycanteenva.com/",
+        "notes": "Mumbai street-food Indian on Eisenhower Ave.",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "Tiffin Hut",
+        "address": "2338 Woodland Crossing Drive, Suite A, Herndon, VA 20171",
+        "phone": "(571) 752-6109",
+        "url": "https://tiffin-hut.square.site/",
+        "notes": "Bangalore-style dosa/idli cafe.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "TriState Indian Cuisine",
+        "address": "1230 Elden Street, Herndon, VA 20170",
+        "phone": "(703) 397-3150",
+        "email": "operations@tristateindiancuisine.com",
+        "url": "https://tristateindiancuisine.com/",
+        "notes": "Indian restaurant on Elden.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Tulsi Pure Veg Restaurant",
+        "address": "1114 Herndon Pkwy, Herndon, VA 20170",
+        "phone": "(571) 752-6937",
+        "email": "tulsiherndon@gmail.com",
+        "url": "https://tulsidmv.com/",
+        "notes": "Pure-veg South and North Indian fine dining. Closed Tuesdays.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Urban Tandoor",
+        "address": "801 N Quincy Street, Arlington, VA 22203",
+        "phone": "(703) 567-1432",
+        "email": "utandoorva@gmail.com",
+        "url": "https://www.utandoorva.com/",
+        "notes": "Ballston Indian (plus Nepali dishes); lunch buffet; catering.",
+        "subarea": "arlington"
+      },
+      {
+        "name": "Zaffron",
+        "subarea": "prince-william",
+        "address": "4182 Dale Blvd, Woodbridge, VA 22193",
+        "phone": "(703) 897-1190",
+        "email": "lahorekabob@gmail.com",
+        "url": "https://thezaffron.com/",
+        "notes": "Dale Blvd desi restaurant and party venue with Pakistani-style karahi, kebabs and tandoori; markets itself as Indian food and Indian catering for Woodbridge. Closed Mondays. Indian-serving, not India-only."
+      }
+    ],
+    "catering": [
+      {
+        "name": "A2B Catering — Herndon",
+        "address": "645 Elden St, Herndon, VA 20170",
+        "phone": "(571) 752-6028",
+        "url": "https://herndon.a2bva.com/a2b-adyar-ananda-bhavan-virginia-services",
+        "notes": "Vegetarian catering for weddings, parties and corporate events; mini banquet space for small gatherings.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Aditi Indian Dining Catering",
+        "address": "5926 Kingstowne Blvd, Suite 150, Alexandria, VA 22315",
+        "phone": "(703) 922-6111",
+        "email": "aditiindiancuisine@gmail.com",
+        "url": "https://myaditi.com/",
+        "notes": "Event catering all sizes.",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "Annalakshmi Kitchen Catering",
+        "address": "8306B Old Courthouse Road, Vienna, VA 22182",
+        "phone": "(703) 872-9993",
+        "email": "annalakshmikitchen@gmail.com",
+        "url": "http://www.shreeganapathikitchen.com/home/catering",
+        "notes": "South Indian vegetarian catering packages.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Aroma Catering",
+        "address": "12821 Fair Lakes Parkway, Fairfax, VA 22033",
+        "phone": "(703) 865-8383",
+        "url": "https://www.aromarestaurant.com/",
+        "notes": "Event / banquet catering from Fair Lakes kitchen.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Biryani Grill Catering (Ashburn / Aldie kitchens)",
+        "address": "43530 Yukon Drive, Ashburn, VA 20147",
+        "phone": "(703) 480-0788",
+        "url": "https://biryanigrill.com/",
+        "notes": "Full-service halal catering from the Ashburn and Aldie kitchens; book about 48 hours ahead.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Bollywood Bistro Catering",
+        "address": "3955 Chain Bridge Road, Fairfax, VA 22030",
+        "phone": "(703) 273-0031",
+        "email": "bollywooddining@gmail.com",
+        "url": "https://bollywoodbistro.com/catering",
+        "notes": "Corporate / wedding / private catering.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Bombay Velvet Catering",
+        "address": "12100 Sunset Hills Road, Reston, VA 20190",
+        "phone": "(703) 956-9359",
+        "email": "info@bombayvelvet.us",
+        "url": "https://bombayvelvet.us/corporate-party-group-dining-in-reston-va/",
+        "notes": "Corporate / group dining & bespoke catering.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Clay Pot Catering",
+        "address": "3061 Centreville Rd Ste C, Herndon, VA 20171",
+        "phone": "(571) 299-3725",
+        "email": "info@claypotva.com",
+        "url": "https://www.claypotva.com/catering",
+        "notes": "Custom catering for 20–500+ guests, including office events.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Curry & Clay Oven Catering",
+        "address": "5645 Langston Blvd, Arlington, VA 22207",
+        "phone": "(703) 215-7913",
+        "url": "https://www.curryclayovenrestaurant.com/catering/",
+        "notes": "Event catering trays.",
+        "subarea": "arlington"
+      },
+      {
+        "name": "Delhi Dhaba Catering",
+        "address": "2424 Wilson Boulevard, Arlington, VA 22201",
+        "phone": "(703) 524-0008",
+        "email": "delhidhaba1@gmail.com",
+        "url": "https://delhidhaba.com/",
+        "notes": "Corporate / wedding / family catering.",
+        "subarea": "arlington"
+      },
+      {
+        "name": "Hello2India Catering",
+        "address": "2320 Silver Arrow Way, Herndon, VA 20171",
+        "phone": "(703) 891-5500",
+        "email": "contact@hello2indiava.net",
+        "url": "https://hello2indiava.net/",
+        "notes": "Event catering from the grocery's food-court kitchen.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "IndAroma Catering",
+        "address": "6548C Little River Tpke, Alexandria, VA 22312",
+        "phone": "(703) 354-1812",
+        "email": "ContactUs@IndAroma.com",
+        "url": "https://indaroma.com/catering/",
+        "notes": "Full-service Indian and fusion wedding catering across Northern Virginia, DC and Maryland.",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "Jaipur Royal Indian Cuisine Catering",
+        "address": "9401 Lee Hwy, Suite 105, Fairfax, VA 22031",
+        "phone": "(703) 766-1111",
+        "email": "catering@jaipurcuisine.com",
+        "url": "https://www.jaipurcuisine.com/",
+        "notes": "Indian food catering in Fairfax.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Kalpasi Catering",
+        "address": "13055 Worldgate Dr, Herndon, VA 20170",
+        "phone": "(703) 429-4388",
+        "url": "https://kalpasi.com/",
+        "notes": "Catering; call to plan.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Kohinoor Dhaba Catering",
+        "address": "2800 S Eads Street, Arlington, VA 22202",
+        "phone": "(703) 778-5005",
+        "url": "https://www.kohinoordhaba.com/catering.html",
+        "notes": "Full catering menu trays.",
+        "subarea": "arlington"
+      },
+      {
+        "name": "Maharani Palace Catering",
+        "address": "1030 Elden St, Herndon, VA 20170",
+        "phone": "(703) 544-0070",
+        "email": "namaste@maharanipalace.com",
+        "url": "https://www.maharanipalace.com/parties-catering/",
+        "notes": "On- and off-site catering and private parties.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Mayuri Catering",
+        "address": "390 Elden Street, Herndon, VA 20170",
+        "phone": "(703) 955-7588",
+        "url": "https://mayurius.com/",
+        "notes": "Catering, including live dosa stations.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Mian G Catering",
+        "address": "25387 Pleasant Valley Road, Suite 110, Chantilly, VA 20152",
+        "phone": "(571) 732-5656",
+        "url": "https://www.miangcatering.com/",
+        "notes": "Halal Indian/Pakistani catering serving Fairfax, Loudoun and Chantilly.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "Mirch Dhamaka Catering",
+        "address": "2443 Centreville Road, Suite G1, Herndon, VA 20171",
+        "phone": "(571) 752-6407",
+        "email": "helloinfo@mirchdhamaka.com",
+        "url": "https://mirchdhamaka.com/",
+        "notes": "Office, family and celebration catering with live stations.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Namaste Jalsaa Catering",
+        "address": "1504 King Street, Alexandria, VA 22314",
+        "phone": "(571) 970-0615",
+        "email": "order@namastejalsaa.com",
+        "url": "https://www.namastejalsaa.com/catering-services",
+        "notes": "Wedding / corporate / private catering (20–2,000).",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "Navarasa / Biryani Grill Catering — Herndon",
+        "address": "328 Elden Street, Herndon, VA 20170",
+        "phone": "(571) 570-2789",
+        "url": "https://biryanigrill.com/",
+        "notes": "Group catering through the Biryani Grill brand from the Herndon kitchen.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Pakwaan Indian Cuisine — Catering",
+        "subarea": "prince-william",
+        "address": "7519 Linton Hall Rd, Gainesville, VA 20155",
+        "phone": "(571) 284-6105",
+        "url": "https://pakwaangainesville.com/",
+        "notes": "Event catering (biryani, tikka masala, curries) for small and large groups."
+      },
+      {
+        "name": "Pink Saffron Catering",
+        "address": "1201 S Joyce Street, Arlington, VA 22202",
+        "phone": "(571) 867-9090",
+        "email": "pinksaffronindiancuisine@gmail.com",
+        "url": "https://thepinksaffron.com/",
+        "notes": "Pick-up, delivery and staffed catering for groups up to about 60.",
+        "subarea": "arlington"
+      },
+      {
+        "name": "Pista House Catering",
+        "address": "2316 Hunters Woods Plaza, Reston, VA 20191",
+        "phone": "(703) 429-1931",
+        "url": "https://www.pistahousevirginia.com/",
+        "notes": "Flexible catering packages.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Preet Palace Catering & Banquet",
+        "address": "14112 Lee Highway, Centreville, VA 20120",
+        "phone": "(703) 815-4300",
+        "url": "https://www.preetpalace.com/",
+        "notes": "Catering for all occasions plus a banquet room for 10–135 guests.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "Punjabi Junction Catering",
+        "address": "23520 Overland Drive, Suite 122, Sterling, VA 20166",
+        "phone": "(571) 442-3776",
+        "email": "Info@punjabijunctionva.com",
+        "url": "https://punjabijunctionva.com/",
+        "notes": "Catering from Punjabi Junction.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Raaga Tandoor Catering",
+        "address": "6030 F Burke Commons Rd, Burke, VA 22015",
+        "phone": "(703) 543-2312",
+        "email": "raagatandoor@gmail.com",
+        "url": "https://www.raagatandoor.com/",
+        "notes": "Indian catering Burke & surrounds.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Raji's Indian Cuisine Catering",
+        "address": "4230 Lafayette Center Drive, Suite Q, Chantilly, VA 20151",
+        "phone": "(234) 320-7521",
+        "url": "https://www.rajisindiancuisine.com/",
+        "notes": "Event catering.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "Rangoli — Catering",
+        "subarea": "prince-william",
+        "address": "10223 Nokesville Road, Manassas, VA 20110",
+        "phone": "(703) 957-4900",
+        "url": "https://www.rangolirestaurant.com/catering",
+        "notes": "Restaurant catering for office lunches to wedding receptions, with buffet, plated, family-style or drop-off service; request form on its catering page."
+      },
+      {
+        "name": "RASA Arlington Catering",
+        "address": "2200 Crystal Drive, Suite F, Arlington, VA 22202",
+        "phone": "(703) 888-0925",
+        "url": "https://www.rasa.co/rasa-arlington",
+        "notes": "Office / event catering from Crystal City kitchen.",
+        "subarea": "arlington"
+      },
+      {
+        "name": "Rupa Vira's Catering Services",
+        "address": "21760 Beaumeade Circle, Unit 120, Ashburn, VA 20147",
+        "phone": "(571) 442-8844",
+        "url": "https://rupavira.com/",
+        "notes": "Punjabi / Gujarati / South Indian / Indo-Chinese catering.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Saffron Indian Cuisine Catering",
+        "address": "43170 Southern Walk Plaza, Suite 108, Ashburn, VA 20148",
+        "phone": "(703) 729-7704",
+        "email": "info@saffronva.com",
+        "url": "https://www.saffronva.com/",
+        "notes": "On-site and off-site catering.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Saffron Indian Cuisine Catering — Falls Church",
+        "address": "1077 West Broad Street, Falls Church, VA 22046",
+        "phone": "(703) 992-0077",
+        "email": "info@saffronfc.com",
+        "url": "https://www.saffronfc.com/",
+        "notes": "On-site catering for small and large groups.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Sai Saravana Bhavan Catering",
+        "address": "490 Elden Street (inside Lotte Plaza Market), Herndon, VA 20170",
+        "phone": "(703) 817-2214",
+        "url": "https://www.saisaravanabhavanrestaurant.com/",
+        "notes": "Full-service catering plus a banquet hall.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Spice Kraft Catering — Clarendon",
+        "address": "1135 N Highland Street, Arlington, VA 22201",
+        "phone": "(703) 527-5666",
+        "url": "https://www.spicekraftva.com/catering",
+        "notes": "Tray catering; 24-hour notice.",
+        "subarea": "arlington"
+      },
+      {
+        "name": "Spice Kraft Catering — Del Ray",
+        "address": "2607 Mount Vernon Avenue, Alexandria, VA 22301",
+        "phone": "(703) 836-6363",
+        "url": "https://www.spicekraftva.com/catering",
+        "notes": "Tray catering.",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "Spicelife Catering — Bradlee / Alexandria",
+        "address": "3616 King Street, Alexandria, VA 22302",
+        "phone": "(703) 667-0544",
+        "email": "info@spicelifemd.com",
+        "url": "https://spicelifemd.com/book-catering/",
+        "notes": "Catering from the Alexandria kitchen.",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "Sundara Catering",
+        "address": "1320 Braddock Place, Suite 105, Alexandria, VA 22314",
+        "phone": "(703) 567-8788",
+        "url": "https://sundaraoldtown.com/catering",
+        "notes": "Indian + American event catering.",
+        "subarea": "alexandria"
+      },
+      {
+        "name": "Taste of India — Catering",
+        "subarea": "prince-william",
+        "address": "14706 Lee Hwy, Gainesville, VA 20155",
+        "phone": "(703) 743-5169",
+        "url": "https://tasteofindianova.com/catering",
+        "notes": "North and South Indian party catering with dietary adjustments and service help on request."
+      },
+      {
+        "name": "Tava Fry Catering",
+        "address": "44054 Pipeline Plaza, Suite 140, Ashburn, VA 20147",
+        "phone": "(703) 729-7860",
+        "email": "info@tavafry.com",
+        "url": "https://www.tavafry.com/",
+        "notes": "Catering plus a party hall.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Tulsi Pure Veg Catering",
+        "address": "1114 Herndon Pkwy, Herndon, VA 20170",
+        "phone": "(571) 752-6937",
+        "email": "tulsiherndon@gmail.com",
+        "url": "https://tulsidmv.com/catering.html",
+        "notes": "Pure-veg catering for weddings, birthdays, office and family events.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Urban Tandoor Catering",
+        "address": "801 N Quincy Street, Arlington, VA 22203",
+        "phone": "(703) 567-1432",
+        "email": "utandoorva@gmail.com",
+        "url": "https://www.utandoorva.com/",
+        "notes": "Group / event catering.",
+        "subarea": "arlington"
+      },
+      {
+        "name": "Zaffron — Catering",
+        "subarea": "prince-william",
+        "address": "4182 Dale Blvd, Woodbridge, VA 22193",
+        "phone": "(703) 897-1190",
+        "url": "https://thezaffron.com/catering",
+        "notes": "Catering for office lunches, parties and weddings, with 24 hours' notice; also hosts parties in-house."
+      }
+    ]
+  },
+  "services": {
+    "dance_music": [
+      {
+        "name": "Jhanak Dance Academy — Ashburn studio",
+        "address": "Ashburn Academy of Dance, 21690 Red Rum Dr, Suite 172, Ashburn, VA 20147",
+        "phone": "(571) 332-6194",
+        "email": "Jhanak.academy@gmail.com",
+        "url": "https://jhanakdanceacademy.com/",
+        "notes": "Kathak classes for kids and teens, beginner to advanced; Friday and Sunday classes.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Jhanak Dance Academy — Herndon studio",
+        "address": "585 Grove St Ste G20, Herndon, VA 20170",
+        "url": "https://jhanakdanceacademy.com/",
+        "notes": "Kathak school for kids, teens and adults; Mon/Wed/Fri classes. Entrance at the back of the building, across from Herndon Post Office.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Mudra Arts Center — Herndon / Reston",
+        "address": "12635 Holkein Drive, Herndon, VA 20171",
+        "phone": "(571) 432-6920",
+        "email": "MudraArtsCenter@gmail.com",
+        "url": "https://www.mudraartscenter.com/",
+        "notes": "Bharatanatyam, Bollywood and folk-fusion dance; also Sterling and Ashburn branches.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Rhythmaya Dance — Arlington",
+        "address": "Faith Lutheran Church, 3313 Arlington Blvd, Arlington, VA 22201",
+        "email": "info@rhythmaya.com",
+        "url": "https://www.rhythmaya.com/",
+        "notes": "Bollywood and Kathak classes at Faith Lutheran Church; also Falls Church, Vienna and Rockville.",
+        "subarea": "arlington"
+      },
+      {
+        "name": "Saanwee Performing Arts — South Riding",
+        "address": "43130 Amberwood Plaza, Suite 100, South Riding, VA 20152",
+        "phone": "(703) 201-2683",
+        "email": "info@saanwee.com",
+        "url": "https://www.saanwee.com/",
+        "notes": "Indian arts studio: Bollywood, Bharatanatyam, Kathak, Carnatic vocals, Hindi, Ram Leela drama and kids' classes.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "Saanwee Performing Arts — Vienna",
+        "address": "8032 Leesburg Pike, Suite 201, Vienna, VA 22182",
+        "phone": "(703) 201-2683",
+        "email": "info@saanwee.com",
+        "url": "https://www.saanwee.com/bollywood-dance-classes-vienna",
+        "notes": "Bollywood, Bharatanatyam, Kathak and Carnatic vocal classes for kids and adults; also Falls Church and South Riding studios.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Studio Dhoom — Ashburn",
+        "address": "22621 Amendola Ter, Ste 120, Ashburn, VA 20148",
+        "phone": "(571) 293-0260",
+        "email": "aanal@studiodhoom.com",
+        "url": "https://www.studiodhoom.com/ashburn",
+        "notes": "Bollywood, Tollywood, semi-classical and Kathak classes for tiny tots through adults.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Studio Dhoom — Gainesville classes",
+        "subarea": "prince-william",
+        "address": "7882 Carrick Dr, Gainesville, VA",
+        "phone": "(571) 293-0260",
+        "url": "https://www.studiodhoom.com/gainesville",
+        "notes": "Gainesville branch of Studio Dhoom: Saturday Bollywood classes for kids, teens and adults. Text 571-293-0260 to register."
+      }
+    ],
+    "beauty": [
+      {
+        "name": "Art of Threading",
+        "subarea": "prince-william",
+        "address": "4339 Dale Blvd, Woodbridge, VA 22193",
+        "phone": "(571) 402-7093",
+        "email": "art_of_threading@yahoo.com",
+        "url": "https://art-of-threading.com/",
+        "notes": "Woodbridge / Dale Blvd salon for eyebrow and face threading, waxing, facials and makeup."
+      },
+      {
+        "name": "Art Threading & Spa",
+        "address": "486 Elden St, Herndon, VA 20170",
+        "phone": "(703) 435-2085",
+        "url": "https://artthreadingandspa.com/",
+        "notes": "Eyebrow threading, waxing, facials, lashes and microblading; walk-in threading.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Beauty Fair Salon & Spa",
+        "address": "38 S Glebe Rd, Arlington, VA 22204",
+        "phone": "(703) 201-9216",
+        "email": "reenajb01@gmail.com",
+        "url": "https://beautyfairarlington.com/",
+        "notes": "Columbia Pike salon: eyebrow and lip threading, henna hair dye, facials and hair. Closed Tue and Sun.",
+        "subarea": "arlington"
+      },
+      {
+        "name": "Elite Brow Studio — Manassas",
+        "subarea": "prince-william",
+        "address": "8421 Sudley Rd, Manassas, VA 20109",
+        "phone": "(571) 587-9948",
+        "url": "https://elitebrowstudio.com/manassas/",
+        "notes": "Manaport Plaza threading, waxing, tinting, lamination and facial studio. Walk-ins accepted; open seven days."
+      },
+      {
+        "name": "Priya Esthetics",
+        "address": "102 Elden St Ste 16, Herndon, VA 20170",
+        "phone": "(571) 313-1265",
+        "email": "priyaesthetic@gmail.com",
+        "url": "https://priyaestheticsherndon.zoca.com/",
+        "notes": "Threading, henna, event and bridal makeup (on-location available) and Ayurvedic-style skincare. Closed Sun.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Threading Place — Falls Church",
+        "address": "105 N Virginia Ave, Suite 301, Falls Church, VA 22046",
+        "phone": "(703) 782-8701",
+        "url": "https://www.fallschurchthreading.com/",
+        "notes": "Eyebrow bar specializing in ancient threading techniques (brows, facial hair removal).",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Zohra Indus Salon & Boutique",
+        "address": "11137 Lee Highway, Fairfax, VA 22030",
+        "phone": "(703) 890-0167",
+        "url": "https://www.indusboutique.com/",
+        "notes": "Indian/South Asian salon and boutique: eyebrow threading, bridal and party henna and makeup, facials, hair, plus sarees, lehengas and custom tailoring.",
+        "subarea": "fairfax"
+      }
+    ],
+    "legal": [
+      {
+        "name": "Law Office of Moona Shakil, PLLC",
+        "address": "943 S George Mason Drive, Suite 200, Arlington, VA 22204",
+        "phone": "(703) 920-9500",
+        "email": "info@shakillaw.com",
+        "url": "https://www.shakillaw.com/",
+        "notes": "Arlington immigration firm (H-1B, family petitions, green cards, naturalization).",
+        "subarea": "arlington"
+      },
+      {
+        "name": "Law Offices Of SRIS, P.C. — Fairfax (Immigration)",
+        "address": "4008 Williamsburg Court, Fairfax, VA 22032",
+        "phone": "(703) 636-5417",
+        "url": "https://srislawyer.com/indian-immigration-lawyer-near-me/",
+        "notes": "Immigration practice (H-1B, family petitions, green cards, naturalization); Hindi and Tamil spoken. By appointment.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Johnson & Masumi, P.C. (Immigration) — Vienna",
+        "address": "8229 Boone Blvd, Suite 400, Vienna, VA 22182",
+        "phone": "(703) 506-1400",
+        "email": "attorney@johnsonmasumi.com",
+        "url": "https://www.johnsonmasumi.com/",
+        "notes": "Immigration-focused firm (visas, green cards, naturalization, asylum); Hindi and Nepali among languages spoken.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Goel & Anderson (Immigration Law)",
+        "address": "1775 Wiehle Ave Ste 200, Reston, VA 20190",
+        "phone": "(703) 796-9898",
+        "url": "https://www.goellaw.com/",
+        "notes": "Immigration-only firm (business/H-1B, green cards, citizenship, consular, RFEs).",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Khushdip Chohan Law Firm",
+        "address": "11710 Plaza America Dr Ste 2000, Reston, VA 20190",
+        "phone": "(703) 598-6280",
+        "email": "info@khushdipchohanlawfirm.com",
+        "url": "https://www.khushdipchohanlawfirm.com/",
+        "notes": "H-1B petitions/RFEs and other immigration work for employers and professionals; Mon–Fri 9–5.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Law Offices of Rakesh Mehrotra",
+        "address": "11490 Commerce Park Dr Ste 300, Reston, VA 20191",
+        "phone": "(703) 230-6800",
+        "url": "https://immigrationonline.com/",
+        "notes": "30+ yr immigration practice: H/L/O/TN visas, PERM labor certification, EB-1, NIW green cards; IT/biotech/hospital clients.",
+        "subarea": "herndon-reston"
+      }
+    ],
+    "halls": [
+      {
+        "name": "Aroma Restaurant Bar & Banquet — Banquet Hall",
+        "address": "12821 Fair Lakes Parkway, Fairfax, VA 22033",
+        "phone": "(703) 865-8383",
+        "url": "https://www.aromarestaurant.com/",
+        "notes": "Banquet and event space at Aroma Restaurant.",
+        "subarea": "fairfax"
+      },
+      {
+        "name": "Cherry Blossom Restaurant & Banquet Hall",
+        "address": "46110 Lake Center Plaza, Sterling, VA 20165",
+        "phone": "(703) 444-0080",
+        "url": "https://www.cherryblossomhall.com/",
+        "notes": "South Asian banquet hall and buffet restaurant; hosts Desi weddings and mehndi functions.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Magnoliya Grand Conference & Event Center",
+        "subarea": "prince-william",
+        "address": "7001 Infantry Ridge Rd, Manassas, VA 20109",
+        "phone": "(571) 762-0550",
+        "email": "sales@magnoliyagrand.com",
+        "url": "https://magnoliyagrand.com/",
+        "notes": "Large Manassas banquet venue whose kitchen offers Indian and South Asian menus, halal options and separate veg / non-veg prep. Used for Indian community functions."
+      },
+      {
+        "name": "Maharani Palace — Private Rooms & Venue Buyout",
+        "address": "1030 Elden St, Herndon, VA 20170",
+        "phone": "(703) 544-0070",
+        "email": "namaste@maharanipalace.com",
+        "url": "https://www.maharanipalace.com/parties-catering/",
+        "notes": "Mehfil Room (25–50), Ghungroo Room (15–30) or full restaurant buyout (100–230) for receptions and parties.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Sai Saravana Bhavan — Banquet Hall",
+        "address": "490 Elden Street (inside Lotte Plaza Market), Herndon, VA 20170",
+        "phone": "(703) 817-2214",
+        "url": "https://www.saisaravanabhavanrestaurant.com/",
+        "notes": "Banquet hall for private functions (call for capacity). Closed Wednesdays.",
+        "subarea": "herndon-reston"
+      },
+      {
+        "name": "Sri Venkateswara Lotus Temple — Auditorium & Halls",
+        "address": "12501 Braddock Rd, Fairfax, VA 22030",
+        "phone": "(703) 594-1219",
+        "email": "facilities@svlotustemple.org",
+        "url": "https://www.svlotustemple.org/",
+        "notes": "Temple facility rental: auditorium, multipurpose hall, dining hall, meditation room and classrooms.",
+        "subarea": "fairfax"
+      }
+    ],
+    "tutors": [
+      {
+        "name": "KCS Kalari — Fairfax (Malayalam class)",
+        "area": "Fairfax, VA",
+        "email": "fxva-kalari@kcsmw.org",
+        "url": "https://kcsmw.org/kcs-kalari/",
+        "notes": "Malayalam language and culture class run by the Kerala Cultural Society of Metropolitan Washington; meets Fridays 5:30–7:30pm, new classes each September. Contact by email for the venue.",
+        "subarea": "fairfax"
+      }
+    ],
+    "travel": [
+      {
+        "name": "Ritu Kaushal / EZ Travel Network (Travel Leaders)",
+        "area": "Centreville, VA",
+        "url": "https://www.travelleaders.com/agent/245049",
+        "notes": "India business-class airfare specialist; Hindi and Punjabi spoken. Independent agent.",
+        "subarea": "chantilly"
+      },
+      {
+        "name": "PN Travels Inc.",
+        "address": "2005 N Amelia St, Sterling, VA 20164",
+        "phone": "(703) 430-9444",
+        "email": "info@pntravels.com",
+        "url": "https://pntravels.com/",
+        "notes": "DC-metro travel agency (CLIA/ASTA/IATAN); supports community group travel.",
+        "subarea": "ashburn-sterling"
+      },
+      {
+        "name": "Sam Talwar — Passports & Visas",
+        "area": "Serves the DC metro area",
+        "phone": "(703) 826-9812",
+        "email": "Sandeep@SamTalwar.com",
+        "url": "https://www.samtalwar.com/passports-visas",
+        "notes": "India passport and visa help and expedited documents.",
+        "subarea": "nova-metro"
+      }
+    ]
+  },
+  "marketplace": [
+    {
+      "name": "Apna Bazaar — Falls Church",
+      "address": "110 W Broad St, Falls Church, VA 22046",
+      "phone": "(703) 538-1053",
+      "notes": "Indian clothing, jewelry and salon boutique.",
+      "subarea": "fairfax"
+    },
+    {
+      "name": "Caragari Boutique — Springfield Town Center",
+      "address": "6514 Springfield Mall, Springfield, VA 22150",
+      "phone": "(703) 951-2661",
+      "email": "info@caragari.com",
+      "url": "https://www.caragari.com/",
+      "notes": "South Asian (India/Pakistan-sourced) clothing boutique: sarees, lehengas, kurtas, sherwanis, jewelry, footwear.",
+      "subarea": "fairfax"
+    },
+    {
+      "name": "Meenal's Indian Fashions",
+      "address": "2462 Leyland Ridge Road, Herndon, VA 20171",
+      "phone": "(571) 228-0771",
+      "email": "MeenalsIndianFashions@yahoo.com",
+      "url": "https://www.meenalsindianfashions.com/",
+      "notes": "Saris, lehengas, suits, sherwanis and jewelry; walk-ins Sat–Sun 1–5pm, weekdays by appointment.",
+      "subarea": "herndon-reston"
+    },
+    {
+      "name": "MOHAR Boutique (by Ekaa Couture)",
+      "address": "3065C Centerville Rd, Herndon, VA 20171",
+      "phone": "(571) 315-0058",
+      "email": "moharbyec@gmail.com",
+      "url": "https://www.moharbyec.com/",
+      "notes": "Indian traditional clothing and jewelry in McLearen Square.",
+      "subarea": "herndon-reston"
+    },
+    {
+      "name": "Ruby's Collection",
+      "address": "Tysons Plaza, 8032 Leesburg Pike, Vienna, VA 22182",
+      "phone": "(703) 288-3541",
+      "url": "https://www.viennaindianclothing.com/",
+      "notes": "Indo-Pak clothing boutique; stitching and alterations.",
+      "subarea": "fairfax"
+    },
+    {
+      "name": "Sonia Jewelers & Boutique — Springfield",
+      "address": "6681F Backlick Rd, Springfield, VA 22150",
+      "phone": "(703) 912-5600",
+      "email": "soniajeweler@gmail.com",
+      "url": "https://www.soniajeweler.com/locations",
+      "notes": "22K gold jewelry, sarees and shalwar kameez, plus eyebrow threading, since 1987.",
+      "subarea": "fairfax"
+    },
+    {
+      "name": "Sonia Jewelers — Arlington",
+      "address": "5155 Lee Highway, Arlington, VA 22207",
+      "phone": "(703) 538-5941",
+      "email": "soniajeweler@gmail.com",
+      "url": "https://www.soniajeweler.com/",
+      "notes": "South Asian (Indian/Pakistani/Bangladeshi) 22K gold jewelry + sarees/shalwar kameez + threading since 1987.",
+      "subarea": "arlington"
+    },
+    {
+      "name": "Zohra Indus Salon & Boutique — Clothing",
+      "address": "11137 Lee Highway, Fairfax, VA 22030",
+      "phone": "(703) 890-0167",
+      "url": "https://www.indusboutique.com/",
+      "notes": "Indian bridal and party wear (sarees, lehengas, anarkalis, sherwanis) plus custom tailoring and alterations.",
+      "subarea": "fairfax"
+    }
+  ],
+  "associations": [
+    {
+      "name": "GOPIO-Virginia (Global Organization of People of Indian Origin)",
+      "address": "2118 Tysons Executive Ct, Dunn Loring, VA 22027",
+      "email": "info@gopiovirginia.org",
+      "url": "https://gopiovirginia.org/",
+      "notes": "Virginia chapter of GOPIO: cultural, civic and community programs plus an annual Excellence Awards gala.",
+      "subarea": "fairfax"
+    },
+    {
+      "name": "Greater Washington Telugu Cultural Sangam (GWTCS)",
+      "area": "Serves the DC metro area",
+      "url": "https://www.gwtcs.org/",
+      "notes": "Telugu association serving Greater Washington.",
+      "subarea": "nova-metro"
+    },
+    {
+      "name": "Gujarati Samaj of Metropolitan Washington",
+      "area": "Serves the DC metro area",
+      "phone": "(240) 317-9292",
+      "email": "president@dcsamaj.org",
+      "url": "https://www.dcsamaj.org/",
+      "notes": "Gujarati cultural organization for the DC metro.",
+      "subarea": "nova-metro"
+    },
+    {
+      "name": "India Cultural and Spiritual Center (India School)",
+      "address": "4433-R Brookfield Corporate Dr, Chantilly, VA 20151",
+      "phone": "(703) 817-9733",
+      "email": "admin@indiaschool.org",
+      "url": "https://indiaschool.org/",
+      "notes": "Cultural and education center since 1982: arts, languages, yoga and rituals.",
+      "subarea": "chantilly"
+    },
+    {
+      "name": "Indian American Diaspora Association (IADA)",
+      "address": "26019 Lilac Oaks Place, Aldie, VA 20105",
+      "url": "https://iadausa.org/",
+      "notes": "Nonprofit offering social services for Indian Americans; contact through its website.",
+      "subarea": "ashburn-sterling"
+    },
+    {
+      "name": "Marathi Kala Mandal of Greater Washington (MKM)",
+      "area": "Serves the DC metro area",
+      "url": "https://marathi.com/",
+      "notes": "Marathi language and culture nonprofit for the DC metro; festival calendar on its website.",
+      "subarea": "nova-metro"
+    },
+    {
+      "name": "Northern Virginia Bengali Association (NVBA)",
+      "address": "22809 Queensbridge Drive, Ashburn, VA 20148",
+      "phone": "(860) 965-8436",
+      "email": "ec@novaba.org",
+      "url": "https://www.novaba.org/",
+      "notes": "Ashburn-based Bengali cultural and educational nonprofit; Durga Puja and cultural programs.",
+      "subarea": "ashburn-sterling"
+    },
+    {
+      "name": "Virginia Tamil Sangam",
+      "area": "Chantilly, VA",
+      "phone": "(571) 749-5629",
+      "email": "virginiatamilsangam@gmail.com",
+      "url": "https://www.virginiatamilsangam.org/",
+      "notes": "Tamil cultural nonprofit based in Chantilly; events held at local venues.",
+      "subarea": "chantilly"
+    },
+    {
+      "name": "Washington Tamil Sangam",
+      "area": "Serves the DC metro area",
+      "email": "info@washingtontamilsangam.org",
+      "url": "https://tsgwdc.org/",
+      "notes": "Tamil cultural organization for DC, Maryland and Virginia.",
+      "subarea": "nova-metro"
+    }
+  ],
+  "events": [
+    {
+      "name": "NVBA Sarbojanin Durgotsav 2026 (Durga Puja)",
+      "address": "Tuscarora High School, 801 N King St, Leesburg, VA 20176",
+      "phone": "(607) 768-7705",
+      "email": "ec@novaba.org",
+      "url": "https://www.novaba.org/durgapuja2026",
+      "notes": "Northern Virginia Bengali Association's three-day community Durga Puja. Details on the organizer's page.",
+      "dates": "Fri Oct 23, 6–10pm; Sat Oct 24 & Sun Oct 25, 10am–10pm (Akriti Kakkar concert Sun Oct 25)",
+      "date_iso": "2026-10-23 to 2026-10-25",
+      "subarea": "ashburn-sterling"
+    },
+    {
+      "name": "HACSI / SVLT Blood Donation Drive",
+      "address": "SVLT Auditorium, Sri Venkateswara Lotus Temple, 12501 Braddock Rd, Fairfax, VA 22030",
+      "email": "hacsi.org@gmail.com",
+      "url": "https://hacsiusa.org/events-2/",
+      "notes": "Community blood drive by Hindu American Community Services (HACSI) with SV Lotus Temple. Time to be announced by the organizer.",
+      "dates": "Sat Oct 24, 2026 (time TBA by organizer)",
+      "date_iso": "2026-10-24",
+      "subarea": "fairfax"
+    },
+    {
+      "name": "Heritage India Festival — Northern Virginia (Diwali)",
+      "address": "Dulles Town Center Expo Center, 21050 Dulles Town Cir, Sterling, VA 20166",
+      "url": "https://www.hifestival.com/",
+      "notes": "Big South Asian shopping, food and culture festival at a new Sterling venue; free parking.",
+      "dates": "Sat Oct 24, 12–9pm; Sun Oct 25, 12–7pm, 2026",
+      "date_iso": "2026-10-24 to 2026-10-25",
+      "subarea": "ashburn-sterling"
+    },
+    {
+      "name": "SVLT Medical Clinic (free community clinic)",
+      "address": "Sri Venkateswara Lotus Temple, 12501 Braddock Rd, Fairfax, VA 22030",
+      "phone": "(703) 815-4850",
+      "url": "https://www.svlotustemple.org/content/home.html",
+      "notes": "Free temple-run clinic for elders, visiting parents and students: BP, heart rate and temperature checks, doctor consult and referrals. Check the temple page for eligibility.",
+      "dates": "Sun Oct 25, 2026, 10am–12pm",
+      "date_iso": "2026-10-25",
+      "subarea": "fairfax"
+    },
+    {
+      "name": "Karwa Chauth — Durga Temple",
+      "address": "Durga Temple of Virginia, 8400 Durga Place, Fairfax Station, VA 22039",
+      "phone": "(703) 690-9355",
+      "email": "contact@durgatemple.org",
+      "url": "https://www.durgatemple.org/event-details/karwa-chauth",
+      "notes": "Karwa Chauth puja + mehendi sessions at the flagship Fairfax Station temple.",
+      "dates": "Wed Oct 28, 2026, 4–7pm (mehendi Tue Oct 27 10:30am–12pm & 5–8pm; Wed Oct 28 10:30am–12pm & 4–7pm)",
+      "date_iso": "2026-10-28",
+      "subarea": "fairfax"
+    },
+    {
+      "name": "Diwali: A Celebration of Inner Light — Brahma Kumaris Virginia",
+      "address": "Brahma Kumaris Meditation Center – Virginia, 14020 Thunderbolt Place, Suite 200, Chantilly, VA 20151",
+      "url": "https://www.eventbrite.com/e/diwali-a-celebration-of-inner-light-tickets-2002979843631",
+      "notes": "Family Diwali afternoon: food, meditation, dance, kids' activities, candle lighting.",
+      "dates": "Sun Nov 1, 2026, 12–2pm ET",
+      "date_iso": "2026-11-01",
+      "subarea": "chantilly"
+    },
+    {
+      "name": "Saanwee Kids' Diwali Party 2026",
+      "address": "Saanwee Performing Arts, 43130 Amberwood Plaza, Suite 100, South Riding, VA 20152",
+      "phone": "(703) 201-2683",
+      "url": "https://www.saanwee.com/event-details/diwali-party-2026",
+      "notes": "Ram Leela presentation, parent-child art workshop, refreshments.",
+      "dates": "Fri Nov 6, 2026, 6–7:30pm ET",
+      "date_iso": "2026-11-06",
+      "subarea": "chantilly"
+    },
+    {
+      "name": "Deepavali (Diwali) — Festival of Lights at Reston Regional Library",
+      "address": "Reston Regional Library, 11925 Bowman Towne Dr, Reston, VA 20190",
+      "phone": "(703) 689-2700",
+      "url": "https://librarycalendar.fairfaxcounty.gov/event/17063859",
+      "notes": "Free all-ages Diwali program (stories, crafts, henna, hands-on activities) in Reston Meeting Rooms 1–2.",
+      "dates": "Sat Nov 7, 2026, 10:30am–12:00pm",
+      "date_iso": "2026-11-07",
+      "subarea": "herndon-reston"
+    },
+    {
+      "name": "Celebrate Diwali with Kavi Sharma (Doll Days) — Alexandria Library",
+      "address": "Charles E. Beatley Jr. Central Library, Large Meeting Room, 5005 Duke Street, Alexandria, VA 22304",
+      "phone": "(703) 746-1702",
+      "url": "https://alexlibraryva.org/event/17410506",
+      "notes": "Free kids' program (ages 6–12): make your own diya and share Diwali books inspired by American Girl's Kavi Sharma.",
+      "dates": "Mon Nov 9, 2026, 5:00–6:00pm",
+      "date_iso": "2026-11-09",
+      "subarea": "alexandria"
+    },
+    {
+      "name": "SVLT Guruguhaanjali 2026 — Dikshithar group tribute",
+      "address": "Sri Venkateswara Lotus Temple, 12501 Braddock Rd, Fairfax, VA 22030",
+      "phone": "(703) 815-4850",
+      "url": "https://carnaticamerica.com/venue/sri-venkateswara-lotus-temple/",
+      "notes": "Carnatic group tribute to Sri Muthuswami Dikshithar organized by SV Lotus Temple.",
+      "dates": "Sat Nov 14, 2026, 3–8pm",
+      "date_iso": "2026-11-14",
+      "subarea": "fairfax"
+    },
+    {
+      "name": "Sangeetalahari Children's Day Celebrations — 25th Anniversary",
+      "address": "Sri Venkateswara Lotus Temple, 12501 Braddock Rd, Fairfax, VA 22030",
+      "email": "sangeetalahari.va@gmail.com",
+      "url": "https://sangeetalahari.org/event/register/3",
+      "notes": "Annual Carnatic music festival where children perform, run by Sangeetalahari (DC-metro volunteer group since 2001).",
+      "dates": "Sat Nov 21, 2026, from 8am (performers in 2-hour slot windows)",
+      "date_iso": "2026-11-21",
+      "subarea": "fairfax"
+    },
+    {
+      "name": "Saturday Stories: Diwali Edition — Herndon Fortnightly Library",
+      "address": "Herndon Fortnightly Library, 768 Center St, Herndon, VA 20170",
+      "url": "https://librarycalendar.fairfaxcounty.gov/event/17176967",
+      "notes": "Free family storytime honoring Diwali (stories, songs, rhymes), babies through preschool.",
+      "dates": "Sat Nov 21, 2026, 11:00am–12:00pm",
+      "date_iso": "2026-11-21",
+      "subarea": "herndon-reston"
+    },
+    {
+      "name": "Indian Circle Time — Dumfries Library",
+      "subarea": "prince-william",
+      "address": "18115 Triangle Shopping Plaza, Dumfries, VA",
+      "phone": "(703) 792-4311",
+      "url": "https://www.pwcva.gov/department/library/events",
+      "dates": "Tue Dec 1, 2026, 10:30–11:30am",
+      "date_iso": "2026-12-01",
+      "notes": "Official Prince William Public Libraries Indian Circle Time program."
+    },
+    {
+      "name": "Indian Circle Time — Montclair Library",
+      "subarea": "prince-william",
+      "address": "5049 Waterway Drive, Dumfries, VA",
+      "phone": "(703) 792-4311",
+      "url": "https://www.pwcva.gov/department/library/events",
+      "dates": "Tue Jan 5, 2027, 10:30–11:30am",
+      "date_iso": "2027-01-05",
+      "notes": "Official Prince William Public Libraries Indian Circle Time program."
+    },
+    {
+      "name": "Indian Circle Time — Dale City Library",
+      "subarea": "prince-william",
+      "address": "4249 Dale Boulevard, Dale City, VA",
+      "phone": "(703) 792-4311",
+      "url": "https://www.pwcva.gov/department/library/events",
+      "dates": "Wed Jan 6, 2027, 10:30–11:30am",
+      "date_iso": "2027-01-06",
+      "notes": "Official Prince William Public Libraries Indian Circle Time program."
+    },
+    {
+      "name": "Indian Circle Time — Nokesville Library",
+      "subarea": "prince-william",
+      "address": "12993 Fitzwater Drive, Nokesville, VA",
+      "phone": "(703) 792-4311",
+      "url": "https://www.pwcva.gov/department/library/events",
+      "dates": "Thu Feb 18, 2027, 10:30–11:30am",
+      "date_iso": "2027-02-18",
+      "notes": "Official Prince William Public Libraries Indian Circle Time program."
+    }
+  ]
+}

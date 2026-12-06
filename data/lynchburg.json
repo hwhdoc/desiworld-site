@@ -1,0 +1,62 @@
+{
+  "brand": "Desi World",
+  "tagline": "Lynchburg’s curated one-stop for Indian life — faith, food, services, marketplace, associations, events.",
+  "city": "Lynchburg, Virginia",
+  "tabs": [
+    "Faith",
+    "Food",
+    "Services",
+    "Marketplace",
+    "Associations",
+    "Events"
+  ],
+  "faith": [],
+  "food": {
+    "grocery": [],
+    "restaurants": [
+      {
+        "name": "Annie's Indian Kitchen",
+        "address": "17928 Forest Rd, Suite C, Forest, VA 24551",
+        "phone": "(434) 327-0711",
+        "url": "https://indianrestaurantforest.com/",
+        "notes": "Known for biryani, mutton and coconut chicken curries, parotta, dosas and thalis, plus budget lunch boxes. Locals often name it the area's most authentic Indian food; the room is basic and dinner can be slow, so allow time."
+      },
+      {
+        "name": "Hot & Cold Cafe",
+        "address": "1206 Main St, Lynchburg, VA 24504",
+        "phone": "(434) 846-4976",
+        "email": "eat@hotcoldcafe.com",
+        "url": "https://www.hotcoldcafe.com/",
+        "notes": "Downtown Indian-Mediterranean cafe on Main St. The Indian side covers curries, korma, lamb curry and biryani with a good vegetarian range, next to wraps and Mediterranean plates. Daytime hours only (closed Tue and Sun), handy for a weekday lunch."
+      },
+      {
+        "name": "Milan Indian Cuisine",
+        "address": "2124 Wards Rd, Lynchburg, VA 24502",
+        "phone": "(434) 237-7990",
+        "email": "s.s.mathone@gmail.com",
+        "url": "https://milanlynchburg.com/",
+        "notes": "Lynchburg's longest-running Indian restaurant, open on Wards Rd since 2003. North Indian curries, tandoori, biryani and plenty of vegetarian, vegan and gluten-free picks, with a weekday lunch buffet and a take-out buffet sold by the pound. Spice blends and chutneys are made in-house. Closed Tuesdays."
+      }
+    ],
+    "catering": [
+      {
+        "name": "Annie's Indian Kitchen - catering",
+        "address": "17928 Forest Rd, Suite C, Forest, VA 24551",
+        "phone": "(434) 327-0711",
+        "url": "https://indianrestaurantforest.com/",
+        "notes": "Annie's also takes catering orders for South Indian food (biryani, curries, parotta) for gatherings in the Forest / Lynchburg area; call to arrange."
+      },
+      {
+        "name": "Milan Indian Cuisine - catering",
+        "address": "2124 Wards Rd, Lynchburg, VA 24502",
+        "phone": "(434) 237-7990",
+        "url": "https://www.milanlynchburg.com/catering.html",
+        "notes": "Milan caters parties of roughly 20-30 people and delivers within about 30 miles, with vegetarian, tandoori, chicken, lamb/goat and seafood trays plus breads and desserts. Call to plan the menu."
+      }
+    ]
+  },
+  "services": {},
+  "marketplace": [],
+  "associations": [],
+  "events": []
+}

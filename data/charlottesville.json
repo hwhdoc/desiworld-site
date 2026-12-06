@@ -1,0 +1,118 @@
+{
+  "brand": "Desi World",
+  "tagline": "Charlottesville’s curated one-stop for Indian life — faith, food, services, marketplace, associations, events.",
+  "city": "Charlottesville, Virginia",
+  "tabs": [
+    "Faith",
+    "Food",
+    "Services",
+    "Marketplace",
+    "Associations",
+    "Events"
+  ],
+  "faith": [],
+  "food": {
+    "grocery": [
+      {
+        "name": "Everest Grocery Store (formerly Express Grocery)",
+        "address": "198 Zan Rd, Charlottesville, VA 22901",
+        "phone": "(434) 284-7549",
+        "url": "https://www.facebook.com/100063769981921",
+        "notes": "Family-run Indian and Nepali grocery just off Route 29 near the Seminole Trail shops. Shelves cover dal, rice, atta, spices, paneer, frozen samosas and ready meals, Indian snacks and sweets, plus fresh vegetables and greens that rotate with the season (including Nepali favorites). Stocks diyas, incense and other puja items ahead of Diwali/Tihar, and has offered free delivery to UVA students nearby. Same store has used both names, so look for either sign."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Currylicious - Himalayan Kitchen (Dairy Market)",
+        "address": "946 Grady Ave, Stall I, Charlottesville, VA 22903",
+        "phone": "(434) 202-2413",
+        "url": "https://www.clover.com/online-ordering/currylicious",
+        "notes": "Counter-service Nepali and Indian stall inside the Dairy Market food hall near UVA. Momos, street snacks and biryani at food-hall prices, handy for a quick lunch with mixed groups. Closed Mondays."
+      },
+      {
+        "name": "Himalayan Fusion",
+        "address": "520 E Main St, Charlottesville, VA 22902",
+        "phone": "(434) 293-3120",
+        "email": "info@himalayanfusion.com",
+        "url": "https://himalayanfusion.com/",
+        "notes": "Downtown Mall restaurant serving Nepali, Tibetan and Indian food side by side, so you can pair momos with dal, curries and naan. Lunch on weekdays, dinner Monday to Saturday, closed Sundays; mostly pickup orders plus dine-in. Reopened in late August 2025 after a closure."
+      },
+      {
+        "name": "Kanak Indian Kitchen",
+        "address": "385 Merchant Walk Square, Suite 400, Charlottesville, VA 22902",
+        "phone": "(434) 328-2775",
+        "email": "kanakcville@gmail.com",
+        "url": "https://www.instagram.com/kanak.cville/",
+        "notes": "Sister restaurant to Milan, opened by the same team in the 5th Street Station shopping center south of downtown. Known for generous portions, chutneys and a full North Indian menu, with lunch and dinner daily. A Best of C-VILLE 2025 Indian food pick and the most-named place in local Reddit threads."
+      },
+      {
+        "name": "Lazeez Modern Indian Flair - Charlottesville",
+        "address": "401 E Main St, Charlottesville, VA 22902",
+        "phone": "(434) 202-2935",
+        "email": "info@lazeezrva.com",
+        "url": "https://lazeezrva.com/charlottesville-2",
+        "notes": "Family-owned modern Indian restaurant on the Downtown Mall near the Paramount Theater, the Charlottesville branch of the Richmond-area Lazeez. Halal kitchen known for biryani (goat and chicken), kulchas, paneer dishes, lassi and desserts. Good for a pre-show dinner; check Monday hours before going."
+      },
+      {
+        "name": "Maharaja Fine Indian Cuisine",
+        "address": "378 Hillsdale Dr, Charlottesville, VA 22901",
+        "phone": "(434) 973-1110",
+        "url": "https://www.maharaja-indian-restaurant.com/",
+        "notes": "Long-running Indian restaurant (open since 1991) in the Hillsdale shopping area off Route 29. Classic curries, tandoori, lamb dishes and chaat, with a 'Maharaja Treat' half-and-half combo, patio seating and a small bar. Closed Mondays. Locals in Reddit threads often call it the best all-round pick and say dining in beats delivery."
+      },
+      {
+        "name": "Milan Indian Cuisine",
+        "address": "1817 Emmet St N, Charlottesville, VA 22901",
+        "phone": "(434) 984-2828",
+        "email": "milancville@gmail.com",
+        "url": "https://www.milan-indian-cuisine.com/",
+        "notes": "Charlottesville's busiest Indian restaurant by review count, on Emmet St (Route 29) north of UVA. Broad North Indian menu with tandoori dishes, curries and many vegetarian options, open for lunch and dinner every day. Takes table bookings online and hosts in-house parties. Named a Best of C-VILLE 2025 pick for Indian food. Not related to Milan Indian Cuisine in Lynchburg."
+      },
+      {
+        "name": "Mint Kitchen",
+        "address": "221 Carlton Rd, Suite 1, Charlottesville, VA 22902",
+        "phone": "(434) 229-6121",
+        "email": "mintkitchen25@gmail.com",
+        "url": "https://mint-kitchen.com/",
+        "notes": "Takeout-only South Indian and Sri Lankan kitchen in the Carlton Rd area east of downtown, open only Thursday to Saturday. Friday is dosa night; regulars also order idli-vada, sambar, goat or chicken biryani and Sri Lankan kottu. Order online ahead for pickup."
+      }
+    ],
+    "catering": [
+      {
+        "name": "Lazeez Modern Indian Flair - catering",
+        "address": "401 E Main St, Charlottesville, VA 22902",
+        "phone": "(434) 202-2935",
+        "email": "info@lazeezrva.com",
+        "url": "https://lazeezrva.com/catering",
+        "notes": "Lazeez caters weddings, birthdays and group meals from its Downtown Mall kitchen. Needs about 24 hours' notice; plates and cutlery are not included. Call first to discuss dietary needs."
+      },
+      {
+        "name": "Maharaja Fine Indian Cuisine - catering",
+        "address": "378 Hillsdale Dr, Charlottesville, VA 22901",
+        "phone": "(434) 973-1110",
+        "url": "https://www.maharaja-indian-restaurant.com/",
+        "notes": "Maharaja advertises Indian catering for groups from about 10 up to very large events; call to plan the menu."
+      },
+      {
+        "name": "Milan Indian Cuisine - catering",
+        "address": "1817 Emmet St N, Charlottesville, VA 22901",
+        "phone": "(434) 984-2828",
+        "email": "milancville@gmail.com",
+        "url": "https://www.milan-indian-cuisine.com/catering",
+        "notes": "Milan caters off-site events within about 50 miles of Charlottesville, with custom menus and options such as live food stations, an on-site tandoor, chaat stations and serving staff. In-house parties for roughly 40-50 guests in sectioned areas (birthdays, baby showers, rehearsal dinners). Request online or call."
+      }
+    ]
+  },
+  "services": {},
+  "marketplace": [],
+  "associations": [
+    {
+      "name": "Indian Association of Charlottesville (IAC)",
+      "address": "Charlottesville, VA (events at public venues; no fixed hall)",
+      "email": "iacvirginia@gmail.com",
+      "url": "https://www.iacvirginia.org/",
+      "notes": "Volunteer 501(c)(3) founded in 2010 to bring together people of Indian origin in Charlottesville and nearby counties and share Indian culture with the wider community. Its main yearly events are a spring Holi and Kite Festival in a county park and a ticketed Diwali evening, with Independence Day programs in some years. Events are open to the whole community; there is no membership fee. Contact by email."
+    }
+  ],
+  "events": []
+}

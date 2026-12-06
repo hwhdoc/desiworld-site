@@ -1,0 +1,173 @@
+{
+  "brand": "Desi World",
+  "tagline": "Fredericksburg’s curated one-stop for Indian life — faith, food, services, marketplace, associations, events.",
+  "city": "Fredericksburg, Virginia",
+  "tabs": [
+    "Faith",
+    "Food",
+    "Services",
+    "Marketplace",
+    "Associations",
+    "Events"
+  ],
+  "faith": [],
+  "food": {
+    "grocery": [
+      {
+        "name": "Bharat Grocery",
+        "address": "3142 Cowan Blvd, Fredericksburg, VA 22401",
+        "phone": "(540) 681-1255",
+        "url": "https://bharat-grocery.com/",
+        "notes": "The area's dedicated Indian grocery, in Central Park next door to Guru Indian Cuisine. Stocks fresh Indian vegetables (Indian okra, bitter melon, curry leaves), spices, dals and rice, flours, frozen parathas and samosas, snacks, fresh sweets, paneer and puja items. Locals call it the first proper Indian store in the Stafford/FXBG area. Open daily about 11 AM–9 PM per map listings. Shoppers say prices run a little high."
+      },
+      {
+        "name": "Finest Supermarket",
+        "address": "2342 Plank Rd, Fredericksburg, VA 22401",
+        "phone": "(540) 940-6713",
+        "url": "https://finestsupermarkets.com/",
+        "notes": "Halal supermarket on Route 3, in the shopping center with Gold's Gym and Goodwill. A Feb 2026 r/fredericksburg thread named it first for Indian food and spices, though one local said some vegetables are pricey. Listed hours are long, about 8:30 AM–10:30 PM."
+      },
+      {
+        "name": "International Halal Food",
+        "address": "2757 Jefferson Davis Hwy (Richmond Hwy), Suite 117, Stafford, VA 22554",
+        "phone": "(540) 759-3466",
+        "email": "Staffordhalal1@gmail.com",
+        "url": "https://internationalhalal2.wixsite.com/home",
+        "notes": "Stafford halal grocer and butcher (about 130 map reviews) whose own site says it carries Indian, Pakistani and Middle Eastern spices (National, Shan and other brands), plus fresh naan, ghee, frozen meals and hand-cut zabihah meat. Shoppers mention a good Indian/Pakistani spice and grocery selection. Open daily, roughly 9 AM–9 PM per map listings."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Curry & Kabob House",
+        "address": "Spotsylvania Towne Centre food court, 137 Spotsylvania Mall Dr, Unit 8008, Fredericksburg, VA 22407",
+        "phone": "(540) 940-8926",
+        "url": "https://www.curryandkabobhouse.com/",
+        "notes": "Indian counter in the Spotsylvania mall food court. It serves tandoor breads, kabobs, curries and biryani, with vegetarian, vegan, halal and gluten-free options. Reddit regulars like its quick combo plates when they're in a hurry. Open Mon–Sat 11 AM–9 PM and Sun 11 AM–5:30 PM per its own site."
+      },
+      {
+        "name": "Guru Indian Cuisine",
+        "address": "3140 Cowan Blvd, Fredericksburg, VA 22401",
+        "phone": "(540) 548-1011",
+        "email": "info@guruindiancuisine.com",
+        "url": "https://www.guruindiancuisine.com/",
+        "notes": "Central Park Indian restaurant (about 900 map reviews) with a dark-wood dining room. Regulars praise the butter chicken, biryani, Goan coastal curry and garlic-chili naan. Lunch and dinner every day, with a short afternoon break, per its own site. Named in every best-of list we checked and in Reddit threads."
+      },
+      {
+        "name": "Himalayan Heritage Restaurant & Bar",
+        "address": "10336 Spotsylvania Ave, Fredericksburg, VA 22408",
+        "phone": "(540) 993-4252",
+        "email": "himalayanheritageva@gmail.com",
+        "url": "https://himalayanheritageva.com/",
+        "notes": "Nepali and Indian kitchen in Spotsylvania that got the most upvotes in Reddit's Aug 2026 'FXBG Indian restaurants' thread. Known for momos, thalis, biryani and butter chicken, with halal meat and low-oil or low-salt cooking on request. Weekday lunch buffet (Mon–Fri 11 AM–3 PM) and open daily until 9:30 PM per its own site. Indian-serving with a Nepali side."
+      },
+      {
+        "name": "Taj Indian Cuisine — Fredericksburg",
+        "address": "2032 Plank Rd, Fredericksburg, VA 22401",
+        "phone": "(540) 656-2884",
+        "email": "tajcuisineva@gmail.com",
+        "url": "https://tajva.com/",
+        "notes": "The most-reviewed Indian restaurant in the area (over 1,100 map reviews) and the name locals give most in Reddit 'best Indian' threads, alongside Himalayan Heritage. North Indian and Punjabi menu (tikka masala, rogan josh, chole bhature, biryani, stuffed naans) with plenty of vegetarian dishes. The two official sites disagree on Monday hours (closed vs. dinner only), so call ahead on Mondays."
+      },
+      {
+        "name": "Taj Indian Cuisine — Stafford",
+        "address": "909 Garrisonville Rd, Suite 101, Stafford, VA 22556",
+        "phone": "(540) 732-0003",
+        "url": "https://tajva.com/",
+        "notes": "North Stafford branch of Taj that opened in 2025, with the same North Indian menu and a dine-in room. Handy for Aquia and Garrisonville families who'd otherwise drive to Plank Rd."
+      },
+      {
+        "name": "Taste of Spice",
+        "address": "9819 Patriot Hwy, Fredericksburg, VA 22407",
+        "phone": "(540) 993-4698",
+        "url": "http://www.tasteofspiceva.com/",
+        "notes": "Family-run North Indian restaurant near Spotsylvania Courthouse/Massaponax (about 280 reviews). Known for adjusting spice levels and for vegan-friendly cooking, and it has thalis, korma, paneer shashlik and tandoori dishes. Listed by Spotsylvania County tourism and every best-of list we checked. A Sept 2026 Reddit post says its lunch buffet is paused."
+      }
+    ],
+    "catering": [
+      {
+        "name": "Curry & Kabob House — Catering by the Tray",
+        "address": "137 Spotsylvania Mall Dr, Unit 8008, Fredericksburg, VA 22407",
+        "phone": "(540) 940-8926",
+        "url": "https://www.curryandkabobhouse.com/",
+        "notes": "Full and half trays of curries, biryani, kabobs and breads for parties, ordered through its own site."
+      },
+      {
+        "name": "Guru Indian Cuisine — Catering",
+        "address": "3140 Cowan Blvd, Fredericksburg, VA 22401",
+        "phone": "(540) 548-1011",
+        "email": "info@guruindiancuisine.com",
+        "url": "https://guruindiancuisine.com/catering/",
+        "notes": "Custom Indian catering for birthdays, sweet 16s, graduations and office lunches (from small meetings to about 100 people). Party platters on-site or delivered."
+      },
+      {
+        "name": "Himalayan Heritage — Catering",
+        "address": "10336 Spotsylvania Ave, Fredericksburg, VA 22408",
+        "phone": "(540) 993-4252",
+        "email": "himalayanheritageva@gmail.com",
+        "url": "https://himalayanheritageva.com/",
+        "notes": "Party and event catering seven days a week, with set combos or a custom menu. Can deliver and set up with plates, utensils and serving tongs."
+      },
+      {
+        "name": "Taj Indian Cuisine — Catering",
+        "address": "2032 Plank Rd, Fredericksburg, VA 22401",
+        "phone": "(540) 656-2884",
+        "url": "https://www.tajindianva.com/Catering",
+        "notes": "Event catering from Taj's Fredericksburg kitchen. Requests go through the catering form on its ordering site or by phone."
+      },
+      {
+        "name": "Taste of Spice — Catering",
+        "address": "9819 Patriot Hwy, Fredericksburg, VA 22407",
+        "phone": "(540) 993-4698",
+        "url": "http://www.tasteofspiceva.com/",
+        "notes": "Catering for groups and special events, arranged by phone."
+      }
+    ]
+  },
+  "services": {
+    "halls": [
+      {
+        "name": "Rehana's @ 529",
+        "address": "529 Caroline St, Fredericksburg, VA 22401",
+        "phone": "(202) 491-9227",
+        "email": "hudamaltbie@rehanas.com",
+        "url": "https://www.rehanas.com/",
+        "notes": "Restored historic house in downtown Fredericksburg rented for private dinners, showers, weddings and community events, with in-house catering. Its rotating menu includes Indian dishes (paneer pakoras, puri with chana, rogan josh, saag paneer, biryani, dal makhani, gulab jamun)."
+      }
+    ],
+    "beauty": [
+      {
+        "name": "DMV Salon — Stafford",
+        "address": "261 Garrisonville Rd, Suite 105, Stafford, VA 22554",
+        "phone": "(703) 621-0611",
+        "url": "https://www.dmvsalon.com/",
+        "notes": "North Stafford brow studio in North Stafford Plaza offering eyebrow threading and henna designs for weddings and festivals, plus brow tinting and lamination, waxing and lashes. Walk-ins welcome, with online booking on its own site."
+      },
+      {
+        "name": "Elegant Brows Threading & Salon",
+        "address": "9965 Patriot Hwy, Fredericksburg, VA 22407",
+        "phone": "(540) 272-2121",
+        "email": "elegantbrowsva@gmail.com",
+        "url": "https://www.elegantbrowsva.com/",
+        "notes": "The area's busiest threading salon (about 750 map reviews, packed on Saturday afternoons), near Spotsylvania Courthouse. Eyebrow threading, tinting and shaping, open daily (shorter hours Sunday)."
+      },
+      {
+        "name": "Royal Shapes Eyebrow Threading Salon",
+        "address": "385 Garrisonville Rd, Suite 100, Stafford, VA 22554",
+        "phone": "(540) 479-0123",
+        "email": "royalshapes1@gmail.com",
+        "url": "https://royalshapes.com/",
+        "notes": "North Stafford threading and henna salon (about 130 map reviews). Walk-ins are mentioned on booking and directory pages. Map listings show Tuesday–Saturday hours and closed Sunday and Monday; the website shows longer seven-day hours, so hours are not copied here."
+      }
+    ]
+  },
+  "marketplace": [],
+  "associations": [
+    {
+      "name": "UMW South Asian Association",
+      "address": "University of Mary Washington, James Farmer Multicultural Center, Fredericksburg, VA 22401",
+      "url": "https://students.umw.edu/multicultural/multicultural-leadership-council/mlc/",
+      "notes": "Student cultural group at the University of Mary Washington, part of the campus Multicultural Leadership Council. Runs South Asian cultural nights and festival events for students. Main contact is on Instagram (@umw.saa)."
+    }
+  ],
+  "events": []
+}

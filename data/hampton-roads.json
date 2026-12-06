@@ -1,0 +1,635 @@
+{
+  "brand": "Desi World",
+  "tagline": "Hampton Roads’ curated one-stop for Indian life — faith, food, services, marketplace, associations, events.",
+  "city": "Hampton Roads",
+  "tabs": [
+    "Faith",
+    "Food",
+    "Services",
+    "Marketplace",
+    "Associations",
+    "Events"
+  ],
+  "faith": [
+    {
+      "name": "BAPS Shri Swaminarayan Mandir — Virginia Beach",
+      "address": "6014 Jefferson Ave, Newport News, VA 23605",
+      "phone": "(757) 246-4070",
+      "url": "https://www.baps.org/virginiabeach",
+      "notes": "Swaminarayan Hindu mandir on Jefferson Ave in Newport News, serving all of Hampton Roads.",
+      "subarea": "virginia-beach"
+    },
+    {
+      "name": "Guru Nanak Foundation (Gurdwara)",
+      "address": "780 Finck Lane, Chesapeake, VA 23320",
+      "phone": "(757) 548-8008",
+      "email": "vagurudwara@gmail.com",
+      "url": "https://www.vagurudwara.com/",
+      "notes": "Sunday diwan + langar.",
+      "subarea": "chesapeake"
+    },
+    {
+      "name": "Hindu Temple of Hampton Roads",
+      "address": "217 Sampson Creek Road, Chesapeake, VA 23322",
+      "phone": "(757) 382-7777",
+      "url": "https://www.hindutemplehr.org/",
+      "subarea": "chesapeake"
+    }
+  ],
+  "food": {
+    "grocery": [
+      {
+        "name": "Sunrise Indian Groceries",
+        "address": "5608 Virginia Beach Blvd Suite 505, Virginia Beach, VA 23462",
+        "phone": "(757) 518-0200",
+        "notes": "Indian grocery on Virginia Beach Blvd.",
+        "subarea": "virginia-beach"
+      },
+      {
+        "name": "Royal Bazaar Indian Asian Market",
+        "address": "415 N Military Hwy #23-A, Norfolk, VA 23502",
+        "phone": "(757) 455-0700",
+        "notes": "Indian and Asian grocery on the Military Hwy corridor.",
+        "subarea": "norfolk"
+      },
+      {
+        "name": "Anand Bazaar",
+        "address": "627 Pilot House Dr, Newport News, VA 23606",
+        "phone": "(757) 595-7388",
+        "url": "https://anandbazaar.com/",
+        "notes": "Peninsula's busiest Indian grocery: Indian and Middle Eastern staples, fresh vegetables, paneer, frozen parathas, halal meat cut to order. Open daily from 10am (closing listed as 8 or 9pm, so call late).",
+        "subarea": "newport-news"
+      },
+      {
+        "name": "International Bazaar",
+        "address": "6610 Mooretown Rd, Williamsburg, VA 23188",
+        "phone": "(757) 914-1338",
+        "url": "https://www.facebook.com/p/International-bazaar-61553867815176/",
+        "notes": "Williamsburg's only grocer stocking Desi staples: bulk spices, rice and lentils, frozen foods and halal meat cut to order, open daily 9am–9pm.",
+        "subarea": "williamsburg"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Akshaya Indian Cuisine",
+        "address": "1715 Harpers Road, Virginia Beach, VA 23454",
+        "phone": "(757) 937-2116",
+        "url": "https://www.akshayaindianva.com/",
+        "subarea": "virginia-beach"
+      },
+      {
+        "name": "Amiraj ~ Modern Indian Kitchen",
+        "address": "204 Monticello Ave, Williamsburg, VA 23185",
+        "phone": "(757) 565-3200",
+        "url": "https://www.amiraj.com/",
+        "notes": "Williamsburg's busiest Indian restaurant, a short walk from W&M.",
+        "subarea": "williamsburg"
+      },
+      {
+        "name": "Biryani Hub",
+        "address": "5745 E Virginia Beach Blvd, Norfolk, VA 23502",
+        "phone": "(757) 466-2929",
+        "email": "biryanihubnorfolk@gmail.com",
+        "url": "https://eatbiryanihub.com/",
+        "subarea": "norfolk"
+      },
+      {
+        "name": "Curry & Kebab",
+        "address": "817 Botetourt Ct Suite 101, Chesapeake, VA 23320",
+        "phone": "(757) 819-6821",
+        "email": "currynkebab817@gmail.com",
+        "url": "https://thecurrynkebab.com/",
+        "notes": "Indian restaurant + catering.",
+        "subarea": "chesapeake"
+      },
+      {
+        "name": "Curry Corridor Grill & Bar",
+        "address": "209 Village Ave, Suite F, Yorktown, VA 23693",
+        "phone": "(757) 872-3167",
+        "url": "https://www.currycorridororderonline.com/",
+        "notes": "York County's only Indian restaurant, opened in 2025 off Route 17: North Indian curries, tandoori and biryani, South Indian dosa and idli, Indo-Chinese starters, a full bar and online ordering.",
+        "subarea": "york-county"
+      },
+      {
+        "name": "Hocco — The Indian Kitchen",
+        "address": "1508 Sam's Circle, Chesapeake, VA 23320",
+        "phone": "(757) 290-0991",
+        "url": "https://hocco.us/",
+        "subarea": "chesapeake"
+      },
+      {
+        "name": "Hyderabad Biryani House",
+        "address": "1001 Providence Square Shopping Center, Virginia Beach, VA 23464",
+        "phone": "(757) 330-2223",
+        "email": "hbhvabeach@gmail.com",
+        "url": "https://hyderabadbiryanivb.com/",
+        "notes": "Hyderabadi / Indian (halal).",
+        "subarea": "virginia-beach"
+      },
+      {
+        "name": "Masala Bites",
+        "address": "2133 Upton Drive Suite 128, Virginia Beach, VA 23454",
+        "phone": "(757) 563-2828",
+        "email": "info@themasalabites.com",
+        "url": "https://themasalabites.com/",
+        "notes": "Red Mills shopping center.",
+        "subarea": "virginia-beach"
+      },
+      {
+        "name": "Masala Craft Indian Kitchen",
+        "address": "5223 Monticello Ave, Suite E, Williamsburg, VA 23188",
+        "phone": "(757) 808-7045",
+        "url": "https://www.masalacraftva.com/",
+        "notes": "Family-run kitchen in the Monticello Ave shops, known for fresh naan and crab masala, with plenty for vegetarians.",
+        "subarea": "williamsburg"
+      },
+      {
+        "name": "Monsoon Eclectic Modern Indian",
+        "address": "2150 Allainby Way, Hampton, VA 23666",
+        "phone": "(757) 224-1633",
+        "url": "https://monsoonva.com/",
+        "subarea": "hampton"
+      },
+      {
+        "name": "Monsoon Eclectic Modern Indian — Chesapeake",
+        "address": "1437 Sam's Drive Suite 124, Chesapeake, VA 23320",
+        "phone": "(757) 410-1183",
+        "url": "https://monsoonva.com/",
+        "notes": "Modern Indian near Greenbrier; also caters.",
+        "subarea": "chesapeake"
+      },
+      {
+        "name": "Naan Twist — Hampton",
+        "address": "106 Coliseum Crossing, Hampton, VA 23666",
+        "phone": "(757) 973-0124",
+        "url": "https://naantwist.com/hampton",
+        "notes": "Fast-casual Indian street food, curries, biryani and Indian-fusion pizza (butter chicken pizza) by the Hampton Coliseum; handy before shows.",
+        "subarea": "hampton"
+      },
+      {
+        "name": "Nawab Indian Cuisine — Newport News",
+        "address": "11712 Jefferson Ave, Suite K, Newport News, VA 23606",
+        "phone": "(757) 591-9200",
+        "url": "https://nawabnewportnews.com/",
+        "notes": "Peninsula branch of the long-running Norfolk Nawab group; North Indian menu with a weekday and Sunday lunch buffet.",
+        "subarea": "newport-news"
+      },
+      {
+        "name": "Nawab Indian Cuisine — Norfolk",
+        "address": "888 N Military Hwy, Norfolk, VA 23502",
+        "phone": "(757) 455-8080",
+        "email": "Info@nawabnorfolk.com",
+        "url": "https://nawabnorfolk.com/",
+        "notes": "Flagship Norfolk location.",
+        "subarea": "norfolk"
+      },
+      {
+        "name": "Nawab Indian Cuisine — Virginia Beach",
+        "address": "756 First Colonial Road, Virginia Beach, VA 23451",
+        "phone": "(757) 491-8600",
+        "url": "https://nawabvirginiabeach.com/",
+        "notes": "Long-running VB location.",
+        "subarea": "virginia-beach"
+      },
+      {
+        "name": "Peppers Indian Cuisine",
+        "address": "1512 E Bayview Blvd, Norfolk, VA 23503",
+        "phone": "(757) 354-4399",
+        "email": "info@peppersva.com",
+        "url": "https://peppersva.com/",
+        "notes": "Indian + catering.",
+        "subarea": "norfolk"
+      },
+      {
+        "name": "Punjabi Rasoi — Kempsville / Virginia Beach",
+        "address": "1830 Kempsville Rd Suite 101, Virginia Beach, VA 23464",
+        "phone": "(757) 904-0519",
+        "url": "https://punjabirasoicuisine.com/",
+        "subarea": "virginia-beach"
+      },
+      {
+        "name": "Punjabi Rasoi — Norfolk (Monarch Way)",
+        "address": "4200 Monarch Way, Norfolk, VA 23508",
+        "phone": "(757) 937-1346",
+        "url": "https://punjabirasoicuisine.com/",
+        "subarea": "norfolk"
+      },
+      {
+        "name": "Rajput Indian Cuisine — Norfolk",
+        "address": "742 W 21st Street Suite E, Norfolk, VA 23517",
+        "phone": "(757) 625-4634",
+        "url": "https://www.rajputonline.com/norfolk/",
+        "notes": "Flagship Ghent/21st St location (est. 1999).",
+        "subarea": "norfolk"
+      },
+      {
+        "name": "Rajput Indian Cuisine — Suffolk",
+        "address": "2099 Sun Harbour Ave, Suite 115, Suffolk, VA 23435",
+        "phone": "(757) 484-4444",
+        "url": "https://www.rajputonline.com/suffolk/",
+        "notes": "Harbour View location (moved to Sun Harbour Ave in April 2024; some directories still show the old Harbour View Blvd address). Lunch buffet, weekend brunch and a full bar. Closed Mondays.",
+        "subarea": "suffolk"
+      },
+      {
+        "name": "Rajput Indian Eats — Chesapeake",
+        "address": "1412 Greenbrier Parkway Suite 135, Chesapeake, VA 23320",
+        "phone": "(757) 222-2888",
+        "url": "https://www.rajputonline.com/chesapeake/",
+        "subarea": "chesapeake"
+      },
+      {
+        "name": "Saffron Indian Bistro",
+        "address": "420 Monticello Avenue Suite 170, Norfolk, VA 23510",
+        "phone": "(757) 321-7005",
+        "email": "saffron23510@gmail.com",
+        "url": "https://saffronnorfolk.com/",
+        "notes": "Downtown Norfolk.",
+        "subarea": "norfolk"
+      },
+      {
+        "name": "Saffron Indian Bistro — Town Center / Virginia Beach",
+        "address": "4532 Columbus Street, Virginia Beach, VA 23462",
+        "phone": "(757) 644-6904",
+        "email": "info@saffronvabeach.com",
+        "url": "https://saffronvabeach.com/",
+        "subarea": "virginia-beach"
+      },
+      {
+        "name": "Spice Palace Indian Restaurant",
+        "address": "5251 John Tyler Hwy, Williamsburg, VA 23188",
+        "phone": "(757) 220-3030",
+        "url": "https://www.spicepalaceindian.com/",
+        "notes": "Home-style North Indian cooking (curries, tandoori, biryani) on John Tyler Hwy, open every day 11am–10pm.",
+        "subarea": "williamsburg"
+      },
+      {
+        "name": "Tamarind Indian Street Food",
+        "address": "415 N Military Hwy Suite 27, Norfolk, VA 23502",
+        "phone": "(757) 942-5611",
+        "url": "https://tamarindnorfolk.com/",
+        "notes": "Same plaza as Royal Bazaar.",
+        "subarea": "norfolk"
+      },
+      {
+        "name": "Tikka Shack Indian Grub",
+        "address": "3388 Princess Anne Road Suite 301B, Virginia Beach, VA 23456",
+        "phone": "(757) 301-2883",
+        "url": "https://www.tikkashack.com/virginia-beach",
+        "notes": "Fast-casual Indian.",
+        "subarea": "virginia-beach"
+      }
+    ],
+    "catering": [
+      {
+        "name": "Curry & Kebab — Catering",
+        "address": "817 Botetourt Ct Suite 101, Chesapeake, VA 23320",
+        "phone": "(757) 819-6821",
+        "email": "currynkebab817@gmail.com",
+        "url": "https://thecurrynkebab.com/",
+        "subarea": "chesapeake"
+      },
+      {
+        "name": "Hocco — The Indian Kitchen Catering (Chesapeake)",
+        "address": "1508 Sam's Circle, Chesapeake, VA 23320",
+        "phone": "(757) 290-0991",
+        "url": "https://hocco.us/catering/",
+        "subarea": "chesapeake"
+      },
+      {
+        "name": "Masala Bites — Catering",
+        "address": "2133 Upton Drive Suite 128, Virginia Beach, VA 23454",
+        "phone": "(757) 563-2828",
+        "email": "info@themasalabites.com",
+        "url": "https://themasalabites.com/virginia-beach-norfolk-red-mill-lagomar-virginia-beach-aquarium-ocean-front-beach-sandbridge-oceania-airforce-base-dam-neck-base-masala-bites-catering",
+        "subarea": "virginia-beach"
+      },
+      {
+        "name": "Monsoon Eclectic Modern Indian — Catering",
+        "address": "2150 Allainby Way, Hampton, VA 23666",
+        "phone": "(757) 224-1633",
+        "url": "https://monsoonva.com/catering-and-events/",
+        "notes": "Monsoon caters events at your place or theirs and builds custom menus. Its own page says it can also do Gujarati food, which few Peninsula kitchens offer. Request through the online form or call.",
+        "subarea": "hampton"
+      },
+      {
+        "name": "Monsoon Eclectic Modern Indian — Catering (Chesapeake)",
+        "address": "1437 Sam's Drive Suite 124, Chesapeake, VA 23320",
+        "phone": "(757) 410-1183",
+        "url": "https://monsoonva.com/catering-and-events/",
+        "notes": "Catering from the Chesapeake kitchen.",
+        "subarea": "chesapeake"
+      },
+      {
+        "name": "Nawab Indian Cuisine — Virginia Beach Catering",
+        "address": "756 First Colonial Road, Virginia Beach, VA 23451",
+        "phone": "(757) 491-8600",
+        "url": "https://nawabvirginiabeach.com/catering",
+        "subarea": "virginia-beach"
+      },
+      {
+        "name": "Peppers Indian Cuisine — Catering",
+        "address": "1512 E Bayview Blvd, Norfolk, VA 23503",
+        "phone": "(757) 354-4399",
+        "email": "info@peppersva.com",
+        "url": "https://peppersva.com/",
+        "subarea": "norfolk"
+      },
+      {
+        "name": "Rajput Indian Cuisine — Norfolk Catering",
+        "address": "742 W 21st Street Suite E, Norfolk, VA 23517",
+        "phone": "(757) 625-4634",
+        "url": "https://www.rajputonline.com/planning-special-event-indian-catering-suffolk-norfolk-va/",
+        "subarea": "norfolk"
+      },
+      {
+        "name": "Rajput Indian Cuisine — Suffolk Catering",
+        "address": "2099 Sun Harbour Ave, Suite 115, Suffolk, VA 23435",
+        "phone": "(757) 484-4444",
+        "url": "https://www.rajputonline.com/planning-special-event-indian-catering-suffolk-norfolk-va/",
+        "notes": "Catering for weddings, office lunches and home parties, with party trays and plenty of vegetarian and vegan dishes.",
+        "subarea": "suffolk"
+      },
+      {
+        "name": "Rajput Indian Eats — Chesapeake Catering",
+        "address": "1412 Greenbrier Parkway Suite 135, Chesapeake, VA 23320",
+        "phone": "(757) 222-2888",
+        "url": "https://www.rajputonline.com/planning-special-event-indian-catering-suffolk-norfolk-va/",
+        "subarea": "chesapeake"
+      },
+      {
+        "name": "Spice Palace Indian Restaurant — Catering",
+        "address": "5251 John Tyler Hwy, Williamsburg, VA 23188",
+        "phone": "(757) 220-3030",
+        "email": "spicepalaceusa@gmail.com",
+        "url": "https://www.spicepalaceindian.com/catering",
+        "notes": "It has fed W&M's Diwali banquet and the South Asian Student Association's yearly show.",
+        "subarea": "williamsburg"
+      },
+      {
+        "name": "Tikka Shack Indian Grub — Catering (Virginia Beach)",
+        "address": "3388 Princess Anne Road Suite 301B, Virginia Beach, VA 23456",
+        "phone": "(757) 301-2883",
+        "url": "https://www.tikkashack.com/virginia-beach",
+        "subarea": "virginia-beach"
+      }
+    ]
+  },
+  "services": {
+    "beauty": [
+      {
+        "name": "Beaú iBrowz Threading & Waxing — Hampton",
+        "address": "1431 Merchant Ln, Phenix Salon Suite #107, Hampton, VA 23666",
+        "url": "https://beauibrowz.com/",
+        "notes": "Eyebrow threading, henna brow tinting, waxing, lashes and event makeup since 2018. There is a second studio in Virginia Beach.",
+        "subarea": "hampton"
+      },
+      {
+        "name": "Savarnas Beauty Spa",
+        "address": "1860 Laskin Road Suite 120 (La Promenade Shoppes), Virginia Beach, VA 23454",
+        "phone": "(757) 446-0101",
+        "email": "cs@savarnas.com",
+        "url": "https://savarnas.com/",
+        "notes": "Threading, henna design, skincare (own 'Savarnas Mantra' line).",
+        "subarea": "virginia-beach"
+      }
+    ],
+    "halls": [
+      {
+        "name": "Hindu Temple of Hampton Roads — Main Hall, Dining Hall & Kitchen Rental",
+        "address": "217 Sampson Creek Road, Chesapeake, VA 23322",
+        "phone": "(757) 382-7777",
+        "email": "hindutemplehr@gmail.com",
+        "url": "https://www.hindutemplehr.org/resources/rental-policies/",
+        "notes": "Main hall, dining hall and kitchen for rent; available 7am–midnight.",
+        "subarea": "chesapeake"
+      },
+      {
+        "name": "Monsoon Private Dining Room",
+        "address": "2150 Allainby Way, Hampton, VA 23666",
+        "phone": "(757) 224-1633",
+        "url": "https://monsoonva.com/catering-and-events/",
+        "notes": "A private room inside Monsoon at Peninsula Town Center for 20 to 35 guests, good for birthdays, family get-togethers or office parties.",
+        "subarea": "hampton"
+      },
+      {
+        "name": "Rajput Suffolk Private Dining Room",
+        "address": "2099 Sun Harbour Ave, Suite 115, Suffolk, VA 23435",
+        "phone": "(757) 484-4444",
+        "url": "https://www.rajputonline.com/suffolk/",
+        "notes": "A private dining room inside Rajput's Harbour View restaurant for family gatherings, celebrations and company events. OpenTable lists space for up to about 100 guests; confirm size and terms when booking.",
+        "subarea": "suffolk"
+      }
+    ],
+    "banking_finance": [
+      {
+        "name": "Hemang Oza, MBA (Finance) — Southern Bank",
+        "address": "403 Boush Street, Norfolk, VA 23510",
+        "phone": "(757) 446-6911",
+        "fax": "(757) 446-6986",
+        "email": "hemang.oza@southernbank.com",
+        "url": "https://www.southernbank.com/",
+        "notes": "Senior Vice President / Commercial Banker at Southern Bank (in business since 1901). Works with physicians, dentists and the Indian community. NMLS #374263.",
+        "subarea": "norfolk",
+        "details": {
+          "summary": "Services offered",
+          "intro": "We offer all banking products in Virginia and NE North Carolina.",
+          "groups": [
+            {
+              "title": "Loans",
+              "items": [
+                "Practice finance (Medical & Dental, up to 100% financing)",
+                "Commercial real estate: construction to perm for owner-occupied CRE (SBA 504 / Conventional)",
+                "HELOC (owner-occupied residential homes)",
+                "Home mortgage for purchasing existing homes; construction to perm for owner-occupied homes",
+                "Personal & Business Visa credit cards"
+              ]
+            },
+            {
+              "title": "Retail banking",
+              "items": [
+                "Personal & Business checking / savings / CDs / Money Market accounts",
+                "Online banking & Treasury services",
+                "Merchant services (credit card processing)"
+              ]
+            },
+            {
+              "title": "Wealth management",
+              "items": [
+                "Financial planning and investments",
+                "Retirement accounts (IRA / 401k)",
+                "Stocks / Bonds / Money Market etc."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "accounting_tax": [
+      {
+        "name": "Chirag Patel CPA PLLC",
+        "address": "1403 Greenbrier Parkway Suite 465, Chesapeake, VA 23320",
+        "phone": "(757) 226-7771",
+        "fax": "(757) 312-0009",
+        "email": "chiragpatel@chiragpatelcpa.com",
+        "url": "https://www.chiragpatelcpa.com/",
+        "notes": "CPA firm for individuals and businesses: tax returns and planning, bookkeeping, payroll and QuickBooks. Second office in Glen Allen (Richmond).",
+        "subarea": "chesapeake",
+        "details": {
+          "summary": "Services offered",
+          "intro": "Free initial consultation.",
+          "groups": [
+            {
+              "title": "Individuals",
+              "items": [
+                "Personal financial planning",
+                "Estate planning",
+                "Elder care"
+              ]
+            },
+            {
+              "title": "Business",
+              "items": [
+                "Small business accounting",
+                "Payroll",
+                "Part-time CFO",
+                "Audits, reviews and compilations",
+                "Cash flow management",
+                "Bank financing",
+                "Business valuation",
+                "Strategic business planning",
+                "Succession planning",
+                "New business formation",
+                "Non-profit organizations",
+                "Internal controls",
+                "Litigation support"
+              ]
+            },
+            {
+              "title": "Tax",
+              "items": [
+                "Tax preparation",
+                "Tax planning",
+                "IRS audit representation",
+                "Help with IRS problems: back taxes, unfiled returns, payroll tax issues, liens, levies, wage garnishment, payment plans, offer in compromise, innocent spouse relief"
+              ]
+            },
+            {
+              "title": "QuickBooks",
+              "items": [
+                "Setup",
+                "Training",
+                "Tune-up"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "marketplace": [],
+  "associations": [
+    {
+      "name": "Asian Indians of Hampton Roads (AIHR)",
+      "address": "1245 G Cedar Rd PMB 305, Chesapeake, VA 23322",
+      "phone": "(757) 435-9441",
+      "url": "https://aihr.org/",
+      "notes": "Metro Indian cultural org (India Fest, Holi, scholarships). Serves all Hampton Roads.",
+      "subarea": "hampton-roads-metro"
+    },
+    {
+      "name": "Gujarati Samaj of Tidewater",
+      "address": "217 Dominion Blvd S, Chesapeake, VA 23322",
+      "phone": "(757) 382-7777",
+      "email": "info@gujaratisamajhr.org",
+      "url": "https://www.gujaratisamajhr.org/",
+      "subarea": "chesapeake"
+    },
+    {
+      "name": "Hampton Roads Malayalee Association (HRMA)",
+      "address": "1608 Lockridge Court, Virginia Beach, VA 23454",
+      "url": "https://hrmava.com/",
+      "subarea": "virginia-beach"
+    },
+    {
+      "name": "Hampton Roads Tamil Sangam (TSHR)",
+      "address": "2969 Holland Road, Virginia Beach, VA 23453",
+      "phone": "(757) 274-7015",
+      "email": "hrtamilsangam@gmail.com",
+      "url": "https://tamilsangamhr.org/",
+      "notes": "Cultural Tamil association; runs the Tholkappiyar Tamil School on Saturdays at Holland Rd.",
+      "subarea": "virginia-beach"
+    },
+    {
+      "name": "India Heritage Foundation (IHF)",
+      "address": "3235 Academy Ave, Suite 305, Portsmouth, VA 23703",
+      "phone": "(757) 686-9300",
+      "url": "https://www.ihfva.org/",
+      "notes": "Community foundation that supports the Hindu Temple of Hampton Roads in Chesapeake and its programs: Balakendra kids' classes, a seniors group, yoga, a sports day and festival celebrations. The Portsmouth address is an office; programs are held at the temple.",
+      "subarea": "portsmouth"
+    },
+    {
+      "name": "PICA — Peninsula Indian Cultural Association",
+      "address": "Yorktown, VA (mailing office; no public street)",
+      "phone": "(757) 504-2549",
+      "email": "pica@picahr.org",
+      "url": "https://picahr.org/",
+      "notes": "Indian cultural association for the Virginia Peninsula: Newport News, Hampton, Williamsburg and Yorktown.",
+      "subarea": "hampton-roads-metro"
+    },
+    {
+      "name": "W&M Hindu, Sikh, and Jain Association (HSJA)",
+      "address": "William & Mary campus, Williamsburg, VA 23185",
+      "url": "https://tribelink.wm.edu/organization/hsja",
+      "notes": "William & Mary student group for Hindu, Sikh and Jain students; its campus Diwali and Holi are usually open to the wider community.",
+      "subarea": "williamsburg"
+    },
+    {
+      "name": "W&M South Asian Student Association (SASA)",
+      "address": "William & Mary campus, Williamsburg, VA 23185",
+      "url": "https://tribelink.wm.edu/organization/sasa01",
+      "notes": "Campus South Asian student group; its yearly winter show Expressions has dance, music, a fashion walk and an Indian dinner.",
+      "subarea": "williamsburg"
+    }
+  ],
+  "events": [
+    {
+      "name": "Kids' Diwali Celebration — BAPS Virginia Beach",
+      "address": "BAPS Shri Swaminarayan Mandir, 6014 Jefferson Ave, Newport News, VA 23605",
+      "phone": "(757) 246-4070",
+      "url": "https://www.baps.org/virginiabeach/events/kids-diwali-celebration-2026",
+      "notes": "Family hands-on Diwali activities.",
+      "dates": "Sun Nov 1, 2026, 11:30am–7pm ET (arti 11:30am & 6:30pm; darshan 1pm)",
+      "date_iso": "2026-11-01",
+      "subarea": "virginia-beach"
+    },
+    {
+      "name": "Diwali Chopda Pujan & Grand Annakut — BAPS Virginia Beach",
+      "address": "BAPS Shri Swaminarayan Mandir, 6014 Jefferson Ave, Newport News, VA 23605",
+      "phone": "(757) 246-4070",
+      "url": "https://www.baps.org/virginiabeach/events/diwali-chopda-pujan-and-grand-annakut-2026",
+      "dates": "Sun Nov 8, 2026 — Chopda Pujan 9–10:30am; Grand Annakut arti 12pm & 6:30pm, darshan 12–6:30pm ET",
+      "date_iso": "2026-11-08",
+      "subarea": "virginia-beach"
+    },
+    {
+      "name": "Deepavali (Diwali) Party — Hampton Roads Tamil Sangam",
+      "address": "Hindu Temple of Hampton Roads, 217 Sampson Creek Road, Chesapeake, VA 23322",
+      "phone": "(757) 382-7777",
+      "email": "hrtamilsangam@gmail.com",
+      "url": "https://www.hindutemplehr.org/events-calendar/",
+      "dates": "Sun Nov 15, 2026, 4–9pm ET",
+      "date_iso": "2026-11-15",
+      "subarea": "chesapeake"
+    },
+    {
+      "name": "Bijoya Cultural Program — Bengali community",
+      "address": "Hindu Temple of Hampton Roads, 217 Sampson Creek Road, Chesapeake, VA 23322",
+      "phone": "(757) 382-7777",
+      "url": "https://www.hindutemplehr.org/events-calendar/",
+      "notes": "Bengali community post-Puja Bijoya cultural evening at the temple.",
+      "dates": "Sat Nov 21, 2026, 5–10pm ET",
+      "date_iso": "2026-11-21",
+      "subarea": "chesapeake"
+    }
+  ]
+}

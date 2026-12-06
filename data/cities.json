@@ -1,0 +1,149 @@
+[
+  {
+    "state": "VA",
+    "state_name": "Virginia",
+    "slug": "richmond",
+    "name": "Richmond",
+    "catalog": "data/catalog.json",
+    "path": "/va/richmond/"
+  },
+  {
+    "state": "VA",
+    "state_name": "Virginia",
+    "slug": "northern-virginia",
+    "name": "Northern Virginia",
+    "brand_sub": "Northern Virginia",
+    "catalog": "data/northern-virginia.json",
+    "path": "/va/northern-virginia/",
+    "subareas": [
+      {
+        "slug": "arlington",
+        "name": "Arlington"
+      },
+      {
+        "slug": "alexandria",
+        "name": "Alexandria"
+      },
+      {
+        "slug": "fairfax",
+        "name": "Fairfax / Falls Church / Vienna"
+      },
+      {
+        "slug": "chantilly",
+        "name": "Chantilly / Centreville / South Riding"
+      },
+      {
+        "slug": "herndon-reston",
+        "name": "Herndon / Reston"
+      },
+      {
+        "slug": "ashburn-sterling",
+        "name": "Ashburn / Sterling / Loudoun"
+      },
+      {
+        "slug": "prince-william",
+        "name": "Prince William / Manassas / Woodbridge"
+      },
+      {
+        "slug": "nova-metro",
+        "name": "DC metro-wide groups"
+      }
+    ]
+  },
+  {
+    "state": "VA",
+    "state_name": "Virginia",
+    "slug": "hampton-roads",
+    "name": "Hampton Roads",
+    "brand_sub": "Hampton Roads",
+    "catalog": "data/hampton-roads.json",
+    "path": "/va/hampton-roads/",
+    "subareas": [
+      {
+        "slug": "virginia-beach",
+        "name": "Virginia Beach"
+      },
+      {
+        "slug": "norfolk",
+        "name": "Norfolk"
+      },
+      {
+        "slug": "chesapeake",
+        "name": "Chesapeake"
+      },
+      {
+        "slug": "newport-news",
+        "name": "Newport News"
+      },
+      {
+        "slug": "hampton",
+        "name": "Hampton"
+      },
+      {
+        "slug": "williamsburg",
+        "name": "Williamsburg / James City County"
+      },
+      {
+        "slug": "york-county",
+        "name": "York County / Poquoson"
+      },
+      {
+        "slug": "suffolk",
+        "name": "Suffolk"
+      },
+      {
+        "slug": "portsmouth",
+        "name": "Portsmouth"
+      },
+      {
+        "slug": "hampton-roads-metro",
+        "name": "Hampton Roads–wide groups"
+      }
+    ]
+  },
+  {
+    "state": "VA",
+    "state_name": "Virginia",
+    "slug": "charlottesville",
+    "name": "Charlottesville",
+    "brand_sub": "Charlottesville",
+    "catalog": "data/charlottesville.json",
+    "path": "/va/charlottesville/"
+  },
+  {
+    "state": "VA",
+    "state_name": "Virginia",
+    "slug": "fredericksburg",
+    "name": "Fredericksburg",
+    "brand_sub": "Fredericksburg",
+    "catalog": "data/fredericksburg.json",
+    "path": "/va/fredericksburg/"
+  },
+  {
+    "state": "VA",
+    "state_name": "Virginia",
+    "slug": "lynchburg",
+    "name": "Lynchburg",
+    "brand_sub": "Lynchburg",
+    "catalog": "data/lynchburg.json",
+    "path": "/va/lynchburg/"
+  },
+  {
+    "state": "VA",
+    "state_name": "Virginia",
+    "slug": "petersburg",
+    "name": "Petersburg",
+    "brand_sub": "Petersburg",
+    "catalog": "data/petersburg.json",
+    "path": "/va/petersburg/"
+  },
+  {
+    "state": "VA",
+    "state_name": "Virginia",
+    "slug": "roanoke",
+    "name": "Roanoke",
+    "brand_sub": "Roanoke",
+    "catalog": "data/roanoke.json",
+    "path": "/va/roanoke/"
+  }
+]

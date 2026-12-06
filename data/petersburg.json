@@ -1,0 +1,46 @@
+{
+  "brand": "Desi World",
+  "tagline": "Petersburg’s curated one-stop for Indian life — faith, food, services, marketplace, associations, events.",
+  "city": "Petersburg, Virginia",
+  "tabs": [
+    "Faith",
+    "Food",
+    "Services",
+    "Marketplace",
+    "Associations",
+    "Events"
+  ],
+  "faith": [],
+  "food": {
+    "grocery": [],
+    "restaurants": [
+      {
+        "name": "36 Curry Lounge",
+        "address": "1714 E Washington St, Petersburg, VA 23803",
+        "phone": "(804) 203-5967",
+        "url": "https://36currylounge.com/",
+        "notes": "Halal Indian restaurant on Petersburg's east side, a few minutes from Fort Gregg-Adams, in the space that used to be Paradise Restaurant. North and South Indian menu: butter chicken, Chicken 65, Hyderabadi goat dum biryani, paneer tikka masala, dal tadka and aloo gobi, with many vegetarian choices. Opens at noon and runs late (until about 11:45 PM); map listings show it closed Tuesdays while its own site says daily, so call ahead. Dine-in, takeout, and DoorDash/Uber Eats delivery. Reviews describe a lounge feel with a DJ some nights."
+      },
+      {
+        "name": "Saffron Indian Cuisine — Chester",
+        "address": "12114 Bermuda Crossroad Ln, Chester, VA 23831",
+        "phone": "(804) 621-4722",
+        "url": "https://www.saffronchester.com/",
+        "notes": "Owner-run Punjabi kitchen in the Food Lion center off Rte 1 in Chester, the closest full sit-down Indian restaurant for Colonial Heights and Ettrick families (roughly 430 map reviews). Beyond the tikka-and-naan standards it cooks home-style Punjabi dishes such as sarson ka saag with makki roti, rajma chawal, kadhi pakora and chole bhature, and it has a full bar. Spice levels can be adjusted; the kitchen says its curry bases skip nuts and raisins. Open daily for lunch and dinner (weekday afternoon break) per its own site and map listing."
+      }
+    ],
+    "catering": [
+      {
+        "name": "Saffron Indian Cuisine — Catering",
+        "address": "12114 Bermuda Crossroad Ln, Chester, VA 23831",
+        "phone": "(804) 621-4722",
+        "url": "https://www.caternation.com/PF8_ViewMenu.asp?RestaurantID=5368",
+        "notes": "Party catering from the Chester kitchen: samosa and pakora trays, tandoori and kabab platters by the piece, curries, biryani, breads and desserts sized for small to large groups. Plates and utensils are included. Ordered through its CaterNation menu page or by phone."
+      }
+    ]
+  },
+  "services": {},
+  "marketplace": [],
+  "associations": [],
+  "events": []
+}
